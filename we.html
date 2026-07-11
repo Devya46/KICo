@@ -3,402 +3,497 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Trust · guidance section · red</title>
-    <!-- Google Fonts & Font Awesome -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <title>Trust & Why Choose Us</title>
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
     <style>
-      /* ----- reset / base (non‑invasive) ----- */
-      .trust-section-wrap * {
+      /* ===== RESET & BASE ===== */
+      * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
-        font-family: "Poppins", sans-serif;
       }
-      .trust-section-wrap {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        padding: 0;
-        background: transparent;
+      body {
+        font-family: "Sora", sans-serif;
+        background: #ffffff;
+        color: #1a1a1a;
       }
-
-      /* ----- MAIN BLOCK: red & white theme ----- */
-      .trust-section {
-        width: 100%;
-        padding: 48px 8%;
-        background:
-          radial-gradient(circle at left, #ff2a2a55 0%, transparent 40%),
-          radial-gradient(circle at right, #ff6b6b33 0%, transparent 45%),
-          linear-gradient(130deg, #7a0000, #b30000, #d40000);
-        overflow: hidden;
-        display: flex;
-        align-items: center;
-        min-height: auto;
-        border-radius: 0;
+      a {
+        text-decoration: none;
+        color: inherit;
       }
-
-      .trust-container {
-        max-width: 1400px;
-        margin: 0 auto;
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 50px;
-      }
-
-      /* ---------- LEFT (image) ---------- */
-      .trust-left {
-        flex: 1;
-        display: flex;
-        justify-content: center;
-      }
-      .trust-left img {
-        width: 100%;
-        max-width: 550px;
+      img {
+        max-width: 100%;
         display: block;
-        filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
-        transition: transform 0.3s ease;
-      }
-      .trust-left img:hover {
-        transform: scale(1.02);
       }
 
-      /* ---------- RIGHT (content) – white / red accents ---------- */
+      /* ===== SECTION WRAPPER ===== */
+      .trust-choose-section {
+        background: #ffffff;
+        padding: 80px 0 60px;
+        width: 100%;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* ===== TRUST SECTION ===== */
+      .trust-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+        margin-bottom: 80px;
+        padding-bottom: 60px;
+        border-bottom: 1px solid #eee;
+      }
+
+      /* Trust Left */
+      .trust-left {
+        opacity: 0;
+        animation: fadeInUp 0.8s ease forwards;
+      }
+      .trust-left .trust-headline {
+        font-size: clamp(2rem, 3.5vw, 3rem);
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 16px;
+        color: #1a1a1a;
+      }
+      .trust-left .trust-headline span {
+        color: #ff1a1a;
+      }
+      .trust-left p {
+        color: #5a5a5a;
+        line-height: 1.7;
+        font-size: 1rem;
+        max-width: 500px;
+      }
+
+      /* Trust Right - Client Logos Grid */
       .trust-right {
-        flex: 1;
-        color: #fff;
-        position: relative;
-        animation: trustFadeUp 0.9s ease;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        opacity: 0;
+        animation: fadeInRight 0.8s ease forwards;
+        animation-delay: 0.3s;
       }
-
-      .trust-subtitle {
+      .trust-logo-item {
+        background: #f8f8f8;
+        border-radius: 12px;
+        padding: 20px;
         display: flex;
         align-items: center;
-        gap: 10px;
-        font-size: 14px;
+        justify-content: center;
+        transition: all 0.3s ease;
+        border: 1px solid #f0f0f0;
+        min-height: 80px;
+      }
+      .trust-logo-item:hover {
+        border-color: #ff1a1a;
+        transform: scale(1.03);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.06);
+      }
+      .trust-logo-item img {
+        max-width: 100%;
+        max-height: 50px;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+
+      /* ===== WHY CHOOSE US SECTION (2 columns) ===== */
+      .why-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      /* LEFT COLUMN - Image */
+      .why-image-wrapper {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        background: #f5f5f5;
+        border: 1px solid #e8e8e8;
+        opacity: 0;
+        animation: fadeInLeft 1s ease forwards;
+        animation-delay: 0.2s;
+      }
+      .why-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        min-height: 400px;
+        display: block;
+      }
+      /* Floating ornament on image */
+      .floating-ornament {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 60px;
+        opacity: 0;
+        animation: bounceInDown 1s ease forwards;
+        animation-delay: 0.6s;
+      }
+
+      /* RIGHT COLUMN - Content */
+      .why-content {
+        opacity: 0;
+        animation: fadeInRight 1s ease forwards;
+        animation-delay: 0.4s;
+      }
+      .why-content .tag {
+        display: inline-block;
+        font-size: 0.85rem;
         font-weight: 600;
-        color: #ffc2c2;
+        color: #ff1a1a;
+        text-transform: uppercase;
+        letter-spacing: 2px;
         margin-bottom: 12px;
-        letter-spacing: 0.3px;
+        background: rgba(255, 0, 0, 0.06);
+        padding: 4px 16px;
+        border-radius: 50px;
+        border: 1px solid rgba(255, 0, 0, 0.1);
       }
-      .trust-subtitle i {
-        color: #ff7676;
-        font-size: 18px;
+      .why-content h2 {
+        font-size: clamp(2rem, 3.5vw, 2.8rem);
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 16px;
+        color: #1a1a1a;
       }
-
-      .trust-right h1 {
-        font-size: 38px;
-        font-weight: 600;
-        line-height: 1.1;
-        margin-bottom: 14px;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      .why-content h2 span {
+        color: #ff1a1a;
       }
-
-      .trust-desc {
-        font-size: 15px;
-        line-height: 28px;
-        color: #ffe6e6;
-        margin-bottom: 24px;
-        max-width: 95%;
+      .why-content .description {
+        color: #5a5a5a;
+        line-height: 1.8;
+        margin-bottom: 30px;
+        font-size: 1rem;
       }
 
-      .trust-features {
+      /* Feature items with icon */
+      .why-features {
         display: flex;
         flex-direction: column;
+        gap: 20px;
+      }
+      .why-feature-item {
+        display: flex;
         gap: 16px;
-        margin-bottom: 28px;
+        align-items: flex-start;
       }
-
-      .trust-item {
-        display: flex;
-        align-items: center;
-        gap: 18px;
-        opacity: 0;
-        transform: translateX(40px);
-        transition:
-          opacity 0.6s ease,
-          transform 0.6s ease;
-      }
-
-      /* icon – white background with red accent */
-      .trust-icon {
-        width: 41px;
-        height: 41px;
+      .why-feature-item .check-icon {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        background: rgba(255, 0, 0, 0.08);
         border-radius: 50%;
-        background: #ffffff;
         display: flex;
+        align-items: center;
         justify-content: center;
-        align-items: center;
-        font-size: 21px;
-        color: #b30000;
-        box-shadow: 0 8px 24px rgba(255, 60, 60, 0.4);
-        flex-shrink: 0;
+        color: #ff1a1a;
+        font-size: 14px;
+        margin-top: 2px;
       }
-
-      .trust-item h3 {
-        font-size: 18px;
-        font-weight: 500;
-        line-height: 1.3;
-        color: #ffffff;
-      }
-
-      .trust-bottom {
-        display: flex;
-        align-items: center;
-        gap: 50px;
-        flex-wrap: wrap;
-      }
-
-      /* BUTTON – white bg, red text */
-      .trust-btn {
-        padding: 14px 36px;
-        background: #ffffff;
-        border-radius: 60px;
-        text-decoration: none;
-        color: #b30000;
+      .why-feature-item .feature-text h4 {
+        font-size: 1.05rem;
         font-weight: 600;
-        font-size: 15px;
-        transition: 0.3s;
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        box-shadow: 0 8px 20px rgba(200, 0, 0, 0.35);
-        border: none;
-        cursor: pointer;
+        color: #1a1a1a;
+        margin-bottom: 4px;
       }
-      .trust-btn i {
-        color: #b30000;
-      }
-      .trust-btn:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 14px 35px rgba(255, 60, 60, 0.5);
-        background: #ffebeb;
-        color: #7a0000;
-      }
-      .trust-btn:hover i {
-        color: #7a0000;
+      .why-feature-item .feature-text p {
+        color: #5a5a5a;
+        line-height: 1.6;
+        font-size: 0.92rem;
       }
 
-      /* experience number – white with red glow */
-      .trust-exp {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-      }
-      .trust-exp h2 {
-        font-size: 60px;
-        font-weight: 800;
-        line-height: 1;
-        background: linear-gradient(to right, #ffffff, #ffbaba);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        margin: 0;
-        text-shadow: 0 0 20px rgba(255, 80, 80, 0.3);
-      }
-      .trust-exp span {
-        font-size: 17px;
-        line-height: 1.4;
-        color: #ffd9d9;
-        font-weight: 500;
-      }
-
-      /* decorative "↗" – subtle white */
-      .trust-right::after {
-        content: "↗";
-        position: absolute;
-        right: -10px;
-        bottom: -10px;
-        font-size: 140px;
-        font-weight: 700;
-        color: rgba(255, 255, 255, 0.06);
-        pointer-events: none;
-        line-height: 1;
-      }
-
-      /* ---------- animations ---------- */
-      @keyframes trustFadeUp {
+      /* ===== ANIMATIONS ===== */
+      @keyframes fadeInUp {
         from {
           opacity: 0;
-          transform: translateY(40px);
+          transform: translateY(30px);
         }
         to {
           opacity: 1;
           transform: translateY(0);
         }
       }
-
-      /* ---------- responsive (elementor‑friendly) ---------- */
-      @media (max-width: 991px) {
-        .trust-section {
-          padding: 48px 6%;
+      @keyframes fadeInRight {
+        from {
+          opacity: 0;
+          transform: translateX(40px);
         }
-        .trust-container {
-          flex-direction: column;
-          text-align: center;
-          gap: 40px;
-        }
-        .trust-left img {
-          max-width: 420px;
-        }
-        .trust-subtitle {
-          justify-content: center;
-        }
-        .trust-features {
-          align-items: center;
-        }
-        .trust-item {
-          justify-content: center;
+        to {
+          opacity: 1;
           transform: translateX(0);
         }
-        .trust-bottom {
-          justify-content: center;
+      }
+      @keyframes fadeInLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-40px);
         }
-        .trust-right h1 {
-          font-size: 38px;
+        to {
+          opacity: 1;
+          transform: translateX(0);
         }
-        .trust-desc {
-          max-width: 100%;
-          font-size: 15px;
+      }
+      @keyframes bounceInDown {
+        0% {
+          opacity: 0;
+          transform: translateY(-40px);
+          animation-timing-function: ease-in;
         }
-        .trust-right::after {
-          display: none;
+        60% {
+          opacity: 1;
+          transform: translateY(10px);
+          animation-timing-function: ease-out;
+        }
+        80% {
+          transform: translateY(-4px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
         }
       }
 
-      @media (max-width: 500px) {
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 992px) {
         .trust-section {
-          padding: 32px 5%;
+          grid-template-columns: 1fr;
+          gap: 30px;
         }
-        .trust-right h1 {
-          font-size: 30px;
+        .trust-right {
+          grid-template-columns: repeat(3, 1fr);
         }
-        .trust-exp h2 {
-          font-size: 44px;
+        .why-row {
+          grid-template-columns: 1fr;
+          gap: 30px;
         }
-        .trust-btn {
-          padding: 12px 28px;
-          font-size: 14px;
+      }
+
+      @media (max-width: 768px) {
+        .trust-section {
+          margin-bottom: 50px;
+          padding-bottom: 40px;
         }
-        .trust-left img {
-          max-width: 300px;
+        .trust-right {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 15px;
         }
-        .trust-item h3 {
-          font-size: 17px;
+        .trust-logo-item {
+          padding: 15px;
+          min-height: 60px;
         }
-        .trust-icon {
-          width: 46px;
-          height: 46px;
-          font-size: 18px;
+        .why-image-wrapper img {
+          min-height: 280px;
+        }
+        .floating-ornament {
+          width: 40px;
+          top: 12px;
+          right: 12px;
+        }
+        .why-features {
+          gap: 16px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .trust-choose-section {
+          padding: 50px 0 40px;
+        }
+        .trust-left .trust-headline {
+          font-size: 1.8rem;
+        }
+        .trust-right {
+          grid-template-columns: 1fr 1fr;
+          gap: 10px;
+        }
+        .trust-logo-item {
+          padding: 12px;
+          min-height: 50px;
+          border-radius: 8px;
+        }
+        .trust-logo-item img {
+          max-height: 35px;
+        }
+        .why-image-wrapper img {
+          min-height: 220px;
+        }
+        .why-content h2 {
+          font-size: 1.8rem;
+        }
+        .why-feature-item {
+          flex-direction: column;
+          gap: 8px;
+        }
+        .why-feature-item .check-icon {
+          width: 28px;
+          height: 28px;
+          min-width: 28px;
+          font-size: 12px;
+        }
+        .why-feature-item .feature-text h4 {
+          font-size: 1rem;
+        }
+        .floating-ornament {
+          width: 30px;
+          top: 8px;
+          right: 8px;
+        }
+      }
+
+      @media (max-width: 360px) {
+        .trust-right {
+          grid-template-columns: 1fr 1fr;
+          gap: 8px;
+        }
+        .trust-logo-item {
+          padding: 10px;
+          min-height: 40px;
+        }
+        .trust-logo-item img {
+          max-height: 28px;
         }
       }
     </style>
   </head>
   <body>
-    <!-- ELEMENTOR SAFE: isolated wrapper -->
-    <div class="trust-section-wrap">
-      <section class="trust-section">
-        <div class="trust-container">
-          <!-- LEFT: image (placeholder – replace with your own) -->
+    <!-- ===== TRUST + WHY CHOOSE US SECTION ===== -->
+    <section class="trust-choose-section">
+      <div class="container">
+        <!-- ===== TRUST SECTION ===== -->
+        <div class="trust-section">
+          <!-- Left: Text -->
           <div class="trust-left">
+            <h2 class="trust-headline">
+              Invoux is trusted by <span>6+ million</span> users in 175+
+              countries
+            </h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+              tellus, luctus nec ullamcorper mattis.
+            </p>
+          </div>
+          <!-- Right: Logo Grid -->
+          <div class="trust-right">
+            <div class="trust-logo-item">
+              <img
+                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-3.png"
+                alt="client logo"
+              />
+            </div>
+            <div class="trust-logo-item">
+              <img
+                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-6.png"
+                alt="client logo"
+              />
+            </div>
+            <div class="trust-logo-item">
+              <img
+                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-1.png"
+                alt="client logo"
+              />
+            </div>
+            <div class="trust-logo-item">
+              <img
+                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-5.png"
+                alt="client logo"
+              />
+            </div>
+            <div class="trust-logo-item">
+              <img
+                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-2.png"
+                alt="client logo"
+              />
+            </div>
+            <div class="trust-logo-item">
+              <img
+                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-4.png"
+                alt="client logo"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== WHY CHOOSE US SECTION ===== -->
+        <div class="why-row">
+          <!-- LEFT: Image -->
+          <div class="why-image-wrapper">
             <img
-              src="https://financewithajay.co/wp-content/uploads/2026/07/trust.png"
-              alt="Trust & Guidance"
+              src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/happy-asian-man-tablet-or-success-fist-on-isolated-studio-background-for-financial-growth-stock-m-e1684670451322.jpg"
+              alt="Happy asian man, tablet or success fist on isolated studio background for financial growth, stock m"
+            />
+            <img
+              class="floating-ornament"
+              src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Or_1-1.png"
+              alt="ornament"
             />
           </div>
 
-          <!-- RIGHT: content – red & white theme -->
-          <div class="trust-right">
-            <div class="trust-subtitle">
-              <i class="fa-solid fa-chart-line"></i>
-              Driven By Your Success
-            </div>
-
-            <h1>
-              Trusted Guidance,<br />
-              Proven Results
-            </h1>
-
-            <p class="trust-desc">
-              Gain a Competitive Edge With Our Expert Consulting Services. We
-              Combine Industry Experience, Strategic Insights, And Customized
-              Solutions To Help Your Business Grow, Adapt, And Thrive In A
-              Dynamic Marketplace.
+          <!-- RIGHT: Content -->
+          <div class="why-content">
+            <div class="tag">Why Choose Us</div>
+            <h2>
+              Invest with a <span>calculated</span> mind, benefit with
+              <span>wealth</span>
+            </h2>
+            <p class="description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+              tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
             </p>
 
-            <div class="trust-features">
-              <div class="trust-item">
-                <div class="trust-icon">
-                  <i class="fa-solid fa-user-tie"></i>
+            <!-- Feature Items -->
+            <div class="why-features">
+              <div class="why-feature-item">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div class="feature-text">
+                  <h4>Ease of transaction with DTRX trading tools</h4>
+                  <p>
+                    Arcu platea semper mattis purus quis praesent condimentum
+                    senectus. Platea fringilla sagittis tristique lorem
+                    ultricies.
+                  </p>
                 </div>
-                <h3>Certified &amp; Experienced <br />Advisors</h3>
               </div>
-              <div class="trust-item">
-                <div class="trust-icon"><i class="fa-solid fa-award"></i></div>
-                <h3>
-                  Professional <br />
-                  Financial Experts
-                </h3>
+              <div class="why-feature-item">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div class="feature-text">
+                  <h4>Friendly platform for beginner traders</h4>
+                  <p>
+                    Arcu platea semper mattis purus quis praesent condimentum
+                    senectus. Platea fringilla sagittis tristique lorem
+                    ultricies.
+                  </p>
+                </div>
               </div>
-            </div>
-
-            <div class="trust-bottom">
-              <a
-                href="https://financewithajay.co/About%20us/"
-                class="trust-btn"
-              >
-                READ MORE
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              </a>
-
-              <div class="trust-exp">
-                <h2>8</h2>
-                <span>
-                  + Years<br />
-                  Experience
-                </span>
+              <div class="why-feature-item">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div class="feature-text">
+                  <h4>Multiple market</h4>
+                  <p>
+                    Arcu platea semper mattis purus quis praesent condimentum
+                    senectus. Platea fringilla sagittis tristique lorem
+                    ultricies.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </section>
-    </div>
-
-    <script>
-      (function () {
-        // fade‑in items on load
-        function animateTrustItems() {
-          const items = document.querySelectorAll(".trust-item");
-          items.forEach((el, index) => {
-            setTimeout(
-              () => {
-                el.style.opacity = "1";
-                el.style.transform = "translateX(0)";
-              },
-              index * 200 + 200,
-            );
-          });
-        }
-
-        if (document.readyState === "complete") {
-          animateTrustItems();
-        } else {
-          window.addEventListener("load", animateTrustItems);
-        }
-      })();
-    </script>
+      </div>
+    </section>
   </body>
 </html>
