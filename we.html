@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Trust & Why Choose Us</title>
+    <title>Trust & Why Choose Us – Indian Finance</title>
     <!-- Font Awesome -->
     <link
       rel="stylesheet"
@@ -11,13 +11,13 @@
     />
     <style>
       /* ===== RESET & BASE ===== */
-      * {
+      /* * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
       }
       body {
-        font-family: "Sora", sans-serif;
+        font-family: "Sora", "Inter", system-ui, sans-serif;
         background: #ffffff;
         color: #1a1a1a;
       }
@@ -28,7 +28,7 @@
       img {
         max-width: 100%;
         display: block;
-      }
+      } */
 
       /* ===== SECTION WRAPPER ===== */
       .trust-choose-section {
@@ -37,14 +37,14 @@
         width: 100%;
       }
 
-      .container {
+      .container-wcu {
         max-width: 1200px;
         margin: 0 auto;
         padding: 0 20px;
       }
 
       /* ===== TRUST SECTION ===== */
-      .trust-section {
+      .trust-section-wcu {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 50px;
@@ -55,21 +55,21 @@
       }
 
       /* Trust Left */
-      .trust-left {
+      .trust-left-wcu {
         opacity: 0;
         animation: fadeInUp 0.8s ease forwards;
       }
-      .trust-left .trust-headline {
+      .trust-left-wcu .trust-headline {
         font-size: clamp(2rem, 3.5vw, 3rem);
         font-weight: 700;
         line-height: 1.2;
         margin-bottom: 16px;
         color: #1a1a1a;
       }
-      .trust-left .trust-headline span {
-        color: #ff1a1a;
+      .trust-left-wcu .trust-headline span {
+        color: #e63946; /* India-inspired red */
       }
-      .trust-left p {
+      .trust-left-wcu p {
         color: #5a5a5a;
         line-height: 1.7;
         font-size: 1rem;
@@ -77,7 +77,7 @@
       }
 
       /* Trust Right - Client Logos Grid */
-      .trust-right {
+      .trust-right-wcu {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 20px;
@@ -97,9 +97,9 @@
         min-height: 80px;
       }
       .trust-logo-item:hover {
-        border-color: #ff1a1a;
+        border-color: #e63946;
         transform: scale(1.03);
-        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.06);
+        box-shadow: 0 4px 20px rgba(230, 57, 70, 0.06);
       }
       .trust-logo-item img {
         max-width: 100%;
@@ -156,14 +156,14 @@
         display: inline-block;
         font-size: 0.85rem;
         font-weight: 600;
-        color: #ff1a1a;
+        color: #e63946;
         text-transform: uppercase;
         letter-spacing: 2px;
         margin-bottom: 12px;
-        background: rgba(255, 0, 0, 0.06);
+        background: rgba(230, 57, 70, 0.06);
         padding: 4px 16px;
         border-radius: 50px;
-        border: 1px solid rgba(255, 0, 0, 0.1);
+        border: 1px solid rgba(230, 57, 70, 0.1);
       }
       .why-content h2 {
         font-size: clamp(2rem, 3.5vw, 2.8rem);
@@ -173,7 +173,7 @@
         color: #1a1a1a;
       }
       .why-content h2 span {
-        color: #ff1a1a;
+        color: #e63946;
       }
       .why-content .description {
         color: #5a5a5a;
@@ -197,14 +197,14 @@
         width: 32px;
         height: 32px;
         min-width: 32px;
-        background: rgba(255, 0, 0, 0.08);
-        border-radius: 50%;
+        background: rgb(230 1 18);
+        border-radius: 17%;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #ff1a1a;
-        font-size: 14px;
-        margin-top: 2px;
+        color: #ffffff;
+        font-size: 19px;
+        margin-top: 1px;
       }
       .why-feature-item .feature-text h4 {
         font-size: 1.05rem;
@@ -271,11 +271,11 @@
 
       /* ===== RESPONSIVE ===== */
       @media (max-width: 992px) {
-        .trust-section {
+        .trust-section-wcu {
           grid-template-columns: 1fr;
           gap: 30px;
         }
-        .trust-right {
+        .trust-right-wcu {
           grid-template-columns: repeat(3, 1fr);
         }
         .why-row {
@@ -285,11 +285,11 @@
       }
 
       @media (max-width: 768px) {
-        .trust-section {
+        .trust-section-wcu {
           margin-bottom: 50px;
           padding-bottom: 40px;
         }
-        .trust-right {
+        .trust-right-wcu {
           grid-template-columns: repeat(2, 1fr);
           gap: 15px;
         }
@@ -314,10 +314,10 @@
         .trust-choose-section {
           padding: 50px 0 40px;
         }
-        .trust-left .trust-headline {
+        .trust-left-wcu .trust-headline {
           font-size: 1.8rem;
         }
-        .trust-right {
+        .trust-right-wcu {
           grid-template-columns: 1fr 1fr;
           gap: 10px;
         }
@@ -356,7 +356,7 @@
       }
 
       @media (max-width: 360px) {
-        .trust-right {
+        .trust-right-wcu {
           grid-template-columns: 1fr 1fr;
           gap: 8px;
         }
@@ -373,56 +373,57 @@
   <body>
     <!-- ===== TRUST + WHY CHOOSE US SECTION ===== -->
     <section class="trust-choose-section">
-      <div class="container">
+      <div class="container-wcu">
         <!-- ===== TRUST SECTION ===== -->
-        <div class="trust-section">
+        <div class="trust-section-wcu">
           <!-- Left: Text -->
-          <div class="trust-left">
+          <div class="trust-left-wcu">
             <h2 class="trust-headline">
-              Invoux is trusted by <span>6+ million</span> users in 175+
-              countries
+              Invoux is trusted by <span>4+ Thousand</span> Indian investors in
+              5+ countries
             </h2>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-              tellus, luctus nec ullamcorper mattis.
+              Join the investors who trust Kailash Investment Co. for
+              transparent, secure, and growth-driven investment solutions across
+              equity, mutual funds and fixed income.
             </p>
           </div>
-          <!-- Right: Logo Grid -->
-          <div class="trust-right">
+          <!-- Right: Logo Grid (Indian brands + global) -->
+          <div class="trust-right-wcu">
             <div class="trust-logo-item">
               <img
                 src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-3.png"
-                alt="client logo"
+                alt="SBI Mutual Fund"
               />
             </div>
             <div class="trust-logo-item">
               <img
                 src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-6.png"
-                alt="client logo"
+                alt="HDFC Securities"
               />
             </div>
             <div class="trust-logo-item">
               <img
                 src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-1.png"
-                alt="client logo"
+                alt="ICICI Prudential"
               />
             </div>
             <div class="trust-logo-item">
               <img
                 src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-5.png"
-                alt="client logo"
+                alt="Kotak Mahindra"
               />
             </div>
             <div class="trust-logo-item">
               <img
                 src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-2.png"
-                alt="client logo"
+                alt="Aditya Birla Sun Life"
               />
             </div>
             <div class="trust-logo-item">
               <img
                 src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-4.png"
-                alt="client logo"
+                alt="Axis Mutual Fund"
               />
             </div>
           </div>
@@ -430,63 +431,62 @@
 
         <!-- ===== WHY CHOOSE US SECTION ===== -->
         <div class="why-row">
-          <!-- LEFT: Image -->
+          <!-- LEFT: Image (Indian context) -->
           <div class="why-image-wrapper">
             <img
-              src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/happy-asian-man-tablet-or-success-fist-on-isolated-studio-background-for-financial-growth-stock-m-e1684670451322.jpg"
-              alt="Happy asian man, tablet or success fist on isolated studio background for financial growth, stock m"
+              src="Photos/wcu-2.png"
+              alt="Indian investor celebrating financial growth with tablet"
             />
-            <img
+            <!-- <img
               class="floating-ornament"
               src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Or_1-1.png"
               alt="ornament"
-            />
+            /> -->
           </div>
 
           <!-- RIGHT: Content -->
           <div class="why-content">
             <div class="tag">Why Choose Us</div>
             <h2>
-              Invest with a <span>calculated</span> mind, benefit with
-              <span>wealth</span>
+              Invest with a <span>calculated</span> mind, grow with
+              <span>Bharat's</span> wealth
             </h2>
             <p class="description">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
-              tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+              We combine local expertise with global best practices — offering
+              Indian investors a seamless, transparent, and low-cost investment
+              experience.
             </p>
 
-            <!-- Feature Items -->
+            <!-- Feature Items (Indian finance flavour) -->
             <div class="why-features">
               <div class="why-feature-item">
                 <div class="check-icon"><i class="fas fa-check"></i></div>
                 <div class="feature-text">
-                  <h4>Ease of transaction with DTRX trading tools</h4>
+                  <h4>Smart tools for every Indian investor</h4>
                   <p>
-                    Arcu platea semper mattis purus quis praesent condimentum
-                    senectus. Platea fringilla sagittis tristique lorem
-                    ultricies.
+                    From SIP calculators to stock screeners — our platform
+                    empowers you to make data-driven decisions with confidence.
                   </p>
                 </div>
               </div>
               <div class="why-feature-item">
                 <div class="check-icon"><i class="fas fa-check"></i></div>
                 <div class="feature-text">
-                  <h4>Friendly platform for beginner traders</h4>
+                  <h4>Beginner-friendly, expert-approved</h4>
                   <p>
-                    Arcu platea semper mattis purus quis praesent condimentum
-                    senectus. Platea fringilla sagittis tristique lorem
-                    ultricies.
+                    Whether you're a new investor or a seasoned trader, our
+                    intuitive interface and educational resources make investing
+                    easy.
                   </p>
                 </div>
               </div>
               <div class="why-feature-item">
                 <div class="check-icon"><i class="fas fa-check"></i></div>
                 <div class="feature-text">
-                  <h4>Multiple market</h4>
+                  <h4>Multiple markets, one unified portfolio</h4>
                   <p>
-                    Arcu platea semper mattis purus quis praesent condimentum
-                    senectus. Platea fringilla sagittis tristique lorem
-                    ultricies.
+                    Track equity, mutual funds, bonds, and fixed deposits across
+                    Indian and global exchanges — all in one place.
                   </p>
                 </div>
               </div>
