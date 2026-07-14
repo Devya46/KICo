@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html class="no-js" lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Finance Investment · Features & About</title>
-    <!-- Font Awesome for icons -->
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Feedback · Indian Testimonials</title>
+
+    <!-- Swiper CSS -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
+
     <style>
       /* ===== RESET & BASE ===== */
       * {
@@ -16,519 +19,659 @@
         padding: 0;
         box-sizing: border-box;
       }
-      body {
-        font-family: "Sora", sans-serif;
+
+      .body-testimonial {
         background: #ffffff;
         color: #1a1a1a;
-      }
-      a {
-        text-decoration: none;
-        color: inherit;
-      }
-      img {
-        max-width: 100%;
-        display: block;
+        padding: 30px 0;
+        /* min-height: 100vh; */
+        display: flex;
+        align-items: center;
       }
 
-      /* ===== SECTION WRAPPER ===== */
-      .features-about-section {
-        background: #ffffff;
-        padding: 80px 0 60px;
+      .container-testimonial {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px;
         width: 100%;
       }
 
-      .container {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 20px;
+      /* ===== SECTION HEADER (compact) ===== */
+      .section-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-bottom: 28px;
+        gap: 20px;
       }
 
-      /* ===== FEATURES GRID (3 columns) ===== */
-      .features-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 30px;
-        margin-bottom: 80px;
+      .section-head .left h6 {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        color: #b91c1c;
+        text-transform: uppercase;
+        margin-bottom: 4px;
       }
 
-      .feature-card {
+      .section-head .left h2 {
+        font-size: 28px;
+        font-weight: 700;
+        color: #1a1a1a;
+        line-height: 1.2;
+      }
+
+      .section-head .left h2 span {
+        color: #b91c1c;
+      }
+
+      .section-head .desc {
+        max-width: 420px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: #4a4a4a;
+        padding-top: 4px;
+      }
+
+      @media (max-width: 700px) {
+        .section-head {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .section-head .desc {
+          max-width: 100%;
+        }
+      }
+
+      /* ===== TESTIMONIAL SLIDER (compact, red & white) ===== */
+      .testimonial-wrapper {
         background: #ffffff;
-        border: 1px solid #e8e8e8;
-        border-radius: 16px;
-        padding: 40px 30px;
-        transition: all 0.3s ease;
-        position: relative;
+        border-radius: 24px;
+        border: 1px solid #f0e6e6;
+        box-shadow: 0 8px 30px rgba(185, 28, 28, 0.06);
         overflow: hidden;
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-      }
-      .feature-card:nth-child(1) {
-        animation-delay: 0.1s;
-      }
-      .feature-card:nth-child(2) {
-        animation-delay: 0.3s;
-      }
-      .feature-card:nth-child(3) {
-        animation-delay: 0.5s;
+        transition: box-shadow 0.25s;
       }
 
-      .feature-card:hover {
-        border-color: #ff1a1a;
-        transform: translateY(-5px);
-        box-shadow: 0 10px 40px rgba(255, 0, 0, 0.08);
-      }
-
-      .feature-card .icon-wrapper {
-        width: 64px;
-        height: 64px;
-        background: linear-gradient(
-          135deg,
-          rgba(255, 0, 0, 0.08),
-          rgba(255, 0, 0, 0.02)
-        );
-        border-radius: 50%;
+      .testimonial-slide {
         display: flex;
         align-items: center;
-        justify-content: center;
-        margin-bottom: 20px;
-        font-size: 28px;
-        color: #ff1a1a;
-        border: 1px solid rgba(255, 0, 0, 0.1);
-      }
-      .feature-card h3 {
-        font-size: 1.4rem;
-        font-weight: 700;
-        margin-bottom: 12px;
-        color: #1a1a1a;
-      }
-      .feature-card p {
-        color: #5a5a5a;
-        line-height: 1.7;
-        font-size: 0.95rem;
+        gap: 40px;
+        padding: 30px 40px;
+        background: #ffffff;
       }
 
-      /* ===== ABOUT SECTION (2 columns) ===== */
-      .about-row {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 50px;
-        align-items: center;
-        margin-top: 20px;
-      }
-
-      /* LEFT COLUMN - Image with counter overlay */
-      .about-image-wrapper {
-        position: relative;
-        border-radius: 20px;
+      /* image – smaller, rounder */
+      .testimonial-img {
+        flex-shrink: 0;
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
         overflow: hidden;
-        background: #f5f5f5;
-        border: 1px solid #e8e8e8;
-        opacity: 0;
-        animation: fadeInLeft 1s ease forwards;
-        animation-delay: 0.2s;
+        border: 3px solid #b91c1c;
+        background: #f7f0f0;
+        box-shadow: 0 4px 14px rgba(185, 28, 28, 0.12);
       }
-      .about-image-wrapper img {
+
+      .testimonial-img img {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        min-height: 400px;
         display: block;
       }
-      /* Counter badge overlay – red accent (original) */
-      .counter-badge {
-        position: absolute;
-        bottom: 30px;
-        left: 30px;
-        background: rgba(255, 255, 255, 0.95);
-        backdrop-filter: blur(10px);
-        padding: 20px 28px;
-        border-radius: 16px;
-        border: 1px solid rgba(255, 0, 0, 0.15);
-        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-        opacity: 0;
-        animation: bounceInDown 1s ease forwards;
-        animation-delay: 0.8s;
-      }
-      .counter-badge .number {
-        font-size: 2.8rem;
-        font-weight: 800;
-        color: #000000;
-        line-height: 1;
-      }
-      .counter-badge .number span {
-        font-size: 2rem;
-        color: #1a1a1a;
-      }
-      .counter-badge .label {
-        font-size: 0.9rem;
-        color: #5a5a5a;
-        margin-top: 4px;
-        letter-spacing: 0.5px;
+
+      .testimonial-info {
+        flex: 1;
+        min-width: 0;
       }
 
-      /* RIGHT COLUMN - Content */
-      .about-content {
-        opacity: 0;
-        animation: fadeInRight 1s ease forwards;
-        animation-delay: 0.4s;
-      }
-      .about-content .tag {
-        display: inline-block;
-        font-size: 0.85rem;
-        font-weight: 600;
-        color: #ff1a1a;
+      .testimonial-info .tagline {
+        font-size: 13px;
+        font-weight: 500;
+        color: #b91c1c;
+        letter-spacing: 0.3px;
         text-transform: uppercase;
-        letter-spacing: 2px;
-        margin-bottom: 12px;
-        background: rgba(255, 0, 0, 0.06);
-        padding: 4px 16px;
-        border-radius: 50px;
-        border: 1px solid rgba(255, 0, 0, 0.1);
+        padding-left: 22px;
+        position: relative;
+        opacity: 0;
+        transform: translateY(8px);
+        transition: all 0.5s ease;
       }
-      .about-content h2 {
-        font-size: clamp(2rem, 3.5vw, 2.8rem);
-        font-weight: 700;
-        line-height: 1.2;
-        margin-bottom: 16px;
+
+      .testimonial-info .tagline::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 14px;
+        height: 2px;
+        background: #b91c1c;
+        border-radius: 2px;
+      }
+
+      .testimonial-info .tagline.animated {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .testimonial-info blockquote {
+        font-size: 18px;
+        line-height: 1.6;
+        font-weight: 500;
         color: #1a1a1a;
+        font-style: italic;
+        margin: 8px 0 16px 0;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.5s ease 0.1s;
+        padding-right: 10px;
       }
-      .about-content h2 span {
-        color: #ff1a1a;
+
+      .testimonial-info blockquote.animated {
+        opacity: 1;
+        transform: translateY(0);
       }
-      .about-content .description {
-        color: #5a5a5a;
-        line-height: 1.8;
-        margin-bottom: 28px;
-        font-size: 1rem;
-      }
-      /* Checklist grid */
-      .checklist-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 10px 20px;
-        margin-bottom: 30px;
-      }
-      .checklist-item {
+
+      .person-row {
         display: flex;
+        justify-content: space-between;
         align-items: center;
-        gap: 10px;
-        color: #1a1a1a;
-        font-size: 0.95rem;
+        flex-wrap: wrap;
+        gap: 12px;
+        opacity: 0;
+        transform: translateY(8px);
+        transition: all 0.5s ease 0.2s;
       }
-      .checklist-item i {
-        color: #ff1a1a;
-        font-size: 0.8rem;
-        background: rgba(255, 0, 0, 0.08);
-        padding: 4px;
+
+      .person-row.animated {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .person-row .name {
+        font-size: 18px;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin-bottom: 2px;
+      }
+
+      .person-row .location {
+        font-size: 14px;
+        color: #6b6b6b;
+        font-weight: 400;
+      }
+
+      .person-row .quote-icon svg {
+        display: block;
+        width: 34px;
+        height: 30px;
+        fill: #b91c1c;
+        opacity: 0.85;
+        transition: transform 0.3s;
+        transform: scale(0.9);
+      }
+
+      .person-row .quote-icon svg.animated {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      /* ===== CONTROLLER (compact) ===== */
+      .testimonial-controller {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 40px 24px 40px;
+        background: #ffffff;
+        border-top: 1px solid #f0e6e6;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .btn-group {
+        display: flex;
+        gap: 8px;
+      }
+
+      .btn-group button {
+        width: 46px;
+        height: 46px;
         border-radius: 50%;
-        width: 20px;
-        height: 20px;
+        border: 1.5px solid #e0d0d0;
+        background: #ffffff;
         display: flex;
         align-items: center;
         justify-content: center;
-        flex-shrink: 0;
-      }
-      .btn-more {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        background: #ff1a1a;
-        color: #ffffff;
-        font-weight: 600;
-        padding: 14px 32px;
-        border-radius: 50px;
-        font-size: 1rem;
-        transition: all 0.3s ease;
-        border: none;
         cursor: pointer;
-        box-shadow: 0 8px 25px rgba(255, 0, 0, 0.2);
-      }
-      .btn-more:hover {
-        background: #cc0000;
-        transform: translateY(-3px);
-        box-shadow: 0 12px 35px rgba(255, 0, 0, 0.3);
-      }
-      .btn-more i {
-        transition: transform 0.3s;
-      }
-      .btn-more:hover i {
-        transform: translateX(4px);
+        transition: all 0.25s ease;
+        color: #1a1a1a;
       }
 
-      /* ===== ANIMATIONS ===== */
-      @keyframes fadeInUp {
-        from {
-          opacity: 0;
-          transform: translateY(30px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      @keyframes fadeInLeft {
-        from {
-          opacity: 0;
-          transform: translateX(-40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-      @keyframes fadeInRight {
-        from {
-          opacity: 0;
-          transform: translateX(40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-      @keyframes bounceInDown {
-        0% {
-          opacity: 0;
-          transform: translateY(-40px);
-          animation-timing-function: ease-in;
-        }
-        60% {
-          opacity: 1;
-          transform: translateY(10px);
-          animation-timing-function: ease-out;
-        }
-        80% {
-          transform: translateY(-4px);
-        }
-        100% {
-          opacity: 1;
-          transform: translateY(0);
-        }
+      .btn-group button:hover {
+        background: #b91c1c;
+        border-color: #b91c1c;
       }
 
-      /* ===== RESPONSIVE ===== */
-      @media (max-width: 992px) {
-        .features-grid {
-          grid-template-columns: repeat(3, 1fr);
-          gap: 20px;
-        }
-        .feature-card {
+      .btn-group button:hover svg path {
+        stroke: #ffffff;
+      }
+
+      .btn-group button.prev svg {
+        transform: rotate(180deg);
+      }
+
+      .counter {
+        text-align: right;
+      }
+
+      .counter .big {
+        font-size: 18px;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin-bottom: 0;
+      }
+
+      .counter .small {
+        font-size: 14px;
+        color: #6b6b6b;
+        margin: 0;
+      }
+
+      @media (max-width: 700px) {
+        .testimonial-slide {
+          flex-direction: column;
+          text-align: center;
           padding: 30px 20px;
+          gap: 18px;
         }
-        .about-row {
-          gap: 30px;
+        .testimonial-img {
+          width: 110px;
+          height: 110px;
         }
-        .checklist-grid {
-          grid-template-columns: 1fr;
+        .testimonial-info .tagline {
+          padding-left: 0;
+          text-align: center;
         }
-      }
-
-      @media (max-width: 768px) {
-        .features-grid {
-          grid-template-columns: 1fr;
-          gap: 16px;
-          margin-bottom: 50px;
+        .testimonial-info .tagline::before {
+          display: none;
         }
-        .feature-card {
-          padding: 28px 24px;
+        .person-row {
+          flex-direction: column;
+          gap: 10px;
+          text-align: center;
         }
-        .about-row {
-          grid-template-columns: 1fr;
-          gap: 30px;
+        .testimonial-controller {
+          flex-direction: column;
+          align-items: center;
+          padding: 16px 20px 20px;
         }
-        .about-image-wrapper img {
-          min-height: 280px;
-        }
-        .counter-badge {
-          bottom: 20px;
-          left: 20px;
-          padding: 14px 20px;
-        }
-        .counter-badge .number {
-          font-size: 2.2rem;
-        }
-        .counter-badge .number span {
-          font-size: 1.6rem;
-        }
-        .checklist-grid {
-          grid-template-columns: 1fr 1fr;
-          gap: 8px 16px;
-        }
-        .btn-more {
-          padding: 12px 28px;
-          font-size: 0.95rem;
+        .counter {
+          text-align: center;
         }
       }
 
       @media (max-width: 480px) {
-        .features-about-section {
-          padding: 50px 0 40px;
-        }
-        .feature-card {
-          padding: 22px 18px;
-        }
-        .feature-card .icon-wrapper {
-          width: 50px;
-          height: 50px;
+        .section-head .left h2 {
           font-size: 22px;
         }
-        .feature-card h3 {
-          font-size: 1.2rem;
+        .testimonial-slide {
+          padding: 20px 14px;
         }
-        .about-image-wrapper img {
-          min-height: 220px;
+        .testimonial-img {
+          width: 90px;
+          height: 90px;
         }
-        .counter-badge {
-          bottom: 14px;
-          left: 14px;
-          padding: 10px 16px;
-          border-radius: 12px;
-        }
-        .counter-badge .number {
-          font-size: 1.8rem;
-        }
-        .counter-badge .number span {
-          font-size: 1.2rem;
-        }
-        .counter-badge .label {
-          font-size: 0.75rem;
-        }
-        .about-content h2 {
-          font-size: 1.8rem;
-        }
-        .checklist-grid {
-          grid-template-columns: 1fr;
-          gap: 6px;
-        }
-        .checklist-item {
-          font-size: 0.9rem;
-        }
-        .btn-more {
-          padding: 11px 24px;
-          font-size: 0.9rem;
-          width: 100%;
-          justify-content: center;
+        .testimonial-info blockquote {
+          font-size: 16px;
         }
       }
 
-      @media (max-width: 360px) {
-        .feature-card {
-          padding: 18px 14px;
-        }
-        .feature-card .icon-wrapper {
-          width: 42px;
-          height: 42px;
-          font-size: 18px;
-        }
-        .about-image-wrapper img {
-          min-height: 180px;
-        }
-        .counter-badge {
-          padding: 8px 12px;
-        }
-        .counter-badge .number {
-          font-size: 1.4rem;
-        }
+      /* ===== ANIMATION UTILITY ===== */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: all 0.7s cubic-bezier(0.2, 0.9, 0.3, 1);
       }
+      .fade-up.animated {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .swiper {
+        overflow: hidden;
+      }
+      .swiper-wrapper {
+        display: flex;
+      }
+      .swiper-slide {
+        flex-shrink: 0;
+        width: 100%;
+        height: auto;
+      }
+
+      /* hover pause */
+      .testimonial-wrapper:hover .swiper-autoplay {
+        animation-play-state: paused;
+      }
+      /* ensure swiper autoplay pauses on hover via JS as well */
     </style>
   </head>
   <body>
-    <!-- ===== FEATURES + ABOUT SECTION – FINANCE / INVESTMENT (RED ACCENT) ===== -->
-    <section class="features-about-section">
-      <div class="container">
-        <!-- ===== FEATURES GRID – finance & investment ===== -->
-        <div class="features-grid">
-          <!-- Card 1 -->
-          <div class="feature-card">
-            <div class="icon-wrapper">
-              <i class="fas fa-chart-line"></i>
-            </div>
-            <h3>Market Intelligence</h3>
-            <p>
-              Real-time analytics and data-driven insights to navigate global
-              markets with precision and confidence.
-            </p>
+    <section class="body-testimonial">
+      <div class="container-testimonial">
+        <!-- ===== HEADER ===== -->
+        <div class="section-head fade-up">
+          <div class="left">
+            <h6>✦ Testimonials</h6>
+            <h2>Indian clients <span>trust</span> us</h2>
           </div>
-          <!-- Card 2 -->
-          <div class="feature-card">
-            <div class="icon-wrapper">
-              <i class="fas fa-hand-holding-usd"></i>
-            </div>
-            <h3>Smart Portfolio</h3>
-            <p>
-              Diversified investment strategies tailored to your goals,
-              balancing risk and reward for long-term growth.
-            </p>
-          </div>
-          <!-- Card 3 -->
-          <div class="feature-card">
-            <div class="icon-wrapper">
-              <i class="fas fa-shield-alt"></i>
-            </div>
-            <h3>Secure & Transparent</h3>
-            <p>
-              Bank-grade security and full transparency on fees, performance,
-              and asset allocation at every step.
-            </p>
+          <div class="desc">
+            Real stories from people across India who found clarity, confidence,
+            and a partner in their financial journey.
           </div>
         </div>
 
-        <!-- ===== ABOUT SECTION – finance/investment content ===== -->
-        <div class="about-row">
-          <!-- LEFT: Image with counter -->
-          <div class="about-image-wrapper">
-            <img
-              src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/portrait-of-a-positive-successful-indian-or-arabian-trader-stock-market-broker-investor-sitting.jpg"
-              alt="Portrait of a positive successful Indian or Arabian trader, stock market broker, investor, sitting"
-            />
-            <div class="counter-badge">
-              <div class="number">25<span>+</span></div>
-              <div class="label">Years of Financial Excellence</div>
+        <!-- ===== SLIDER WRAPPER ===== -->
+        <div class="testimonial-wrapper" id="testimonialWrapper">
+          <div class="swiper testimonialSwiper">
+            <div class="swiper-wrapper">
+              <!-- slide 1 -->
+              <div class="swiper-slide">
+                <div class="testimonial-slide">
+                  <div class="testimonial-img">
+                    <img
+                      src="https://randomuser.me/api/portraits/women/44.jpg"
+                      alt="Priya Sharma"
+                    />
+                  </div>
+                  <div class="testimonial-info">
+                    <p class="tagline">confidence · clarity</p>
+                    <blockquote>
+                      “The team helped me plan my retirement with confidence.
+                      Their personalised approach made all the difference. I
+                      feel secure about my family's future.”
+                    </blockquote>
+                    <div class="person-row">
+                      <div>
+                        <div class="name">Priya Sharma</div>
+                        <div class="location">Mumbai, India</div>
+                      </div>
+                      <div class="quote-icon">
+                        <svg viewBox="0 0 43 38" fill="none">
+                          <path
+                            d="M19.2291 14.229C19.2291 20.8709 17.6233 26.0703 14.4117 29.8272C11.2 33.5841 6.68822 36.0531 0.876244 37.2343V30.4171C5.28972 29.064 8.25971 26.6176 9.7862 23.078C10.6236 21.3935 10.9863 19.5127 10.8351 17.6376H0.548283L0.548283 0.39867L19.2291 0.39867V14.229ZM42.9883 14.229C42.9883 20.7836 41.4261 25.962 38.3018 29.7642C35.1775 33.5664 30.6221 36.0571 24.6354 37.2363V30.4191C29.0929 29.0193 32.0862 26.6159 33.6154 23.209C34.3942 21.4604 34.7318 19.5472 34.5983 17.6376L24.3075 17.6376V0.39867H42.9883L42.9883 14.229Z"
+                            fill="#b91c1c"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- slide 2 -->
+              <div class="swiper-slide">
+                <div class="testimonial-slide">
+                  <div class="testimonial-img">
+                    <img
+                      src="https://randomuser.me/api/portraits/men/32.jpg"
+                      alt="Rahul Verma"
+                    />
+                  </div>
+                  <div class="testimonial-info">
+                    <p class="tagline">trust · growth</p>
+                    <blockquote>
+                      “I was confused about investments, but the advisors made
+                      it simple. Their expert guidance helped me grow my savings
+                      while keeping risks low. Highly recommend!”
+                    </blockquote>
+                    <div class="person-row">
+                      <div>
+                        <div class="name">Rahul Verma</div>
+                        <div class="location">Delhi, India</div>
+                      </div>
+                      <div class="quote-icon">
+                        <svg viewBox="0 0 43 38" fill="none">
+                          <path
+                            d="M19.2291 14.229C19.2291 20.8709 17.6233 26.0703 14.4117 29.8272C11.2 33.5841 6.68822 36.0531 0.876244 37.2343V30.4171C5.28972 29.064 8.25971 26.6176 9.7862 23.078C10.6236 21.3935 10.9863 19.5127 10.8351 17.6376H0.548283L0.548283 0.39867L19.2291 0.39867V14.229ZM42.9883 14.229C42.9883 20.7836 41.4261 25.962 38.3018 29.7642C35.1775 33.5664 30.6221 36.0571 24.6354 37.2363V30.4191C29.0929 29.0193 32.0862 26.6159 33.6154 23.209C34.3942 21.4604 34.7318 19.5472 34.5983 17.6376L24.3075 17.6376V0.39867H42.9883L42.9883 14.229Z"
+                            fill="#b91c1c"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- slide 3 -->
+              <div class="swiper-slide">
+                <div class="testimonial-slide">
+                  <div class="testimonial-img">
+                    <img
+                      src="https://randomuser.me/api/portraits/women/68.jpg"
+                      alt="Ananya Reddy"
+                    />
+                  </div>
+                  <div class="testimonial-info">
+                    <p class="tagline">freedom · peace</p>
+                    <blockquote>
+                      “As a single mother, I was worried about my daughter's
+                      education fund. The team created a solid plan that gave me
+                      peace of mind. Truly life-changing!”
+                    </blockquote>
+                    <div class="person-row">
+                      <div>
+                        <div class="name">Ananya Reddy</div>
+                        <div class="location">Hyderabad, India</div>
+                      </div>
+                      <div class="quote-icon">
+                        <svg viewBox="0 0 43 38" fill="none">
+                          <path
+                            d="M19.2291 14.229C19.2291 20.8709 17.6233 26.0703 14.4117 29.8272C11.2 33.5841 6.68822 36.0531 0.876244 37.2343V30.4171C5.28972 29.064 8.25971 26.6176 9.7862 23.078C10.6236 21.3935 10.9863 19.5127 10.8351 17.6376H0.548283L0.548283 0.39867L19.2291 0.39867V14.229ZM42.9883 14.229C42.9883 20.7836 41.4261 25.962 38.3018 29.7642C35.1775 33.5664 30.6221 36.0571 24.6354 37.2363V30.4191C29.0929 29.0193 32.0862 26.6159 33.6154 23.209C34.3942 21.4604 34.7318 19.5472 34.5983 17.6376L24.3075 17.6376V0.39867H42.9883L42.9883 14.229Z"
+                            fill="#b91c1c"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- slide 4 -->
+              <div class="swiper-slide">
+                <div class="testimonial-slide">
+                  <div class="testimonial-img">
+                    <img
+                      src="https://randomuser.me/api/portraits/men/45.jpg"
+                      alt="Vikram Singh"
+                    />
+                  </div>
+                  <div class="testimonial-info">
+                    <p class="tagline">legacy · strategy</p>
+                    <blockquote>
+                      “I was looking for a trusted advisor to manage my business
+                      wealth. Their expertise in tax planning and investment
+                      strategy is unmatched. My profits have grown
+                      significantly.”
+                    </blockquote>
+                    <div class="person-row">
+                      <div>
+                        <div class="name">Vikram Singh</div>
+                        <div class="location">Jaipur, India</div>
+                      </div>
+                      <div class="quote-icon">
+                        <svg viewBox="0 0 43 38" fill="none">
+                          <path
+                            d="M19.2291 14.229C19.2291 20.8709 17.6233 26.0703 14.4117 29.8272C11.2 33.5841 6.68822 36.0531 0.876244 37.2343V30.4171C5.28972 29.064 8.25971 26.6176 9.7862 23.078C10.6236 21.3935 10.9863 19.5127 10.8351 17.6376H0.548283L0.548283 0.39867L19.2291 0.39867V14.229ZM42.9883 14.229C42.9883 20.7836 41.4261 25.962 38.3018 29.7642C35.1775 33.5664 30.6221 36.0571 24.6354 37.2363V30.4191C29.0929 29.0193 32.0862 26.6159 33.6154 23.209C34.3942 21.4604 34.7318 19.5472 34.5983 17.6376L24.3075 17.6376V0.39867H42.9883L42.9883 14.229Z"
+                            fill="#b91c1c"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- slide 5 -->
+              <div class="swiper-slide">
+                <div class="testimonial-slide">
+                  <div class="testimonial-img">
+                    <img
+                      src="https://randomuser.me/api/portraits/women/90.jpg"
+                      alt="Meera Iyer"
+                    />
+                  </div>
+                  <div class="testimonial-info">
+                    <p class="tagline">empowerment · wisdom</p>
+                    <blockquote>
+                      “I was new to investing, but the advisors were patient and
+                      clear. They created a diversified portfolio that aligns
+                      with my goals. I feel empowered and confident.”
+                    </blockquote>
+                    <div class="person-row">
+                      <div>
+                        <div class="name">Meera Iyer</div>
+                        <div class="location">Chennai, India</div>
+                      </div>
+                      <div class="quote-icon">
+                        <svg viewBox="0 0 43 38" fill="none">
+                          <path
+                            d="M19.2291 14.229C19.2291 20.8709 17.6233 26.0703 14.4117 29.8272C11.2 33.5841 6.68822 36.0531 0.876244 37.2343V30.4171C5.28972 29.064 8.25971 26.6176 9.7862 23.078C10.6236 21.3935 10.9863 19.5127 10.8351 17.6376H0.548283L0.548283 0.39867L19.2291 0.39867V14.229ZM42.9883 14.229C42.9883 20.7836 41.4261 25.962 38.3018 29.7642C35.1775 33.5664 30.6221 36.0571 24.6354 37.2363V30.4191C29.0929 29.0193 32.0862 26.6159 33.6154 23.209C34.3942 21.4604 34.7318 19.5472 34.5983 17.6376L24.3075 17.6376V0.39867H42.9883L42.9883 14.229Z"
+                            fill="#b91c1c"
+                          />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
-          <!-- RIGHT: Content – finance & investment -->
-          <div class="about-content">
-            <div class="tag">Who We Are</div>
-            <h2>
-              Building <span>wealth</span>, one strategic investment at a time
-            </h2>
-            <p class="description">
-              With a legacy of trust and performance, we empower investors with
-              institutional-grade research, personalized portfolios, and a
-              relentless focus on long-term value creation.
-            </p>
-
-            <!-- Checklist 2 columns – finance focused -->
-            <div class="checklist-grid">
-              <div class="checklist-item">
-                <i class="fas fa-check"></i> Institutional research
-              </div>
-              <div class="checklist-item">
-                <i class="fas fa-check"></i> Global market access
-              </div>
-              <div class="checklist-item">
-                <i class="fas fa-check"></i> Risk-managed strategies
-              </div>
-              <div class="checklist-item">
-                <i class="fas fa-check"></i> Tax-efficient investing
-              </div>
-              <div class="checklist-item">
-                <i class="fas fa-check"></i> 24/7 portfolio monitoring
-              </div>
-              <div class="checklist-item">
-                <i class="fas fa-check"></i> Dedicated advisory team
-              </div>
+          <!-- ===== CONTROLLER ===== -->
+          <div class="testimonial-controller">
+            <div class="btn-group">
+              <button class="prev-btn" aria-label="Previous">
+                <svg width="12" height="18" viewBox="0 0 10 18" fill="none">
+                  <path
+                    d="M9.00928 0.73999L1.00928 8.73999L9.00928 16.74"
+                    stroke="#1a1a1a"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <button class="next-btn" aria-label="Next">
+                <svg width="12" height="18" viewBox="0 0 10 18" fill="none">
+                  <path
+                    d="M1.00928 0.73999L9.00928 8.73999L1.00928 16.74"
+                    stroke="#1a1a1a"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
             </div>
-
-            <!-- Button -->
-            <a href="#" class="btn-more">
-              Explore Our Approach <i class="fas fa-chevron-right"></i>
-            </a>
+            <div class="counter">
+              <p class="big">500+</p>
+              <p class="small">Indian clients</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- ===== SWIPER & SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      (function () {
+        "use strict";
+
+        const swiperEl = document.querySelector(".testimonialSwiper");
+        if (!swiperEl) return;
+
+        // ---------- SWIPER ----------
+        const swiper = new Swiper(swiperEl, {
+          slidesPerView: 1,
+          spaceBetween: 0,
+          loop: true,
+          autoplay: {
+            delay: 4500,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true, // 👈 stops on hover (native)
+          },
+          speed: 550,
+          effect: "slide",
+          allowTouchMove: true,
+          navigation: {
+            nextEl: ".next-btn",
+            prevEl: ".prev-btn",
+          },
+          on: {
+            init: function () {
+              animateSlide(this.slides[this.activeIndex]);
+            },
+            slideChangeTransitionStart: function () {
+              const info = this.slides[this.activeIndex].querySelectorAll(
+                ".tagline, blockquote, .person-row, .quote-icon svg",
+              );
+              info.forEach((el) => el.classList.remove("animated"));
+            },
+            slideChangeTransitionEnd: function () {
+              animateSlide(this.slides[this.activeIndex]);
+            },
+          },
+        });
+
+        // ---------- ANIMATE SLIDE CONTENT ----------
+        function animateSlide(slide) {
+          const tag = slide.querySelector(".tagline");
+          const quote = slide.querySelector("blockquote");
+          const row = slide.querySelector(".person-row");
+          const icon = slide.querySelector(".quote-icon svg");
+
+          if (tag) setTimeout(() => tag.classList.add("animated"), 40);
+          if (quote) setTimeout(() => quote.classList.add("animated"), 140);
+          if (row) setTimeout(() => row.classList.add("animated"), 240);
+          if (icon) setTimeout(() => icon.classList.add("animated"), 340);
+        }
+
+        // ---------- HEADER FADE (Intersection Observer) ----------
+        const header = document.querySelector(".section-head");
+        if (header) {
+          const obs = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((e) => {
+                if (e.isIntersecting) e.target.classList.add("animated");
+              });
+            },
+            { threshold: 0.2 },
+          );
+          obs.observe(header);
+        }
+
+        // ---------- HOVER PAUSE (fallback / extra) ----------
+        const wrapper = document.getElementById("testimonialWrapper");
+        if (wrapper) {
+          wrapper.addEventListener("mouseenter", () => {
+            swiper.autoplay.stop();
+          });
+          wrapper.addEventListener("mouseleave", () => {
+            swiper.autoplay.start();
+          });
+        }
+
+        // expose for resize
+        window.testSwiper = swiper;
+      })();
+    </script>
   </body>
 </html>
+<script
+  type="module"
+  src="https://widgets.tradingview-widget.com/w/en/tv-ticker-tape.js"
+></script>

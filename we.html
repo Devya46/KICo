@@ -3,497 +3,462 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Trust & Why Choose Us – Indian Finance</title>
-    <!-- Font Awesome -->
+    <title>Why Investors Trust Us · full width · counting numbers</title>
+    <!-- Font Awesome Icons (free) -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
     <style>
-      /* ===== RESET & BASE ===== */
-      /* * {
+      * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
       }
-      body {
-        font-family: "Sora", "Inter", system-ui, sans-serif;
-        background: #ffffff;
-        color: #1a1a1a;
-      }
-      a {
-        text-decoration: none;
-        color: inherit;
-      }
-      img {
-        max-width: 100%;
-        display: block;
-      } */
 
-      /* ===== SECTION WRAPPER ===== */
-      .trust-choose-section {
-        background: #ffffff;
-        padding: 80px 0 60px;
-        width: 100%;
-      }
+      .body-trustt {
+        background: #f2f4f8; /* subtle off-white page background */
 
-      .container-wcu {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 20px;
-      }
-
-      /* ===== TRUST SECTION ===== */
-      .trust-section-wcu {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 50px;
-        align-items: center;
-        margin-bottom: 80px;
-        padding-bottom: 60px;
-        border-bottom: 1px solid #eee;
-      }
-
-      /* Trust Left */
-      .trust-left-wcu {
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-      }
-      .trust-left-wcu .trust-headline {
-        font-size: clamp(2rem, 3.5vw, 3rem);
-        font-weight: 700;
-        line-height: 1.2;
-        margin-bottom: 16px;
-        color: #1a1a1a;
-      }
-      .trust-left-wcu .trust-headline span {
-        color: #e63946; /* India-inspired red */
-      }
-      .trust-left-wcu p {
-        color: #5a5a5a;
-        line-height: 1.7;
-        font-size: 1rem;
-        max-width: 500px;
-      }
-
-      /* Trust Right - Client Logos Grid */
-      .trust-right-wcu {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-        opacity: 0;
-        animation: fadeInRight 0.8s ease forwards;
-        animation-delay: 0.3s;
-      }
-      .trust-logo-item {
-        background: #f8f8f8;
-        border-radius: 12px;
-        padding: 20px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.3s ease;
-        border: 1px solid #f0f0f0;
-        min-height: 80px;
-      }
-      .trust-logo-item:hover {
-        border-color: #e63946;
-        transform: scale(1.03);
-        box-shadow: 0 4px 20px rgba(230, 57, 70, 0.06);
-      }
-      .trust-logo-item img {
-        max-width: 100%;
-        max-height: 50px;
-        width: auto;
-        height: auto;
-        object-fit: contain;
-      }
-
-      /* ===== WHY CHOOSE US SECTION (2 columns) ===== */
-      .why-row {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 50px;
-        align-items: center;
-      }
-
-      /* LEFT COLUMN - Image */
-      .why-image-wrapper {
-        position: relative;
-        border-radius: 20px;
-        overflow: hidden;
-        background: #f5f5f5;
-        border: 1px solid #e8e8e8;
-        opacity: 0;
-        animation: fadeInLeft 1s ease forwards;
-        animation-delay: 0.2s;
-      }
-      .why-image-wrapper img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        min-height: 400px;
-        display: block;
-      }
-      /* Floating ornament on image */
-      .floating-ornament {
-        position: absolute;
-        top: 20px;
-        right: 20px;
-        width: 60px;
-        opacity: 0;
-        animation: bounceInDown 1s ease forwards;
-        animation-delay: 0.6s;
-      }
-
-      /* RIGHT COLUMN - Content */
-      .why-content {
-        opacity: 0;
-        animation: fadeInRight 1s ease forwards;
-        animation-delay: 0.4s;
-      }
-      .why-content .tag {
-        display: inline-block;
-        font-size: 0.85rem;
-        font-weight: 600;
-        color: #e63946;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        margin-bottom: 12px;
-        background: rgba(230, 57, 70, 0.06);
-        padding: 4px 16px;
-        border-radius: 50px;
-        border: 1px solid rgba(230, 57, 70, 0.1);
-      }
-      .why-content h2 {
-        font-size: clamp(2rem, 3.5vw, 2.8rem);
-        font-weight: 700;
-        line-height: 1.2;
-        margin-bottom: 16px;
-        color: #1a1a1a;
-      }
-      .why-content h2 span {
-        color: #e63946;
-      }
-      .why-content .description {
-        color: #5a5a5a;
-        line-height: 1.8;
-        margin-bottom: 30px;
-        font-size: 1rem;
-      }
-
-      /* Feature items with icon */
-      .why-features {
         display: flex;
         flex-direction: column;
-        gap: 20px;
+        align-items: center;
+
+        padding: 0;
       }
-      .why-feature-item {
+
+      /* FULL WIDTH – no card, pure white background */
+      .trust-full {
+        width: 100%;
+        background: #ffffff;
+        padding: 3.5rem 3rem 4rem;
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.02);
+      }
+
+      .container-trustt {
+        max-width: 1129px;
+        margin: 0 auto;
+      }
+
+      /* section title */
+      .section-title {
+        font-size: 2.6rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: #0b1a2f;
+        margin-bottom: 0.3rem;
         display: flex;
-        gap: 16px;
-        align-items: flex-start;
+        align-items: center;
+        gap: 0.8rem;
       }
-      .why-feature-item .check-icon {
-        width: 32px;
-        height: 32px;
-        min-width: 32px;
-        background: rgb(230 1 18);
-        border-radius: 17%;
+      .section-title i {
+        color: #d32f2f;
+        font-size: 2.4rem;
+      }
+
+      .subhead {
+        color: #4a5a6e;
+        font-size: 1.15rem;
+        font-weight: 400;
+        margin-bottom: 3rem;
+        border-left: 5px solid #d32f2f;
+        padding-left: 1.5rem;
+        background: #fcfcfd;
+        border-radius: 0 14px 14px 0;
+        line-height: 1.6;
+        max-width: 780px;
+      }
+
+      /* grid: trust pillars */
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 2rem;
+        margin-bottom: 4rem;
+      }
+
+      .pillar-item {
+        background: #fafbfc;
+        border-radius: 32px;
+        padding: 1.8rem 0.8rem 1.6rem;
+        text-align: center;
+        transition: all 0.2s ease;
+        border: 1px solid #f0f2f5;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.01);
+      }
+      .pillar-item:hover {
+        background: #ffffff;
+        border-color: #d32f2f;
+        box-shadow: 0 12px 24px -12px rgba(211, 47, 47, 0.12);
+      }
+
+      .pillar-item i {
+        font-size: 2.2rem;
+        color: #d32f2f;
+        background: #fff0f0;
+        padding: 0.8rem;
+        border-radius: 60px;
+        width: 72px;
+        height: 72px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1rem;
+        transition: 0.15s;
+      }
+      .pillar-item:hover i {
+        background: #d32f2f;
+        color: white;
+      }
+
+      .pillar-item h4 {
+        font-weight: 600;
+        font-size: 1.05rem;
+        color: #0b1a2f;
+        margin-bottom: 0.3rem;
+      }
+      .pillar-item p {
+        font-size: 0.9rem;
+        color: #4f5f73;
+        line-height: 1.4;
+        max-width: 180px;
+        margin: 0 auto;
+      }
+
+      /* ——— STATS ROW (red & white) ——— */
+      .stats-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: stretch;
+        gap: 1.8rem 1.2rem;
+        background: #fafbfc;
+        border-radius: 48px;
+        padding: 2.4rem 2.8rem;
+        margin: 2.2rem 0 3rem;
+        border: 1px solid #f0f2f5;
+      }
+
+      .stat-block {
+        flex: 1 0 160px;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        min-width: 170px;
+        background: white;
+        padding: 0.7rem 1.8rem 0.7rem 1rem;
+        border-radius: 80px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        border: 1px solid #f0f2f5;
+        transition: 0.15s;
+      }
+      .stat-block:hover {
+        border-color: #d32f2f;
+        background: #fffbfb;
+        transform: translateY(-2px);
+      }
+
+      .stat-icon {
+        background: #d32f2f;
+        color: white;
+        width: 58px;
+        height: 58px;
+        border-radius: 60px;
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #ffffff;
-        font-size: 19px;
-        margin-top: 1px;
+        font-size: 1.8rem;
+        flex-shrink: 0;
+        box-shadow: 0 8px 14px -6px rgba(211, 47, 47, 0.25);
+        transition: 0.15s;
       }
-      .why-feature-item .feature-text h4 {
-        font-size: 1.05rem;
+      /* inverted: white bg, red icon */
+      .stat-block.inverted .stat-icon {
+        background: white;
+        color: #d32f2f;
+        border: 2px solid #d32f2f;
+        box-shadow: none;
+      }
+
+      .stat-content {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+      }
+      .stat-number {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #0b1a2f;
+        letter-spacing: -0.02em;
+        font-variant-numeric: tabular-nums;
+      }
+      .stat-label {
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: #5b6d82;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+
+      /* ——— BOTTOM: one-stop & expert ——— */
+      .bottom-trust {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1.8rem;
+        margin-top: 1.5rem;
+      }
+
+      .badge-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+      }
+      .badge {
+        background: #f7f8fa;
+        padding: 0.6rem 1.8rem 0.6rem 1.2rem;
+        border-radius: 40px;
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: #1d2b3f;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        border: 1px solid #e9ecf0;
+      }
+      .badge i {
+        color: #d32f2f;
+        font-size: 1.1rem;
+      }
+
+      .expert-tag {
+        background: #d32f2f;
+        color: white;
+        padding: 0.7rem 2.2rem;
+        border-radius: 60px;
         font-weight: 600;
-        color: #1a1a1a;
-        margin-bottom: 4px;
+        font-size: 1rem;
+        letter-spacing: 0.3px;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        box-shadow: 0 8px 18px -6px rgba(211, 47, 47, 0.3);
       }
-      .why-feature-item .feature-text p {
-        color: #5a5a5a;
-        line-height: 1.6;
-        font-size: 0.92rem;
-      }
-
-      /* ===== ANIMATIONS ===== */
-      @keyframes fadeInUp {
-        from {
-          opacity: 0;
-          transform: translateY(30px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      @keyframes fadeInRight {
-        from {
-          opacity: 0;
-          transform: translateX(40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-      @keyframes fadeInLeft {
-        from {
-          opacity: 0;
-          transform: translateX(-40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-      @keyframes bounceInDown {
-        0% {
-          opacity: 0;
-          transform: translateY(-40px);
-          animation-timing-function: ease-in;
-        }
-        60% {
-          opacity: 1;
-          transform: translateY(10px);
-          animation-timing-function: ease-out;
-        }
-        80% {
-          transform: translateY(-4px);
-        }
-        100% {
-          opacity: 1;
-          transform: translateY(0);
-        }
+      .expert-tag i {
+        font-size: 1.1rem;
       }
 
-      /* ===== RESPONSIVE ===== */
-      @media (max-width: 992px) {
-        .trust-section-wcu {
-          grid-template-columns: 1fr;
-          gap: 30px;
-        }
-        .trust-right-wcu {
-          grid-template-columns: repeat(3, 1fr);
-        }
-        .why-row {
-          grid-template-columns: 1fr;
-          gap: 30px;
-        }
+      /* footnote */
+      .footnote {
+        margin-top: 2.8rem;
+        border-top: 1px solid #edf0f5;
+        padding-top: 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        color: #2d4059;
+        font-weight: 500;
+        font-size: 0.95rem;
+        align-items: center;
+      }
+      .footnote i {
+        color: #d32f2f;
+        margin-right: 0.3rem;
       }
 
-      @media (max-width: 768px) {
-        .trust-section-wcu {
-          margin-bottom: 50px;
-          padding-bottom: 40px;
+      /* responsive */
+      @media (max-width: 800px) {
+        .trust-full {
+          padding: 2.5rem 1.5rem;
         }
-        .trust-right-wcu {
-          grid-template-columns: repeat(2, 1fr);
-          gap: 15px;
-        }
-        .trust-logo-item {
-          padding: 15px;
-          min-height: 60px;
-        }
-        .why-image-wrapper img {
-          min-height: 280px;
-        }
-        .floating-ornament {
-          width: 40px;
-          top: 12px;
-          right: 12px;
-        }
-        .why-features {
-          gap: 16px;
-        }
-      }
-
-      @media (max-width: 480px) {
-        .trust-choose-section {
-          padding: 50px 0 40px;
-        }
-        .trust-left-wcu .trust-headline {
-          font-size: 1.8rem;
-        }
-        .trust-right-wcu {
-          grid-template-columns: 1fr 1fr;
-          gap: 10px;
-        }
-        .trust-logo-item {
-          padding: 12px;
-          min-height: 50px;
-          border-radius: 8px;
-        }
-        .trust-logo-item img {
-          max-height: 35px;
-        }
-        .why-image-wrapper img {
-          min-height: 220px;
-        }
-        .why-content h2 {
-          font-size: 1.8rem;
-        }
-        .why-feature-item {
+        .stats-row {
           flex-direction: column;
-          gap: 8px;
+          align-items: stretch;
+          gap: 1rem;
+          padding: 1.8rem;
         }
-        .why-feature-item .check-icon {
-          width: 28px;
-          height: 28px;
-          min-width: 28px;
-          font-size: 12px;
+        .stat-block {
+          width: 100%;
+          min-width: unset;
         }
-        .why-feature-item .feature-text h4 {
-          font-size: 1rem;
+        .bottom-trust {
+          flex-direction: column;
+          align-items: flex-start;
         }
-        .floating-ornament {
-          width: 30px;
-          top: 8px;
-          right: 8px;
+        .section-title {
+          font-size: 2rem;
         }
       }
-
-      @media (max-width: 360px) {
-        .trust-right-wcu {
-          grid-template-columns: 1fr 1fr;
-          gap: 8px;
+      @media (max-width: 480px) {
+        .stat-block {
+          padding: 0.5rem 1.2rem 0.5rem 0.6rem;
         }
-        .trust-logo-item {
-          padding: 10px;
-          min-height: 40px;
+        .stat-icon {
+          width: 48px;
+          height: 48px;
+          font-size: 1.4rem;
         }
-        .trust-logo-item img {
-          max-height: 28px;
+        .stat-number {
+          font-size: 1.5rem;
         }
       }
     </style>
   </head>
   <body>
-    <!-- ===== TRUST + WHY CHOOSE US SECTION ===== -->
-    <section class="trust-choose-section">
-      <div class="container-wcu">
-        <!-- ===== TRUST SECTION ===== -->
-        <div class="trust-section-wcu">
-          <!-- Left: Text -->
-          <div class="trust-left-wcu">
-            <h2 class="trust-headline">
-              Invoux is trusted by <span>4+ Thousand</span> Indian investors in
-              5+ countries
-            </h2>
-            <p>
-              Join the investors who trust Kailash Investment Co. for
-              transparent, secure, and growth-driven investment solutions across
-              equity, mutual funds and fixed income.
-            </p>
+    <section class="body-trustt">
+      <div class="trust-full">
+        <div class="container-trustt">
+          <!-- header -->
+          <div class="section-title">
+            <i class="fas fa-shield-alt"></i> Why Investors Trust Us
           </div>
-          <!-- Right: Logo Grid (Indian brands + global) -->
-          <div class="trust-right-wcu">
-            <div class="trust-logo-item">
-              <img
-                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-3.png"
-                alt="SBI Mutual Fund"
-              />
-            </div>
-            <div class="trust-logo-item">
-              <img
-                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-6.png"
-                alt="HDFC Securities"
-              />
-            </div>
-            <div class="trust-logo-item">
-              <img
-                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-1.png"
-                alt="ICICI Prudential"
-              />
-            </div>
-            <div class="trust-logo-item">
-              <img
-                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-5.png"
-                alt="Kotak Mahindra"
-              />
-            </div>
-            <div class="trust-logo-item">
-              <img
-                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-2.png"
-                alt="Aditya Birla Sun Life"
-              />
-            </div>
-            <div class="trust-logo-item">
-              <img
-                src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-4.png"
-                alt="Axis Mutual Fund"
-              />
-            </div>
-          </div>
-        </div>
-
-        <!-- ===== WHY CHOOSE US SECTION ===== -->
-        <div class="why-row">
-          <!-- LEFT: Image (Indian context) -->
-          <div class="why-image-wrapper">
-            <img
-              src="Photos/wcu-2.png"
-              alt="Indian investor celebrating financial growth with tablet"
-            />
-            <!-- <img
-              class="floating-ornament"
-              src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Or_1-1.png"
-              alt="ornament"
-            /> -->
+          <div class="subhead">
+            <i
+              class="fas fa-check-circle"
+              style="color: #d32f2f; margin-right: 8px"
+            ></i>
+            Certified professionals · transparent process · long‑term wealth
+            planning
           </div>
 
-          <!-- RIGHT: Content -->
-          <div class="why-content">
-            <div class="tag">Why Choose Us</div>
-            <h2>
-              Invest with a <span>calculated</span> mind, grow with
-              <span>Bharat's</span> wealth
-            </h2>
-            <p class="description">
-              We combine local expertise with global best practices — offering
-              Indian investors a seamless, transparent, and low-cost investment
-              experience.
-            </p>
+          <!-- trust pillars -->
+          <div class="trust-grid">
+            <div class="pillar-item">
+              <i class="fas fa-user-tie"></i>
+              <h4>Certified Financial</h4>
+              <p>Professionals with top credentials</p>
+            </div>
+            <div class="pillar-item">
+              <i class="fas fa-lock"></i>
+              <h4>Secure & Transparent</h4>
+              <p>Process &amp; clear communication</p>
+            </div>
+            <div class="pillar-item">
+              <i class="fas fa-handshake"></i>
+              <h4>Personalized RM</h4>
+              <p>Dedicated relationship manager</p>
+            </div>
+            <div class="pillar-item">
+              <i class="fas fa-chart-pie"></i>
+              <h4>Regular Reviews</h4>
+              <p>Portfolio check‑ins &amp; rebalancing</p>
+            </div>
+            <div class="pillar-item">
+              <i class="fas fa-seedling"></i>
+              <h4>Long‑Term Wealth</h4>
+              <p>Planning for generations</p>
+            </div>
+          </div>
 
-            <!-- Feature Items (Indian finance flavour) -->
-            <div class="why-features">
-              <div class="why-feature-item">
-                <div class="check-icon"><i class="fas fa-check"></i></div>
-                <div class="feature-text">
-                  <h4>Smart tools for every Indian investor</h4>
-                  <p>
-                    From SIP calculators to stock screeners — our platform
-                    empowers you to make data-driven decisions with confidence.
-                  </p>
-                </div>
+          <!-- ====== STATS ROW – COUNTING NUMBERS (0 → target) ====== -->
+          <div class="stats-row">
+            <!-- 1) 25+ Years -->
+            <div class="stat-block">
+              <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+              <div class="stat-content">
+                <span class="stat-number" data-count="25">0</span>
+                <span class="stat-label">Years of Experience</span>
               </div>
-              <div class="why-feature-item">
-                <div class="check-icon"><i class="fas fa-check"></i></div>
-                <div class="feature-text">
-                  <h4>Beginner-friendly, expert-approved</h4>
-                  <p>
-                    Whether you're a new investor or a seasoned trader, our
-                    intuitive interface and educational resources make investing
-                    easy.
-                  </p>
-                </div>
+            </div>
+
+            <!-- 2) 12,000+ Clients Served -->
+            <div class="stat-block">
+              <div class="stat-icon"><i class="fas fa-users"></i></div>
+              <div class="stat-content">
+                <span class="stat-number" data-count="12000">0</span>
+                <span class="stat-label">Clients Served</span>
               </div>
-              <div class="why-feature-item">
-                <div class="check-icon"><i class="fas fa-check"></i></div>
-                <div class="feature-text">
-                  <h4>Multiple markets, one unified portfolio</h4>
-                  <p>
-                    Track equity, mutual funds, bonds, and fixed deposits across
-                    Indian and global exchanges — all in one place.
-                  </p>
-                </div>
+            </div>
+
+            <!-- 3) 4,000+ Active Clients (inverted) -->
+            <div class="stat-block inverted">
+              <div class="stat-icon"><i class="fas fa-user-check"></i></div>
+              <div class="stat-content">
+                <span class="stat-number" data-count="4000">0</span>
+                <span class="stat-label">Active Clients</span>
               </div>
+            </div>
+
+            <!-- 4) One‑Stop (inverted) -->
+            <div class="stat-block inverted">
+              <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+              <div class="stat-content">
+                <span class="stat-number" data-count="1">0</span>
+                <span class="stat-label">Financial Solutions</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- bottom -->
+          <div class="bottom-trust">
+            <div class="badge-group">
+              <span class="badge"
+                ><i class="fas fa-circle-check"></i> One‑Stop Financial
+                Solutions</span
+              >
+              <span class="badge"
+                ><i class="fas fa-star"></i> 4.9 / 5 client rating</span
+              >
+              <span class="badge"
+                ><i class="fas fa-phone"></i> 24/7 support</span
+              >
+            </div>
+            <div class="expert-tag">
+              <i class="fas fa-user-graduate"></i> Expert Financial Advisors
             </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- COUNTING SCRIPT (0 → target) -->
+    <script>
+      (function () {
+        // Select all stat numbers that have a data-count attribute
+        const counters = document.querySelectorAll(".stat-number[data-count]");
+
+        // Configuration: duration (ms) and easing
+        const DURATION = 2000; // 2 seconds
+
+        counters.forEach((counter) => {
+          const target = parseFloat(counter.getAttribute("data-count"));
+          if (isNaN(target)) return;
+
+          // For decimals (like 4.9) we keep one decimal, but all our targets are integers.
+          const isFloat = target % 1 !== 0;
+          const start = 0;
+          const startTime = performance.now();
+
+          // Format the number: add commas for thousands, keep integer
+          function formatNumber(num) {
+            if (isFloat) {
+              return num.toFixed(1);
+            }
+            return Math.floor(num).toLocaleString("en-US");
+          }
+
+          function updateCounter(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / DURATION, 1);
+
+            // Ease-out cubic: f(t) = 1 - (1-t)^3
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const currentValue = start + (target - start) * eased;
+
+            if (progress < 1) {
+              counter.textContent = formatNumber(currentValue);
+              requestAnimationFrame(updateCounter);
+            } else {
+              // final value: ensure exact target
+              counter.textContent = formatNumber(target);
+            }
+          }
+
+          // Start animation
+          requestAnimationFrame(updateCounter);
+        });
+      })();
+    </script>
   </body>
 </html>
