@@ -3321,15 +3321,14 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        margin: 1rem;
+        /* margin: 4rem 2rem; */
       }
 
       /* ----- main section: full width, background image (red) ----- */
       .process-section {
         width: 100%;
-        max-width: 1160px;
-        border-radius: 2.5rem;
-        padding: 15px 60px;
+       max-width: 1660px;
+    padding: 60px 135px 40px;
         background-position: center;
         background:
           radial-gradient(circle at left, #ff2d2d55 0%, #00000000 40%),
@@ -3645,43 +3644,52 @@
       /* FULL WIDTH – no card, pure white background */
       .trust-full {
         width: 100%;
-        background: #ffffff;
-        padding: 3.5rem 3rem 4rem;
-        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.02);
+        padding: 90px 0;
+        background:
+          radial-gradient(circle at top, #ffecec 0%, transparent 40%),
+          linear-gradient(180deg, #ffffff, #fafafa);
+        position: relative;
+        overflow: hidden;
       }
 
       .container-trustt {
-        max-width: 1129px;
+        max-width: 1189px;
         margin: 0 auto;
       }
 
       /* section title */
-      .section-titlee {
-        font-size: 2.6rem;
-        font-weight: 700;
-        letter-spacing: -0.03em;
+      .section-titlee h2 {
+        font-size:2.8rem;
+font-weight:700;
+letter-spacing:-2px;
+margin-bottom:20px;
         color: #0b1a2f;
-        margin-bottom: 0.3rem;
+       
         display: flex;
         align-items: center;
         gap: 0.8rem;
+        justify-content: center;
       }
-      .section-titlee i {
+      
+
+      .section-titlee span {
         color: #d32f2f;
-        font-size: 2.4rem;
       }
 
       .subhead {
-        color: #4a5a6e;
-        font-size: 1.15rem;
+       
         font-weight: 400;
-        margin-bottom: 3rem;
-        border-left: 5px solid #d32f2f;
+       
         padding-left: 1.5rem;
-        background: #fcfcfd;
         border-radius: 0 14px 14px 0;
         line-height: 1.6;
-        max-width: 780px;
+        text-align: center;
+        align-items: center;
+        background:none;
+        font-size:18px;
+        margin-top:15px;
+        margin-bottom:70px;
+        color:#667085;
       }
 
       /* grid: trust pillars */
@@ -3690,27 +3698,42 @@
         grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
         gap: 2rem;
         margin-bottom: 4rem;
+        position:relative;
       }
+        .trust-grid:before{
+        content:"";
+        position:absolute;
+        top:70px;
+        left:10%;
+        right:10%;
+        height:2px;
+        background:#f2b5b5;
+        z-index:0;
+        }
 
-      .pillar-item {
-        background: #fafbfc;
-        border-radius: 32px;
-        padding: 1.8rem 0.8rem 1.6rem;
-        text-align: center;
-        transition: all 0.2s ease;
-        border: 1px solid #f0f2f5;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.01);
-      }
-      .pillar-item:hover {
-        background: #ffffff;
-        border-color: #d32f2f;
-        box-shadow: 0 12px 24px -12px rgba(211, 47, 47, 0.12);
-      }
+      .pillar-item{
+        background: #fdf9f9;
+    border-radius: 24px;
+    padding: 31px 21px;
+    text-align: center;
+    border: 1px solid #bd0000;
+    border-top: 4px solid #d32f2f;
+    box-shadow: 0 15px 35px rgb(0 0 0 / 13%);
+    transition: .35s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.pillar-item:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 55px rgba(211,47,47,.18);
+}
 
       .pillar-item i {
-        font-size: 2.2rem;
+        /* font-size: 2.2rem;
         color: #d32f2f;
-        background: #fff0f0;
+        background: #fff0f0; */
         padding: 0.8rem;
         border-radius: 60px;
         width: 72px;
@@ -3720,38 +3743,51 @@
         justify-content: center;
         margin-bottom: 1rem;
         transition: 0.15s;
+
+        width:82px;
+
+        height:82px;
+        font-size:32px;
+        background:linear-gradient(
+        135deg,
+        #ff4d4d,
+        #c60000
+        );
+        color:white;
+        box-shadow:
+        0 15px 30px rgba(211,47,47,.3);
       }
       .pillar-item:hover i {
         background: #d32f2f;
         color: white;
       }
 
-      .pillar-item h4 {
-        font-weight: 600;
-        font-size: 1.05rem;
-        color: #0b1a2f;
-        margin-bottom: 0.3rem;
-      }
-      .pillar-item p {
-        font-size: 0.9rem;
-        color: #4f5f73;
-        line-height: 1.4;
-        max-width: 180px;
-        margin: 0 auto;
-      }
+      .pillar-item h4{
+    font-size:22px;
+    font-weight:700;
+    color:#0b1a2f;
+    margin-bottom:12px;
+}
+
+.pillar-item p{
+    font-size:15px;
+    line-height:1.7;
+    color:#667085;
+}
 
       /* ——— STATS ROW (red & white) ——— */
       .stats-row {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        align-items: stretch;
-        gap: 1.8rem 1.2rem;
-        background: #fafbfc;
-        border-radius: 48px;
-        padding: 2.4rem 2.8rem;
-        margin: 2.2rem 0 3rem;
-        border: 1px solid #f0f2f5;
+            display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1.8rem 1.2rem;
+    margin: 2.2rem 0 3rem;
+    border: 2px solid #bd0000;
+    border-radius: 35px;
+    background: #ffffff;
+    padding: 45px;
+    box-shadow: 0 20px 50px rgb(0 0 0 / 10%);
       }
 
       .stat-block {
@@ -3766,6 +3802,13 @@
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
         border: 1px solid #f0f2f5;
         transition: 0.15s;
+        background:transparent;
+
+box-shadow:none;
+border:none;
+justify-content:center;
+flex-direction:column;
+text-align:center;
       }
       .stat-block:hover {
         border-color: #d32f2f;
@@ -3801,19 +3844,25 @@
         line-height: 1.2;
       }
       .stat-number {
-        font-size: 2rem;
+        font-size: 3rem;
         font-weight: 700;
-        color: #0b1a2f;
+      
         letter-spacing: -0.02em;
         font-variant-numeric: tabular-nums;
+      font-weight:800;
+       color:#d32f2f;
       }
       .stat-label {
-        font-size: 0.8rem;
-        font-weight: 500;
+        font-size: 15px;
+        font-weight: 600;
         color: #5b6d82;
         text-transform: uppercase;
         letter-spacing: 0.04em;
       }
+      .stat-block:not(:last-child){
+
+border-right:1px solid #eee;
+}
 
       /* ——— BOTTOM: one-stop & expert ——— */
       .bottom-trust {
@@ -3830,18 +3879,25 @@
         flex-wrap: wrap;
         gap: 1.2rem;
       }
-      .badge {
-        background: #f7f8fa;
-        padding: 0.6rem 1.8rem 0.6rem 1.2rem;
-        border-radius: 40px;
-        font-size: 0.95rem;
-        font-weight: 500;
-        color: #1d2b3f;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.6rem;
-        border: 1px solid #e9ecf0;
-      }
+      .badge{
+    background:#fff;
+    padding:14px 24px;
+    border-radius:50px;
+    border:1px solid #ececec;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+    font-size:15px;
+    font-weight:600;
+    color:#0b1a2f;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    transition:.35s;
+}
+
+.badge:hover{
+    transform:translateY(-4px);
+    box-shadow:0 18px 35px rgba(211,47,47,.15);
+}
       .badge i {
         color: #d32f2f;
         font-size: 1.1rem;
@@ -3860,28 +3916,28 @@
         gap: 0.6rem;
         box-shadow: 0 8px 18px -6px rgba(211, 47, 47, 0.3);
       }
+      .expert-tag{
+    background:linear-gradient(135deg,#ff4d4d,#c60000);
+    color:#fff;
+    padding:18px 34px;
+    border-radius:50px;
+    font-size:16px;
+    font-weight:700;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    box-shadow:0 15px 35px rgba(211,47,47,.35);
+    transition:.35s;
+}
+
+.expert-tag:hover{
+    transform:translateY(-4px);
+}
       .expert-tag i {
         font-size: 1.1rem;
       }
 
-      /* footnote */
-      .footnote {
-        margin-top: 2.8rem;
-        border-top: 1px solid #edf0f5;
-        padding-top: 1.5rem;
-        display: flex;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        gap: 0.8rem;
-        color: #2d4059;
-        font-weight: 500;
-        font-size: 0.95rem;
-        align-items: center;
-      }
-      .footnote i {
-        color: #d32f2f;
-        margin-right: 0.3rem;
-      }
+      
 
       /* responsive */
       @media (max-width: 800px) {
@@ -3927,7 +3983,9 @@
         <div class="container-trustt">
           <!-- header -->
           <div class="section-titlee">
-            <i class="fas fa-shield-alt"></i> Why Investors Trust Us
+            <h2></i>Why Investors
+              <span>Trust Us</span>
+            </h2>
           </div>
           <div class="subhead">
             <i
@@ -4103,45 +4161,47 @@
       }
 
       .body-testimonial {
-        background: #d6d6d6;
+        background: #f4f2f0;
         color: #1a1a1a;
-        padding: 5rem 0rem 2rem;
-        /* min-height: 100vh; */
+        padding: 4rem 1rem 3rem;
         display: flex;
         align-items: center;
+        justify-content: center;
+        min-height: 85vh;
       }
 
       .container-testimonial {
         max-width: 1130px;
         margin: 0 auto;
-        /* padding: 0 20px; */
         width: 100%;
       }
 
-      /* ===== SECTION HEADER (compact) ===== */
+      /* ===== SECTION HEADER ===== */
       .section-head {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
         align-items: flex-end;
-        margin-bottom: 28px;
+        margin-bottom: 32px;
         gap: 20px;
       }
 
       .section-head .left h6 {
-        font-size: 14px;
+        font-size: 13px;
         font-weight: 600;
-        letter-spacing: 2px;
+        letter-spacing: 2.5px;
         color: #b91c1c;
         text-transform: uppercase;
-        margin-bottom: 4px;
+        margin-bottom: 6px;
+        opacity: 0.8;
       }
 
       .section-head .left h2 {
-        font-size: clamp(2rem, 3.5vw, 2.8rem);
+        font-size: clamp(2rem, 3.6vw, 2.9rem);
         font-weight: 700;
         color: #1a1a1a;
         line-height: 1.2;
+        letter-spacing: -0.02em;
       }
 
       .section-head .left h2 span {
@@ -4154,6 +4214,7 @@
         line-height: 1.6;
         color: #4a4a4a;
         padding-top: 4px;
+        font-weight: 400;
       }
 
       @media (max-width: 700px) {
@@ -4166,34 +4227,39 @@
         }
       }
 
-      /* ===== TESTIMONIAL SLIDER (compact, red & white) ===== */
+      /* ===== TESTIMONIAL WRAPPER — refined ===== */
       .testimonial-wrapper {
         background: #ffffff;
-        border-radius: 24px;
+        border-radius: 28px;
         border: 1px solid #f0e6e6;
-        box-shadow: 0 8px 30px rgba(185, 28, 28, 0.06);
+        box-shadow: 0 12px 36px rgba(185, 28, 28, 0.05);
         overflow: hidden;
-        transition: box-shadow 0.25s;
+        transition: box-shadow 0.3s ease;
+      }
+
+      .testimonial-wrapper:hover {
+        box-shadow: 0 16px 48px rgba(185, 28, 28, 0.08);
       }
 
       .testimonial-slide {
         display: flex;
         align-items: center;
-        gap: 40px;
-        padding: 30px 40px;
+        gap: 36px;
+        padding: 34px 42px 34px 42px;
         background: #ffffff;
       }
 
-      /* image – smaller, rounder */
+      /* image – softer, balanced */
       .testimonial-img {
-        flex-shrink: 0;
-        width: 130px;
-        height: 130px;
-        border-radius: 50%;
-        overflow: hidden;
-        border: 3px solid #b91c1c;
-        background: #f7f0f0;
-        box-shadow: 0 4px 14px rgba(185, 28, 28, 0.12);
+            flex-shrink: 0;
+          width: 158px;
+          height: 155px;
+          border-radius: 10%;
+          overflow: hidden;
+          border: 3px solid #b91c1c;
+          background: #f7f0f0;
+          box-shadow: 0 6px 18px rgba(185, 28, 28, 0.10);
+          transition: transform 0.4s ease;
       }
 
       .testimonial-img img {
@@ -4201,6 +4267,11 @@
         height: 100%;
         object-fit: cover;
         display: block;
+        transition: transform 0.5s ease;
+      }
+
+      .testimonial-wrapper:hover .testimonial-img img {
+        transform: scale(1.02);
       }
 
       .testimonial-info {
@@ -4209,16 +4280,16 @@
       }
 
       .testimonial-info .tagline {
-        font-size: 13px;
+        font-size: 12px;
         font-weight: 500;
         color: #b91c1c;
-        letter-spacing: 0.3px;
+        letter-spacing: 0.8px;
         text-transform: uppercase;
         padding-left: 22px;
         position: relative;
         opacity: 0;
-        transform: translateY(8px);
-        transition: all 0.5s ease;
+        transform: translateY(6px);
+        transition: all 0.55s cubic-bezier(0.2, 0.9, 0.3, 1);
       }
 
       .testimonial-info .tagline::before {
@@ -4239,16 +4310,17 @@
       }
 
       .testimonial-info blockquote {
-        font-size: 18px;
+        font-size: 19px;
         line-height: 1.6;
-        font-weight: 500;
+        font-weight: 460;
         color: #1a1a1a;
         font-style: italic;
-        margin: 8px 0 16px 0;
+        margin: 10px 0 18px 0;
         opacity: 0;
         transform: translateY(10px);
-        transition: all 0.5s ease 0.1s;
-        padding-right: 10px;
+        transition: all 0.55s cubic-bezier(0.2, 0.9, 0.3, 1) 0.08s;
+        padding-right: 6px;
+        letter-spacing: -0.01em;
       }
 
       .testimonial-info blockquote.animated {
@@ -4264,7 +4336,7 @@
         gap: 12px;
         opacity: 0;
         transform: translateY(8px);
-        transition: all 0.5s ease 0.2s;
+        transition: all 0.55s cubic-bezier(0.2, 0.9, 0.3, 1) 0.16s;
       }
 
       .person-row.animated {
@@ -4287,25 +4359,25 @@
 
       .person-row .quote-icon svg {
         display: block;
-        width: 34px;
-        height: 30px;
+        width: 32px;
+        height: 28px;
         fill: #b91c1c;
-        opacity: 0.85;
-        transition: transform 0.3s;
-        transform: scale(0.9);
+        opacity: 0.7;
+        transition: transform 0.35s ease, opacity 0.35s ease;
+        transform: scale(0.92);
       }
 
       .person-row .quote-icon svg.animated {
         transform: scale(1);
-        opacity: 1;
+        opacity: 0.9;
       }
 
-      /* ===== CONTROLLER (compact) ===== */
+      /* ===== CONTROLLER ===== */
       .testimonial-controller {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 16px 40px 24px 40px;
+        padding: 14px 42px 22px 42px;
         background: #ffffff;
         border-top: 1px solid #f0e6e6;
         flex-wrap: wrap;
@@ -4318,8 +4390,8 @@
       }
 
       .btn-group button {
-        width: 46px;
-        height: 46px;
+        width: 44px;
+        height: 44px;
         border-radius: 50%;
         border: 1.5px solid #e0d0d0;
         background: #ffffff;
@@ -4334,6 +4406,8 @@
       .btn-group button:hover {
         background: #b91c1c;
         border-color: #b91c1c;
+        transform: scale(1.02);
+        box-shadow: 0 4px 12px rgba(185, 28, 28, 0.15);
       }
 
       .btn-group button:hover svg path {
@@ -4349,28 +4423,30 @@
       }
 
       .counter .big {
-        font-size: 18px;
+        font-size: 20px;
         font-weight: 600;
         color: #1a1a1a;
         margin-bottom: 0;
+        letter-spacing: -0.02em;
       }
 
       .counter .small {
         font-size: 14px;
         color: #6b6b6b;
         margin: 0;
+        font-weight: 400;
       }
 
       @media (max-width: 700px) {
         .testimonial-slide {
           flex-direction: column;
           text-align: center;
-          padding: 30px 20px;
-          gap: 18px;
+          padding: 28px 20px 24px;
+          gap: 16px;
         }
         .testimonial-img {
-          width: 110px;
-          height: 110px;
+          width: 104px;
+          height: 104px;
         }
         .testimonial-info .tagline {
           padding-left: 0;
@@ -4381,16 +4457,19 @@
         }
         .person-row {
           flex-direction: column;
-          gap: 10px;
+          gap: 8px;
           text-align: center;
         }
         .testimonial-controller {
           flex-direction: column;
           align-items: center;
-          padding: 16px 20px 20px;
+          padding: 14px 20px 20px;
         }
         .counter {
           text-align: center;
+        }
+        .testimonial-info blockquote {
+          font-size: 17px;
         }
       }
 
@@ -4399,21 +4478,26 @@
           font-size: 22px;
         }
         .testimonial-slide {
-          padding: 20px 14px;
+          padding: 20px 12px;
         }
         .testimonial-img {
-          width: 90px;
-          height: 90px;
+          width: 88px;
+          height: 88px;
         }
         .testimonial-info blockquote {
           font-size: 16px;
+          padding-right: 0;
+        }
+        .btn-group button {
+          width: 40px;
+          height: 40px;
         }
       }
 
       /* ===== ANIMATION UTILITY ===== */
       .fade-up {
         opacity: 0;
-        transform: translateY(18px);
+        transform: translateY(20px);
         transition: all 0.7s cubic-bezier(0.2, 0.9, 0.3, 1);
       }
       .fade-up.animated {
@@ -4433,11 +4517,10 @@
         height: auto;
       }
 
-      /* hover pause */
+      /* hover pause via JS, but also style hint */
       .testimonial-wrapper:hover .swiper-autoplay {
         animation-play-state: paused;
       }
-      /* ensure swiper autoplay pauses on hover via JS as well */
     </style>
   </head>
   <body>
@@ -4682,11 +4765,11 @@
           spaceBetween: 0,
           loop: true,
           autoplay: {
-            delay: 4500,
+            delay: 4800,
             disableOnInteraction: false,
-            pauseOnMouseEnter: true, // 👈 stops on hover (native)
+            pauseOnMouseEnter: true,
           },
-          speed: 550,
+          speed: 600,
           effect: "slide",
           allowTouchMove: true,
           navigation: {
@@ -4717,9 +4800,9 @@
           const icon = slide.querySelector(".quote-icon svg");
 
           if (tag) setTimeout(() => tag.classList.add("animated"), 40);
-          if (quote) setTimeout(() => quote.classList.add("animated"), 140);
-          if (row) setTimeout(() => row.classList.add("animated"), 240);
-          if (icon) setTimeout(() => icon.classList.add("animated"), 340);
+          if (quote) setTimeout(() => quote.classList.add("animated"), 120);
+          if (row) setTimeout(() => row.classList.add("animated"), 200);
+          if (icon) setTimeout(() => icon.classList.add("animated"), 280);
         }
 
         // ---------- HEADER FADE (Intersection Observer) ----------
@@ -4736,7 +4819,7 @@
           obs.observe(header);
         }
 
-        // ---------- HOVER PAUSE (fallback / extra) ----------
+        // ---------- HOVER PAUSE (extra safety) ----------
         const wrapper = document.getElementById("testimonialWrapper");
         if (wrapper) {
           wrapper.addEventListener("mouseenter", () => {
@@ -4747,13 +4830,720 @@
           });
         }
 
-        // expose for resize
         window.testSwiper = swiper;
       })();
     </script>
   </body>
 </html>
-<script
-  type="module"
-  src="https://widgets.tradingview-widget.com/w/en/tv-ticker-tape.js"
-></script>
+
+<!-- ------cta----- -->
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment CTA</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* font-family: "Poppins", sans-serif; */
+      }
+
+      body {
+        background: #f5f5f500;
+      }
+
+      /* CTA SECTION */
+
+      .cta {
+        position: relative;
+        width: 100%;
+        min-height: 435px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+
+        background:
+          linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)),
+          url("Photos/cta-bg-Photoroom.png");
+
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+      }
+
+      /* soft overlay */
+
+      /* .cta::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.55),
+          rgba(255, 255, 255, 0.25),
+          rgba(255, 255, 255, 0.08)
+        );
+
+        backdrop-filter: blur(1px);
+      } */
+
+      /* floating glow */
+
+      /* .cta::after {
+        content: "";
+        position: absolute;
+        width: 600px;
+        height: 600px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.35),
+          transparent 70%
+        );
+        top: -200px;
+        left: -150px;
+        animation: floatGlow 10s ease-in-out infinite;
+      }
+
+      @keyframes floatGlow {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+
+        50% {
+          transform: translateY(35px);
+        }
+      } */
+
+      .cta-content {
+        position: relative;
+        z-index: 5;
+        max-width: 700px;
+        padding: 40px;
+        text-align: center;
+
+        animation: fadeUp 1s ease forwards;
+      }
+
+      .tag {
+        display: inline-block;
+        padding: 8px 22px;
+        border-radius: 50px;
+        background: rgba(255, 255, 255, 0.75);
+        color: #c60000;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin-bottom: 22px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      .cta h2 {
+        font-size: 35px;
+        font-weight: 800;
+        line-height: 1.15;
+        color: #8b0000;
+
+        margin-bottom: 20px;
+      }
+
+      .cta h2 span {
+        color: #ff0000;
+
+        display: block;
+      }
+
+      .cta p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #444;
+        max-width: 620px;
+        margin: auto;
+      }
+
+      .buttons {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 12px 38px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        transition: 0.4s;
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* primary */
+
+      .btn-primary {
+            background: #fefefe;
+    color: #ce0000;
+    border: 2px solid;
+    box-shadow: 0 15px 40px rgb(0 0 0 / 57%);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-6px);
+
+        background: #b10000;
+
+        box-shadow: 0 20px 50px rgba(214, 0, 0, 0.45);
+      }
+
+      /* shine */
+
+      .btn-primary::before {
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+        left: -120%;
+
+        width: 70%;
+        height: 100%;
+
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.55),
+          transparent
+        );
+
+        transform: skewX(-25deg);
+
+        transition: 0.8s;
+      }
+
+      .btn-primary:hover::before {
+        left: 140%;
+      }
+
+      /* secondary */
+
+      .btn-outline {
+        background: rgba(255, 255, 255, 0.75);
+
+        backdrop-filter: blur(8px);
+
+        border: 1px solid rgba(255, 255, 255, 0.9);
+
+        color: #c60000;
+      }
+
+      .btn-outline:hover {
+        background: white;
+        transform: translateY(-6px);
+      }
+
+      /* floating particles */
+
+      .particle {
+        position: absolute;
+
+        width: 10px;
+        height: 10px;
+
+        background: rgba(255, 255, 255, 0.8);
+
+        border-radius: 50%;
+
+        animation: float 8s linear infinite;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(40px) scale(0.4);
+          opacity: 0;
+        }
+
+        20% {
+          opacity: 1;
+        }
+
+        100% {
+          transform: translateY(-650px) scale(1.4);
+          opacity: 0;
+        }
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .cta {
+          min-height: 450px;
+        }
+
+        .cta h2 {
+          font-size: 38px;
+        }
+
+        .cta p {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="cta">
+      <div class="cta-content">
+        <div class="tag">YOUR TRUSTED FINANCIAL PARTNER</div>
+
+        <h2>
+          Let's Build Your
+          <span>Financial Future Together</span>
+        </h2>
+
+        <p>
+          Whether you're planning your first investment, growing your wealth, or
+          securing your family's future, Kailash Investment is here to guide you
+          with trusted financial solutions and personalized advice.
+        </p>
+
+        <div class="buttons">
+          <a href="contact.html" class="btn btn-primary"> Contact Us </a>
+
+          <!-- <a href="services.html" class="btn btn-outline"> Explore Services </a> -->
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Floating particles
+
+      const section = document.querySelector(".cta");
+
+      for (let i = 0; i < 25; i++) {
+        const p = document.createElement("span");
+
+        p.classList.add("particle");
+
+        p.style.left = Math.random() * 100 + "%";
+        p.style.bottom = "-20px";
+
+        p.style.animationDelay = Math.random() * 8 + "s";
+        p.style.animationDuration = 6 + Math.random() * 6 + "s";
+
+        p.style.width = 5 + Math.random() * 8 + "px";
+        p.style.height = p.style.width;
+
+        section.appendChild(p);
+      }
+
+      // Fade when visible
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = 1;
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.2 },
+      );
+
+      observer.observe(document.querySelector(".cta-content"));
+    </script>
+  </body>
+</html>
+
+<!-- ------foooter---- -->
+ <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment · Footer</title>
+    <!-- Font Awesome 6 (free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      /* ----- simple spacer to show only footer (no extra content) ----- */
+      .page-spacer {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+
+      .page-spacer .hint {
+        color: #444;
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        border: 1px dashed #222;
+        padding: 1rem 2rem;
+        border-radius: 60px;
+        background: #0a0a0a;
+      }
+
+      /* ===== FOOTER — BLACK BACKGROUND, RED & WHITE ===== */
+      .investment-footer {
+        background: #000000; /* deep black base */
+        background: radial-gradient(circle at 30% 20%, #0a0404, #000000 90%);
+        color: rgba(255, 255, 255, 0.9);
+        padding: 2.5rem 2rem 1.5rem;
+        border-top: 2px solid #a3000b; /* bold red accent */
+        /* box-shadow: 0 -8px 30px rgba(200, 20, 30, 0.15); */
+      }
+
+      .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 2.5rem 3rem;
+      }
+
+      /* brand column */
+      .footer-brand {
+        flex: 1 1 240px;
+      }
+
+      .footer-brand .logo {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        font-size: 1.9rem;
+        font-weight: 600;
+        letter-spacing: -0.5px;
+        color: #ffffff;
+        margin-bottom: 0.5rem;
+      }
+
+      .footer-brand .logo i {
+        color: #e63946; /* vibrant red */
+        font-size: 2rem;
+      }
+
+      .footer-brand .logo span {
+        font-weight: 300;
+        color: #cccccc;
+      }
+
+      .footer-brand p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        opacity: 0.7;
+        max-width: 260px;
+      }
+
+      .footer-social {
+        margin-top: 1.2rem;
+        display: flex;
+        gap: 1.2rem;
+      }
+
+      .footer-social a {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 1.3rem;
+        transition: 0.2s;
+      }
+
+      .footer-social a:hover {
+        color: #e63946; /* red hover */
+        transform: scale(1.1);
+      }
+
+      /* link columns */
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2.5rem 4rem;
+      }
+
+      .footer-col h4 {
+        color: #e63946; /* red heading */
+        font-weight: 600;
+        font-size: 0.95rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 1rem;
+        border-bottom: 2px solid rgba(230, 57, 70, 0.3);
+        padding-bottom: 0.4rem;
+        display: inline-block;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+
+      .footer-col ul li {
+        margin-bottom: 0.6rem;
+      }
+
+      .footer-col ul li a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .footer-col ul li a i {
+        font-size: 0.65rem;
+        color: #e63946; /* red chevron */
+        opacity: 0.8;
+        transition: 0.2s;
+      }
+
+      .footer-col ul li a:hover {
+        color: #ffffff;
+        transform: translateX(4px);
+      }
+
+      .footer-col ul li a:hover i {
+        opacity: 1;
+        color: #ff4d5a;
+      }
+
+      .footer-contact li i {
+        width: 1.5rem;
+        color: #e63946; /* red icons */
+      }
+
+      /* bottom bar */
+      .footer-bottom {
+        max-width: 1200px;
+        margin: 2.2rem auto 0;
+        padding-top: 1.2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.8rem 1.5rem;
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      .footer-bottom .legal a {
+        color: rgba(255, 255, 255, 0.4);
+        text-decoration: none;
+        margin-left: 1.5rem;
+        transition: 0.2s;
+      }
+
+      .footer-bottom .legal a:hover {
+        color: #e63946;
+        text-decoration: underline;
+      }
+
+      .footer-bottom .legal a:first-child {
+        margin-left: 0;
+      }
+
+      /* responsive */
+      @media (max-width: 700px) {
+        .footer-container {
+          flex-direction: column;
+          gap: 2rem;
+        }
+        .footer-links {
+          flex-direction: column;
+          gap: 2rem;
+        }
+        .footer-bottom {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .footer-bottom .legal a {
+          margin-left: 0;
+          margin-right: 1.2rem;
+        }
+      }
+
+      /* red badge / tiny accent */
+      .badge-red {
+        background: rgba(230, 57, 70, 0.15);
+        color: #e63946;
+        padding: 0.15rem 0.7rem;
+        border-radius: 30px;
+        font-size: 0.6rem;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        border: 1px solid rgba(230, 57, 70, 0.2);
+        margin-left: 0.4rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ===== FOOTER — BLACK, RED & WHITE ===== -->
+    <footer class="investment-footer">
+      <div class="footer-container">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="logo">
+            <i class="fas fa-chess-king"></i>
+            Kailash<span> Investment</span>
+            <span class="badge-red">since 1998</span>
+          </div>
+          <p>
+            <i
+              class="fas fa-quote-left"
+              style="opacity: 0.25; margin-right: 4px"
+            ></i>
+            Trust · transparency · growth.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Footer links: services exactly as requested -->
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-chevron-right"></i> Demat Account</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-chevron-right"></i> Share Broking</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-chevron-right"></i> Mutual Funds</a
+                >
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a
+                >
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-chevron-right"></i> Insurance</a>
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-chevron-right"></i> Loan</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li>
+                <a href="#"><i class="fas fa-chevron-right"></i> Research</a>
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-chevron-right"></i> Market insights</a
+                >
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-chevron-right"></i> Calculators</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li>
+                <a href="#"><i class="fas fa-chevron-right"></i> About us</a>
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-chevron-right"></i> Careers</a>
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-chevron-right"></i> Investor relations</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <ul class="footer-contact">
+              <li>
+                <a href="#"
+                  ><i class="fas fa-phone-alt"></i> +91 1800-123-4567</a
+                >
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-envelope"></i> care@kailash.in</a>
+              </li>
+              <li>
+                <a href="#"
+                  ><i class="fas fa-map-pin"></i> BKC, Mumbai, India</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- bottom bar -->
+      <div class="footer-bottom">
+        <span>
+          <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — all
+          rights reserved.
+        </span>
+        <div class="legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Disclaimers</a>
+          <a href="#">Compliance</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
