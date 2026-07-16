@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment Co. · Loans</title>
+    <!-- Font Awesome 6 (free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #f3f0ed;
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 2rem 1.5rem;
+        color: #1e1e1e;
+      }
+
+      .page {
+        max-width: 1280px;
+        width: 100%;
+        background: white;
+        border-radius: 2.5rem;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+
+      .section {
+        padding: 2.8rem 2.5rem;
+      }
+
+      .bg-white {
+        background: white;
+      }
+
+      .bg-red {
+        background: #b22222;
+        color: white;
+      }
+
+      .bg-red-light {
+        background: #c72c2c;
+        color: white;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      .flex-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+      }
+
+      .flex-center {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.8rem;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 1.5rem;
+        padding: 1.5rem 1.2rem 1.8rem;
+        backdrop-filter: blur(2px);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.15);
+      }
+
+      .card-icon {
+        font-size: 2.2rem;
+        color: white;
+        margin-bottom: 0.5rem;
+        display: inline-block;
+        opacity: 0.95;
+      }
+
+      .badge {
+        background: rgba(255, 255, 255, 0.12);
+        padding: 0.25rem 1.2rem;
+        border-radius: 40px;
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: white;
+        display: inline-block;
+        letter-spacing: 0.3px;
+        backdrop-filter: blur(4px);
+      }
+
+      .btn-primary {
+        background: #b22222;
+        border: none;
+        color: white;
+        font-weight: 600;
+        padding: 0.9rem 2.8rem;
+        border-radius: 60px;
+        font-size: 1rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.7rem;
+        cursor: default;
+        box-shadow: 0 12px 20px -8px rgba(178, 34, 34, 0.25);
+        transition: 0.15s;
+        border: 2px solid #b22222;
+        letter-spacing: 0.3px;
+      }
+
+      .btn-primary i {
+        font-size: 1rem;
+      }
+
+      .btn-white {
+        background: white;
+        color: #b22222;
+        border: 2px solid white;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.04);
+      }
+
+      .btn-white i {
+        color: #b22222;
+      }
+
+      .bullet-icon {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.9rem;
+        margin-bottom: 0.9rem;
+      }
+
+      .bullet-icon i {
+        width: 2.2rem;
+        font-size: 1.3rem;
+        color: #b22222;
+        margin-top: 0.1rem;
+        flex-shrink: 0;
+        text-align: center;
+      }
+
+      .bg-red .bullet-icon i,
+      .bg-red-light .bullet-icon i {
+        color: white;
+      }
+
+      /* ----- HORIZONTAL STEPS (4 in line) ----- */
+      .steps-horizontal {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.2rem;
+        margin-top: 1.8rem;
+      }
+
+      .step-horizontal {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(4px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 1.8rem;
+        padding: 1.5rem 1.2rem 1.8rem;
+        text-align: center;
+        transition: all 0.2s ease;
+      }
+
+      .step-horizontal:hover {
+        background: rgba(255, 255, 255, 0.15);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.2);
+      }
+
+      .step-horizontal .step-num {
+        font-weight: 700;
+        font-size: 1.6rem;
+        color: white;
+        opacity: 0.9;
+        margin-bottom: 0.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.3rem;
+      }
+
+      .step-horizontal .step-num i {
+        font-size: 1.2rem;
+        opacity: 0.7;
+      }
+
+      .step-horizontal h4 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0.5rem 0 0.3rem;
+        color: white;
+      }
+
+      .step-horizontal p {
+        font-size: 0.9rem;
+        opacity: 0.9;
+        line-height: 1.4;
+        margin: 0;
+      }
+
+      .img-rounded {
+        border-radius: 2rem;
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 1px solid #f0ece8;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.04);
+      }
+
+      .stat-label {
+        font-size: 0.9rem;
+        opacity: 0.7;
+      }
+
+      hr {
+        border: none;
+        border-top: 2px solid rgba(178, 34, 34, 0.08);
+        margin: 1.5rem 0;
+      }
+
+      .mt-2 {
+        margin-top: 1.8rem;
+      }
+      .mb-1 {
+        margin-bottom: 0.5rem;
+      }
+      .mb-2 {
+        margin-bottom: 1.8rem;
+      }
+
+      @media (max-width: 900px) {
+        .steps-horizontal {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 780px) {
+        .section {
+          padding: 1.8rem 1.2rem;
+        }
+        .grid-2,
+        .grid-3,
+        .grid-4 {
+          grid-template-columns: 1fr;
+        }
+        .flex-row {
+          gap: 1.5rem;
+        }
+        .steps-horizontal {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .step-horizontal {
+          padding: 1.2rem 0.8rem;
+        }
+        .btn-primary {
+          padding: 0.7rem 1.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- ===== SECTION 1: HEADER + LOANS ===== -->
+      <div class="section bg-white">
+        <div class="container">
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 0.6rem;
+              flex-wrap: wrap;
+            "
+          >
+            <span class="badge" style="background: #b22222; color: white"
+              ><i class="fas fa-shield-alt"></i> trusted</span
+            >
+            <span class="badge" style="background: #b22222; color: white"
+              ><i class="fas fa-circle-check"></i> SEBI registered</span
+            >
+          </div>
+
+          <div class="flex-row" style="margin-top: 1.2rem">
+            <div style="flex: 1 1 320px; text-align: center">
+              <h1
+                style="
+                  font-size: 3rem;
+                  line-height: 1.1;
+                  color: #111;
+                  letter-spacing: -0.02em;
+                "
+              >
+                Loans
+              </h1>
+              <h2
+                style="
+                  font-size: 1.8rem;
+                  font-weight: 400;
+                  color: #b22222;
+                  margin-top: 0.1rem;
+                "
+              >
+                Finance Your Goals. Move Forward with Confidence.
+              </h2>
+              <p
+                style="
+                  margin-top: 0.8rem;
+                  font-size: 1rem;
+                  max-width: 680px;
+                  margin-left: auto;
+                  margin-right: auto;
+                  color: #2b2b2b;
+                "
+              >
+                Whether you're buying your dream home, expanding your business,
+                funding higher education, or meeting personal financial needs,
+                <strong>Kailash Investment Co.</strong> helps you find the right
+                loan through our trusted network of leading banks and NBFCs. We
+                simplify the borrowing process with expert guidance, competitive
+                interest rates, quick approvals, and personalized
+                support—helping you secure the best financing solution for your
+                goals.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SECTION 2: WHY CHOOSE (red bg) ===== -->
+      <div class="section bg-red">
+        <div class="container">
+          <div class="text-center">
+            <h2
+              style="
+                font-size: 2.2rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 0.5rem;
+                flex-wrap: wrap;
+              "
+            >
+              <i class="fas fa-circle-check"></i> WHY CHOOSE OUR
+              <span style="font-weight: 300">Loan Services?</span>
+            </h2>
+            <p
+              style="max-width: 700px; margin: 0.4rem auto 1.8rem; opacity: 0.9"
+            >
+              We compare multiple loan options from trusted lending partners to
+              help you choose the most suitable solution. From application to
+              disbursal, our experienced advisors ensure a smooth, transparent,
+              and hassle-free borrowing experience.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <div class="card">
+              <i class="fas fa-house-chimney card-icon"></i>
+              <h4>Home, Personal & Business Loans</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                Wide range of loan products to meet every personal, business,
+                and lifestyle need.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-car card-icon"></i>
+              <h4>Vehicle & Education Loan Assistance</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                Get the best deals on auto loans and education loans with expert
+                guidance.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-percent card-icon"></i>
+              <h4>Competitive Interest Rates</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                We help you secure the most favourable interest rates from our
+                partner lenders.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-bolt card-icon"></i>
+              <h4>Quick Eligibility Assessment</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                Instant check on your loan eligibility and borrowing capacity.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-file-lines card-icon"></i>
+              <h4>Simple Documentation Process</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                Minimal paperwork with a clear checklist to make the process
+                fast and easy.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-rocket card-icon"></i>
+              <h4>Fast Approval & Disbursal</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                Speedy loan processing and disbursal once documentation is
+                completed.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-calendar-check card-icon"></i>
+              <h4>Flexible Repayment Options</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                Choose repayment tenures that fit your cash flow and financial
+                planning.
+              </p>
+            </div>
+            <div class="card">
+              <i class="fas fa-handshake card-icon"></i>
+              <h4>Trusted Banking & NBFC Partners</h4>
+              <p style="font-size: 0.9rem; opacity: 0.85">
+                We connect you with top lenders for a reliable and transparent
+                borrowing experience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SECTION 3: IDEAL FOR (image + points) ===== -->
+      <div class="section bg-white">
+        <div class="container">
+          <div class="text-center" style="margin-bottom: 2.5rem">
+            <span
+              style="
+                background: #b22222;
+                color: white;
+                padding: 0.2rem 2rem;
+                border-radius: 40px;
+                font-weight: 600;
+                letter-spacing: 0.5px;
+                font-size: 0.9rem;
+                display: inline-block;
+              "
+              >IDEAL FOR</span
+            >
+            <h2 style="color: #b22222; font-size: 2.4rem; margin-top: 0.3rem">
+              Who Is It For?
+            </h2>
+            <p style="max-width: 500px; margin: 0.2rem auto 0; color: #3d3d3d">
+              Our Loan solutions are designed for diverse financial needs.
+            </p>
+          </div>
+
+          <div class="flex-center" style="align-items: center; gap: 2.8rem">
+            <div style="flex: 1 1 320px; min-width: 240px; max-width: 480px">
+              <img
+                src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                alt="Finance and loan planning"
+                class="img-rounded"
+                style="
+                  border-radius: 2rem;
+                  width: 100%;
+                  height: auto;
+                  display: block;
+                  border: 1px solid #f0ece8;
+                  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+                "
+              />
+            </div>
+            <div style="flex: 1 1 360px; min-width: 250px">
+              <div style="display: grid">
+                <div class="bullet-icon">
+                  <i class="fas fa-home"></i>
+                  <div>
+                    <strong>Home buyers</strong><br />Finance your dream home
+                    with the best home loan options.
+                  </div>
+                </div>
+                <div class="bullet-icon">
+                  <i class="fas fa-store"></i>
+                  <div>
+                    <strong>Business owners & entrepreneurs</strong><br />Grow
+                    your business with tailored business loans.
+                  </div>
+                </div>
+                <div class="bullet-icon">
+                  <i class="fas fa-user-tie"></i>
+                  <div>
+                    <strong>Salaried professionals</strong><br />Personal and
+                    auto loans with flexible repayment plans.
+                  </div>
+                </div>
+                <div class="bullet-icon">
+                  <i class="fas fa-user"></i>
+                  <div>
+                    <strong>Self-employed individuals</strong><br />Customized
+                    loan solutions for your unique income structure.
+                  </div>
+                </div>
+                <div class="bullet-icon">
+                  <i class="fas fa-graduation-cap"></i>
+                  <div>
+                    <strong>Students pursuing higher education</strong
+                    ><br />Education loans to fund your academic aspirations.
+                  </div>
+                </div>
+                <div class="bullet-icon">
+                  <i class="fas fa-people-group"></i>
+                  <div>
+                    <strong>Individuals planning major expenses</strong
+                    ><br />Financing for weddings, travel, and other personal
+                    milestones.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SECTION 4: 4 STEPS – HORIZONTAL (red bg) ===== -->
+      <div class="section bg-red-light">
+        <div class="container">
+          <div class="text-center">
+            <h2
+              style="
+                font-size: 2rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 0.6rem;
+                flex-wrap: wrap;
+              "
+            >
+              <i class="fas fa-arrow-right-to-bracket"></i> HOW TO GET STARTED
+            </h2>
+          </div>
+
+          <!-- 4 steps in one horizontal line -->
+          <div class="steps-horizontal">
+            <div class="step-horizontal">
+              <div class="step-num"><i class="fas fa-1"></i></div>
+              <h4>Discuss Your Financial Requirements</h4>
+              <p>
+                Connect with our loan advisors to understand your funding needs,
+                repayment capacity, and financial objectives.
+              </p>
+            </div>
+            <div class="step-horizontal">
+              <div class="step-num"><i class="fas fa-2"></i></div>
+              <h4>Compare the Best Loan Options</h4>
+              <p>
+                We evaluate multiple lenders and recommend the most suitable
+                loan based on your eligibility, interest rates, and repayment
+                preferences.
+              </p>
+            </div>
+            <div class="step-horizontal">
+              <div class="step-num"><i class="fas fa-3"></i></div>
+              <h4>Submit Documents & Complete Verification</h4>
+              <p>
+                Provide the required documents, complete the verification
+                process, and receive approval from the selected lending partner.
+              </p>
+            </div>
+            <div class="step-horizontal">
+              <div class="step-num"><i class="fas fa-4"></i></div>
+              <h4>Receive Your Loan</h4>
+              <p>
+                Once approved, your loan is processed and disbursed quickly,
+                allowing you to achieve your personal, business, or financial
+                goals with confidence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== SECTION 5: CTA (premium) ===== -->
+      <div class="section bg-white">
+        <div class="container">
+          <div
+            class="text-center"
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              justify-content: center;
+              gap: 2.2rem;
+            "
+          >
+            <div>
+              <h2
+                style="
+                  font-size: 38px;
+                  font-weight: 700;
+                  color: #000000;
+                  letter-spacing: -0.02em;
+                  margin-top: 30px;
+                  margin-bottom: 15px;
+                "
+              >
+                Ready to
+                <span style="color: #b22222">Turn Your Plans</span> into
+                Reality?
+              </h2>
+              <p
+                style="
+                  font-size: 1.1rem;
+                  max-width: 550px;
+                  margin: 0.3rem auto;
+                  color: #2b2b2b;
+                "
+              >
+                Take the next step toward achieving your goals with tailored
+                loan solutions from Kailash Investment Co. Our experts help you
+                secure the right financing with a smooth, transparent, and
+                hassle-free experience.
+              </p>
+              <div
+                style="
+                  margin-top: 1.4rem;
+                  display: flex;
+                  flex-wrap: wrap;
+                  justify-content: center;
+                  gap: 1rem;
+                "
+              >
+                <span class="btn-primary"
+                  ><i class="fas fa-arrow-right"></i> Apply for a Loan
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <hr />
+          <div
+            class="text-center"
+            style="
+              display: flex;
+              justify-content: center;
+              flex-wrap: wrap;
+              gap: 1.2rem;
+              font-size: 0.95rem;
+              color: #3d3d3d;
+            "
+          >
+            <span
+              ><i class="fas fa-circle-check" style="color: #b22222"></i>
+              Trusted Network of Banks & NBFCs</span
+            >
+            <span
+              ><i class="fas fa-circle-check" style="color: #b22222"></i> Expert
+              Loan Advisory Services</span
+            >
+            <span
+              ><i class="fas fa-circle-check" style="color: #b22222"></i>
+              Competitive Interest Rates</span
+            >
+            <span
+              ><i class="fas fa-circle-check" style="color: #b22222"></i> Faster
+              Processing & Approvals</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== FOOTER ===== -->
+      <div
+        class="section"
+        style="
+          background: #1a1a1a;
+          color: #dddddd;
+          padding: 1.2rem 2.5rem;
+          text-align: center;
+          border-top: 2px solid #b22222;
+        "
+      >
+        <i class="fas fa-copyright"></i> 2026 Kailash Investment Co. — Loans ·
+        finance · goals · trusted
+      </div>
+    </div>
+  </body>
+</html>
