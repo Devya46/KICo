@@ -3,15 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Investment Services · Kailash Investment Co.</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <title>Kailash Investment · Footer</title>
+    <!-- Font Awesome 6 (free) -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
       rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
     <style>
-      /* reset & base – no override leaks */
       * {
         margin: 0;
         padding: 0;
@@ -19,284 +17,508 @@
       }
 
       body {
-        font-family: "Sora", sans-serif;
-        background: #ffffff;
-      }
-
-      /* ----- INVESTMENT HERO (class renamed to .inv-hero) ----- */
-      .inv-hero {
-        position: relative;
-        width: 100%;
+        background: #000;
         min-height: 100vh;
-        overflow: hidden;
-        background:
-          linear-gradient(
-            90deg,
-            rgb(5 5 5) 0%,
-            rgb(10 10 10) 35%,
-            rgb(20 0 0 / 62%) 70%,
-            rgb(35 0 0 / 47%) 100%
-          ),
-          url(https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29tcGFueXxlbnwwfHwwfHx8MA%3D%3D);
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        display: flex;
-        align-items: center;
-        min-height: 0;
-        height: auto;
-        padding: 11vh 0 10vh;
-      }
-
-      .inv-hero::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: 1;
-        background:
-          radial-gradient(circle at 15% 80%, rgb(0 0 0 / 43%), #0000002b 35%),
-          radial-gradient(circle at 90% 10%, rgb(0 0 0 / 33%), transparent 30%);
-        pointer-events: none;
-      }
-
-      .inv-hero-content {
-        position: relative;
-        z-index: 2;
-        width: 100%;
-        max-width: 1300px;
-        margin: 0 auto;
-        padding: 0 5vw;
         display: flex;
         flex-direction: column;
-        justify-content: center;
-        align-items: flex-start;
-        color: #ffffff;
+        font-family: "Segoe UI", Roboto, system-ui, sans-serif;
       }
 
-      /* --- all text white, red accent only on span (kept) --- */
-      .inv-hero-content h1 {
-        font-size: clamp(2.2rem, 8vw, 3.8rem);
-        font-weight: 600;
-        line-height: 1.15;
-        color: #ffffff;
-        margin-bottom: 20px;
-        letter-spacing: -0.02em;
+      /* ===== FOOTER — pure black, red & white accents ===== */
+      .investment-footer {
+        background: #000000;
+        color: rgba(255, 255, 255, 0.85);
+        padding: 2.5rem 2rem 1.2rem;
+        border-top: 3px solid #d70000;
+        margin-top: auto;
       }
 
-      .inv-hero-content h1 span {
-        background: linear-gradient(135deg, #ff1a1a, #ff4444);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
+      .footer-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+        gap: 2rem 2.5rem;
       }
 
-      .inv-tagline {
-        display: inline-block;
-        font-size: clamp(0.6rem, 0.9vw, 0.85rem);
-        font-weight: 500;
-        color: #ffffff;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        background: rgba(255, 255, 255, 0.06);
-        backdrop-filter: blur(6px);
-        padding: 0.35rem 1.4rem 0.35rem 1.4rem;
-        border-radius: 60px;
-        margin-bottom: 0.8rem;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        box-shadow: 0 0 16px rgba(255, 255, 255, 0.04);
+      /* ------ column 1 : logo + description + help + social ------ */
+      .footer-brand {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
       }
 
-      .inv-hero-content p {
-        font-size: clamp(0.9rem, 1.2vw, 1.1rem);
-        line-height: 1.6;
-        color: #ffffff;
-        max-width: 640px;
-        margin-bottom: 2.4rem;
-        font-weight: 400;
-        text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
-        opacity: 0.92;
-      }
-
-      .inv-hero-content p strong {
-        color: #ffffff;
-        font-weight: 600;
-      }
-
-      /* subtle red brand touch – can be fully white if needed */
-      .highlight-red {
-        color: #ff4d4d;
-        font-weight: 500;
-      }
-
-      /* meta badges – all white, fluid */
-      .inv-meta {
+      .logo-wrap {
         display: flex;
         align-items: center;
-        gap: 1rem 1.8rem;
-        flex-wrap: wrap;
-        margin-top: 0.1rem;
+        gap: 0.7rem;
+        margin-bottom: 0.1rem;
       }
-
-      .badge-inv {
-        background: rgba(255, 255, 255, 0.08);
+      .logo-img {
+        height: 48px;
+        width: auto;
+        display: block;
+        border-radius: 6px;
+        filter: drop-shadow(0 2px 8px rgba(215, 0, 0, 0.2));
+        transition: transform 0.2s;
+      }
+      .logo-img:hover {
+        transform: scale(1.03);
+      }
+      .brand-text {
+        font-size: 1.3rem;
+        font-weight: 700;
         color: #ffffff;
-        font-weight: 500;
-        font-size: clamp(0.6rem, 0.75vw, 0.8rem);
-        padding: 0.4rem 1.4rem;
-        border-radius: 60px;
-        letter-spacing: 0.3px;
-        text-transform: uppercase;
-        backdrop-filter: blur(4px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        background: rgba(255, 255, 255, 0.05);
+        letter-spacing: -0.3px;
         white-space: nowrap;
       }
+      .brand-text i {
+        color: #d70000;
+        margin-right: 4px;
+      }
 
-      .badge-outline-inv {
-        color: #ffffff;
-        font-size: clamp(0.6rem, 0.75vw, 0.8rem);
-        background: rgba(255, 255, 255, 0.04);
-        backdrop-filter: blur(4px);
-        padding: 0.4rem 1.4rem;
-        border-radius: 60px;
-        border: 1px solid rgba(255, 255, 255, 0.07);
-        font-weight: 400;
+      .footer-desc {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin: 0.1rem 0 0.1rem;
+      }
+
+      /* "We're Here to Help" — short & clean */
+      .help-block {
+        background: rgba(215, 0, 0, 0.06);
+        border-radius: 12px;
+        padding: 0.7rem 1rem;
+        border-left: 4px solid #d70000;
+        margin: 0.3rem 0 0.2rem;
+      }
+      .help-block h4 {
+        color: #d70000;
+        font-weight: 600;
+        font-size: 0.9rem;
         letter-spacing: 0.2px;
-        display: inline-flex;
+        margin-bottom: 0.1rem;
+        display: flex;
         align-items: center;
         gap: 6px;
-        white-space: nowrap;
+      }
+      .help-block h4 i {
+        color: #d70000;
+        font-size: 0.9rem;
+      }
+      .help-block p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.65);
+        margin-bottom: 0;
       }
 
-      .badge-outline-inv i {
+      .footer-social {
+        display: flex;
+        gap: 1.2rem;
+        margin-top: 0.4rem;
+      }
+      .footer-social a {
+        color: rgba(255, 255, 255, 0.35);
+        font-size: 1.2rem;
+        transition: 0.2s;
+      }
+      .footer-social a:hover {
+        color: #d70000;
+        transform: scale(1.1);
+      }
+
+      /* ------ columns 2,3,4 ------ */
+      .footer-col h4 {
+        color: #d70000;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        margin-bottom: 0.6rem;
+        border-bottom: 2px solid rgba(215, 0, 0, 0.15);
+        padding-bottom: 0.2rem;
+        display: inline-block;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+      .footer-col ul li {
+        margin-bottom: 0.35rem;
+      }
+      .footer-col ul li a {
+        color: rgba(255, 255, 255, 0.65);
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+      }
+      .footer-col ul li a i {
+        font-size: 0.45rem;
+        color: #d70000;
+        opacity: 0.5;
+        transition: 0.2s;
+      }
+      .footer-col ul li a:hover {
         color: #ffffff;
-        font-style: normal;
-        opacity: 0.7;
+        transform: translateX(3px);
+      }
+      .footer-col ul li a:hover i {
+        opacity: 1;
       }
 
-      .badge-outline-inv strong {
+      /* column 4 : contact */
+      .contact-details {
+        font-size: 0.82rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .contact-details i {
+        color: #d70000;
+        width: 1.3rem;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+      .contact-details .addr-block {
+        margin: 0.1rem 0 0.3rem;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.8rem;
+        line-height: 1.6;
+      }
+      .contact-details .addr-block strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .contact-details .office-hours {
+        margin-top: 0.2rem;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .contact-details .office-hours strong {
         color: #ffffff;
         font-weight: 600;
       }
 
-      .icon-inv {
-        display: inline-block;
-        line-height: 1;
-        font-size: 0.9em;
-        opacity: 0.6;
+      /* bottom bar */
+      .footer-bottom {
+        max-width: 1280px;
+        margin: 1.8rem auto 0;
+        padding-top: 0.8rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem 1.2rem;
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.3);
+      }
+      .footer-bottom .credit a {
+        color: rgba(255, 255, 255, 0.4);
+        text-decoration: none;
+        border-bottom: 1px dotted rgba(215, 0, 0, 0.2);
+        transition: 0.2s;
+      }
+      .footer-bottom .credit a:hover {
+        color: #d70000;
+        border-bottom-color: #d70000;
+      }
+      .footer-bottom .legal a {
+        color: rgba(255, 255, 255, 0.3);
+        text-decoration: none;
+        margin-left: 1rem;
+        transition: 0.2s;
+        font-size: 0.7rem;
+      }
+      .footer-bottom .legal a:hover {
+        color: #d70000;
+      }
+      .footer-bottom .legal a:first-child {
+        margin-left: 0;
       }
 
-      /* --- responsive refinements (no overrides, just adaptive) --- */
-      @media (max-width: 768px) {
-        .inv-hero {
-          padding: 12vh 10px 8vh;
+      /* ===== RESPONSIVE ===== */
+      @media (max-width: 1000px) {
+        .footer-container {
+          grid-template-columns: 1fr 1fr;
+          gap: 2rem 2rem;
         }
-        .inv-hero-content {
-          padding: 0 6vw;
+        .footer-brand {
+          grid-column: 1 / 2;
         }
-        .inv-tagline {
-          font-size: clamp(0.5rem, 1.2vw, 0.65rem);
-          padding: 0.25rem 1rem;
-          letter-spacing: 1.2px;
+        .footer-col:nth-of-type(1) {
+          /* Services */
+          grid-column: 2 / 3;
         }
-        .inv-hero-content p {
-          max-width: 100%;
-          font-size: clamp(0.85rem, 1.6vw, 1rem);
+        .footer-col:nth-of-type(2) {
+          /* Company */
+          grid-column: 1 / 2;
+          grid-row: 2 / 3;
         }
-        .inv-meta {
-          gap: 0.6rem 1rem;
+        .footer-col.contact-col {
+          grid-column: 2 / 3;
+          grid-row: 2 / 3;
         }
-        .badge-inv,
-        .badge-outline-inv {
-          font-size: clamp(0.5rem, 1.2vw, 0.65rem);
-          padding: 0.3rem 1rem;
-          white-space: nowrap;
+        .help-block p {
+          font-size: 0.75rem;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .investment-footer {
+          padding: 1.8rem 1rem 1rem;
+        }
+        .footer-container {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+          text-align: center;
+        }
+        .footer-brand {
+          grid-column: 1;
+          align-items: center;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2),
+        .footer-col.contact-col {
+          grid-column: 1;
+          grid-row: auto;
+          align-items: center;
+          display: flex;
+          flex-direction: column;
+        }
+        .footer-col h4 {
+          display: inline-block;
+          text-align: center;
+        }
+        .footer-col ul {
+          text-align: center;
+        }
+        .footer-col ul li a {
+          justify-content: center;
+        }
+
+        /* columns 2 & 3 side by side on small screens */
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          display: inline-block;
+          width: 45%;
+          margin: 0 auto;
+          vertical-align: top;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+          text-align: center;
+        }
+        .footer-container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 1.2rem 1.5rem;
+        }
+        .footer-brand {
+          width: 100%;
+          align-items: center;
+          text-align: center;
+        }
+        .footer-col {
+          width: 100%;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 42%;
+          min-width: 130px;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+        }
+
+        .logo-img {
+          height: 42px;
+        }
+        .brand-text {
+          font-size: 1.1rem;
+        }
+        .footer-desc {
+          font-size: 0.75rem;
+        }
+        .help-block {
+          text-align: left;
+          max-width: 400px;
+          margin: 0.3rem auto;
+        }
+        .help-block p {
+          font-size: 0.73rem;
+        }
+        .footer-social {
+          justify-content: center;
+        }
+        .footer-bottom {
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+          gap: 0.3rem;
+        }
+        .footer-bottom .legal a {
+          margin-left: 0;
+          margin-right: 0.8rem;
+        }
+        .contact-details {
+          text-align: center;
+        }
+        .contact-details .addr-block {
+          text-align: center;
         }
       }
 
       @media (max-width: 480px) {
-        .inv-tagline {
-          font-size: 0.55rem;
-          letter-spacing: 0.8px;
-          padding: 0.2rem 0.8rem;
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 100%;
         }
-        .inv-hero-content h1 {
-          font-size: clamp(1.6rem, 10vw, 2.2rem);
+        .footer-container {
+          gap: 1rem;
         }
-        .badge-inv,
-        .badge-outline-inv {
-          font-size: 0.5rem;
-          padding: 0.2rem 0.7rem;
-          gap: 4px;
+        .help-block {
+          max-width: 100%;
         }
-        .inv-meta {
-          gap: 0.4rem 0.6rem;
+        .brand-text {
+          font-size: 1rem;
         }
-        .inv-hero-content p {
-          font-size: 0.85rem;
-        }
-      }
-
-      /* extra-tiny screens: keep clean */
-      @media (max-width: 360px) {
-        .inv-hero-content h1 {
-          font-size: 1.4rem;
-        }
-        .badge-inv,
-        .badge-outline-inv {
-          font-size: 0.45rem;
-          padding: 0.15rem 0.6rem;
-        }
-        .inv-meta {
-          gap: 0.3rem 0.4rem;
+        .logo-img {
+          height: 36px;
         }
       }
     </style>
   </head>
   <body>
-    <!-- class renamed to inv-hero (investment services) -->
-    <section class="inv-hero">
-      <div class="inv-hero-content">
-        <!-- tagline – updated for investment services -->
-        <div class="inv-tagline">
-          <span class="icon-inv">✦</span> For Your Financial Future
+    <!-- ===== FOOTER — pure black background ===== -->
+    <footer class="investment-footer">
+      <div class="footer-container">
+        <!-- COLUMN 1 : logo, description, help, social -->
+        <div class="footer-brand">
+          <div class="logo-wrap">
+            <img
+              class="logo-img"
+              src="https://placehold.co/60x60/d70000/white?text=KIC"
+              alt="Kailash Investment Co. Logo"
+            />
+            <span class="brand-text">
+              <i class="fas fa-chess-king"></i>Kailash<span
+                style="font-weight: 300; color: rgba(255, 255, 255, 0.4)"
+              >
+                Investment</span
+              >
+            </span>
+          </div>
+          <div class="footer-desc">
+            <i
+              class="fas fa-quote-left"
+              style="opacity: 0.15; margin-right: 4px"
+            ></i>
+            Trust · transparency · growth.
+          </div>
+
+          <!-- We’re Here to Help (short version) -->
+          <div class="help-block">
+            <h4><i class="fas fa-handshake"></i> We’re Here to Help</h4>
+            <p>
+              We value open communication and are always eager to address your
+              queries, guide you through financial decisions, or discuss how we
+              can support your goals. Our dedicated team is just a call or visit
+              away.
+            </p>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
         </div>
 
-        <!-- heading: Smart Investment Solutions -->
-        <h1>Smart <span>Investment</span> <br />Solutions</h1>
+        <!-- COLUMN 2 : Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> Demat Account</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> Share Broking</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> Mutual Funds</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> Insurance</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> Loan</a>
+            </li>
+          </ul>
+        </div>
 
-        <!-- description: updated sub-heading / value prop -->
-        <p>
-          <strong>Build, grow, and manage your wealth</strong> with investment
-          solutions tailored to your financial goals. Whether you're beginning
-          your investment journey or expanding an existing portfolio, our
-          experts help you invest
-          <span class="highlight-red">with confidence</span>.
-        </p>
+        <!-- COLUMN 3 : Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> About us</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> FAQ</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-chevron-right"></i> Why choose us</a>
+            </li>
+          </ul>
+        </div>
 
-        <!-- meta badges – all white, clean, investment-focused -->
-        <div class="inv-meta">
-          <span class="badge-inv">
-            <span class="icon-inv">◈</span> 12,000+ Clients Served
-          </span>
-          <span class="badge-outline-inv">
-            <span class="icon-inv">◦</span> 4,000+ Active Portfolios
-          </span>
-          <span
-            class="badge-outline-inv"
-            style="
-              background: rgba(255, 255, 255, 0.06);
-              border-color: rgba(255, 255, 255, 0.1);
-            "
-          >
-            <span class="icon-inv">★</span> <strong>25+</strong> Years of
-            Excellence
-          </span>
+        <!-- COLUMN 4 : Office Address -->
+        <div class="footer-col contact-col">
+          <h4>Office Address</h4>
+          <div class="contact-details">
+            <div class="addr-block">
+              <strong>Kailash Investment Co.</strong><br />
+              Kailash Chambers, Railway Road,<br />
+              Batala, Punjab - 143505
+            </div>
+            <div><i class="fas fa-phone-alt"></i> +91 1800-123-4567</div>
+            <div><i class="fas fa-envelope"></i> care@kailash.in</div>
+            <div class="office-hours">
+              <i class="far fa-clock"></i> <strong>Office Hours</strong><br />
+              Monday – Friday: 9:00 AM – 6:00 PM
+            </div>
+          </div>
         </div>
       </div>
-    </section>
+
+      <!-- bottom bar -->
+      <div class="footer-bottom">
+        <span>
+          <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — All
+          Rights Reserved.
+        </span>
+        <div class="legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Disclaimers</a>
+        </div>
+        <div class="credit">
+          Designed &amp; developed by
+          <a href="https://skilled-va.com/" target="_blank">Skilled VA</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

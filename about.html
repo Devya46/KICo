@@ -5,847 +5,883 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Us · Kailash Investment Co.</title>
   </head>
+  <body></body>
+</html>
+
+<!-- ----header----- -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment Co.</title>
+    <!-- Font Awesome 6 (free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          "Segoe UI",
+          Roboto,
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: #f8fafc;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* ----- RED HEADER (logo left, nav center, contact button right) ----- */
+      .red-header {
+        background-color: #d70000;
+        padding: 0 5.8rem;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        gap: 0.5rem;
+        transition: padding 0.2s;
+      }
+
+      .header-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+      }
+
+      .logo-image {
+        height: 50px;
+        width: auto;
+        display: block;
+        filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.12));
+        transition: transform 0.25s ease;
+        border-radius: 8px;
+      }
+      .logo-image:hover {
+        transform: scale(1.04);
+      }
+
+      /* company name beside logo */
+      .company-name {
+        color: white;
+        font-weight: 600;
+        font-size: 1.35rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+        margin-left: 4px;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      }
+      .company-name i {
+        margin-right: 6px;
+        opacity: 0.85;
+      }
+
+      .nav-center {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1 1 auto;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .nav-links > li {
+        position: relative;
+        padding: 0.4rem 0;
+      }
+
+      .nav-links > li > a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.05rem;
+        padding: 0.3rem 0.2rem;
+        border-bottom: 2px solid transparent;
+        transition:
+          border-color 0.25s,
+          color 0.2s;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+      }
+
+      .nav-links > li > a:hover {
+        border-bottom-color: #ffffff;
+        color: #fff9e6;
+      }
+
+      .nav-links > li > a i.fa-chevron-down {
+        font-size: 0.7rem;
+        margin-left: 4px;
+        color: #ffd9d9;
+        transition: transform 0.3s;
+      }
+
+      /* desktop dropdown */
+      .service-dropdown {
+        position: absolute;
+        top: 100%;
+        left: -106px;
+        background: white;
+        min-width: 560px;
+        padding: 1.6rem 1.8rem;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0 24px 48px -14px rgba(0, 0, 0, 0.3);
+        display: flex;
+        gap: 2rem;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(8px) scale(0.98);
+        transition:
+          opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1),
+          transform 0.3s cubic-bezier(0.23, 1, 0.32, 1),
+          visibility 0.3s;
+        pointer-events: none;
+        border-top: 4px solid #c8102e;
+        z-index: 200;
+      }
+
+      @media (min-width: 821px) {
+        .service-dropdown:hover,
+        .nav-links > li:hover > .service-dropdown,
+        .nav-links > li:focus-within > .service-dropdown {
+          opacity: 1 !important;
+          visibility: visible !important;
+          transform: translateY(0) scale(1) !important;
+          pointer-events: auto !important;
+        }
+        .nav-links li:hover > a i.fa-chevron-down {
+          transform: rotate(180deg);
+        }
+      }
+
+      .dropdown-list {
+        flex: 1;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+
+      .dropdown-list li {
+        padding: 0.6rem 0.9rem;
+        border-radius: 10px;
+        transition:
+          background 0.2s,
+          color 0.2s,
+          transform 0.15s;
+        cursor: default;
+        font-weight: 500;
+        color: #1e293b;
+        font-size: 0.98rem;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border-left: 3px solid transparent;
+      }
+
+      .dropdown-list li i {
+        color: #c8102e;
+        width: 22px;
+        font-size: 1rem;
+        transition: transform 0.2s;
+      }
+
+      .dropdown-list li:hover {
+        background: #fef0f0;
+        color: #a00f1f;
+        border-left-color: #c8102e;
+        transform: translateX(3px);
+      }
+
+      .dropdown-preview {
+        flex: 0 0 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 10px 8px 12px;
+        min-height: 160px;
+        border: 1px solid #f0f0f0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      }
+
+      .dropdown-preview img {
+        width: 100%;
+        max-height: 120px;
+        border-radius: 12px;
+        object-fit: cover;
+        transition: opacity 0.35s ease;
+        background: #fafafa;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      }
+
+      .preview-subtext {
+        margin-top: 10px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: #1e293b;
+        background: #f8fafc;
+        padding: 0.3rem 1rem;
+        border-radius: 40px;
+        letter-spacing: 0.2px;
+        text-align: center;
+        width: 100%;
+        border: 1px solid #f0f0f0;
+      }
+
+      .header-right {
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .btn-contact {
+        background: white;
+        color: #c8102e;
+        border: 2px solid white;
+        padding: 0.55rem 1.6rem;
+        border-radius: 40px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+        text-decoration: none;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+      }
+
+      .btn-contact:hover {
+        background: #c8102e;
+        color: white;
+        border-color: white;
+        transform: scale(1.03);
+        box-shadow: 0 8px 20px rgba(200, 16, 46, 0.25);
+      }
+
+      /* hamburger */
+      .menu-toggle {
+        display: none;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.8rem;
+        cursor: pointer;
+        padding: 0.2rem 0.4rem;
+        transition: transform 0.2s;
+      }
+      .menu-toggle:hover {
+        transform: scale(1.08);
+      }
+
+      /* mobile overlay */
+      .mobile-menu-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(200, 16, 46, 0.97);
+        backdrop-filter: blur(8px);
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+        opacity: 0;
+        visibility: hidden;
+        transition:
+          opacity 0.35s ease,
+          visibility 0.35s ease;
+        padding: 2rem 1.5rem;
+        overflow-y: auto;
+        padding-top: 6rem;
+      }
+
+      .mobile-menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .mobile-menu-overlay .close-mobile {
+        position: absolute;
+        top: 24px;
+        right: 28px;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 2.4rem;
+        cursor: pointer;
+      }
+
+      .mobile-menu-overlay .mobile-nav-link {
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 500;
+        text-decoration: none;
+        padding: 0.3rem 0.8rem;
+        border-bottom: 2px solid transparent;
+        transition: border-color 0.2s;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .mobile-menu-overlay .mobile-nav-link:hover {
+        border-bottom-color: white;
+      }
+
+      /* mobile services accordion */
+      .mobile-accordion-wrap {
+        width: 100%;
+        max-width: 320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      .mobile-accordion-header {
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0.3rem 0.8rem;
+        border-bottom: 2px solid transparent;
+        transition: border-color 0.2s;
+      }
+      .mobile-accordion-header:hover {
+        border-bottom-color: white;
+      }
+      .mobile-accordion-header i.fa-chevron-down {
+        font-size: 0.9rem;
+        transition: transform 0.3s;
+      }
+      .mobile-accordion-header.open i.fa-chevron-down {
+        transform: rotate(180deg);
+      }
+
+      .mobile-accordion-body {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        max-height: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.4s ease,
+          opacity 0.3s ease,
+          margin 0.3s ease;
+        opacity: 0;
+        margin-top: 0;
+      }
+      .mobile-accordion-body.open {
+        max-height: 500px;
+        opacity: 1;
+        margin-top: 0.5rem;
+      }
+
+      .mobile-accordion-body .accordion-item {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 40px;
+        padding: 0.6rem 1.2rem;
+        text-align: center;
+        color: white;
+        font-weight: 500;
+        font-size: 1.1rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition:
+          background 0.2s,
+          border-color 0.2s;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+      .mobile-accordion-body .accordion-item:hover {
+        background: rgba(255, 255, 255, 0.2);
+        border-color: rgba(255, 255, 255, 0.3);
+      }
+      .mobile-accordion-body .accordion-item i {
+        width: 24px;
+      }
+
+      /* social media row */
+      .mobile-social {
+        display: flex;
+        gap: 1.8rem;
+        margin-top: 0.8rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .mobile-social a {
+        color: white;
+        font-size: 1.8rem;
+        transition:
+          transform 0.2s,
+          opacity 0.2s;
+        opacity: 0.8;
+      }
+      .mobile-social a:hover {
+        transform: scale(1.15);
+        opacity: 1;
+      }
+
+      .mobile-contact-btn {
+        background: white;
+        color: #c8102e;
+        padding: 0.6rem 2.2rem;
+        border-radius: 40px;
+        font-weight: 600;
+        font-size: 1.1rem;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 0.3rem;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      .mobile-contact-btn:hover {
+        transform: scale(1.04);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+      }
+
+      @media (max-width: 820px) {
+        .nav-center,
+        .header-right {
+          display: none;
+        }
+        .menu-toggle {
+          display: block;
+        }
+        .red-header {
+          padding: 0 1rem;
+          height: 68px;
+        }
+        .logo-image {
+          height: 42px;
+        }
+        .company-name {
+          font-size: 1.1rem;
+        }
+        .service-dropdown {
+          display: none !important;
+        }
+      }
+
+      @media (min-width: 821px) {
+        .mobile-accordion-wrap {
+          display: none !important;
+        }
+        .mobile-social {
+          display: none !important;
+        }
+        .mobile-contact-btn {
+          display: none !important;
+        }
+      }
+
+      /* page content */
+      .page-content {
+        max-width: 1100px;
+        margin: 2.5rem auto;
+        padding: 0 2rem;
+        flex: 1;
+      }
+      .page-content h2 {
+        font-weight: 300;
+        color: #1e293b;
+        border-left: 6px solid #c8102e;
+        padding-left: 1rem;
+      }
+      .page-content p {
+        color: #334155;
+        line-height: 1.6;
+        margin-top: 0.6rem;
+      }
+      .demo-note {
+        background: white;
+        padding: 1.2rem 1.8rem;
+        border-radius: 20px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+        margin-top: 1.5rem;
+        border: 1px solid #e9edf2;
+      }
+      .demo-note i {
+        color: #c8102e;
+      }
+      .badge {
+        background: #c8102e10;
+        color: #c8102e;
+        padding: 0.2rem 1rem;
+        border-radius: 40px;
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+    </style>
+  </head>
   <body>
-    <!-- ----header----- -->
-
-    <!doctype html>
-    <html lang="en">
-      <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Kailash Investment Co.</title>
-        <!-- Font Awesome 6 (free) -->
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-        />
-        <style>
-          * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-          }
-
-          body {
-            font-family:
-              "Segoe UI",
-              Roboto,
-              system-ui,
-              -apple-system,
-              sans-serif;
-            background: #f8fafc;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-          }
-
-          /* ----- RED HEADER (logo left, nav center, contact button right) ----- */
-          .red-header {
-            background-color: #f70202;
-            padding: 0 5.8rem;
-            height: 80px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            gap: 0.5rem;
-            transition: padding 0.2s;
-          }
-
-          .header-left {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-shrink: 0;
-          }
-
-          .logo-image {
-            height: 50px;
-            width: auto;
-            display: block;
-            filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.12));
-            transition: transform 0.25s ease;
-            border-radius: 8px;
-          }
-          .logo-image:hover {
-            transform: scale(1.04);
-          }
-
-          /* company name beside logo */
-          .company-name {
-            color: white;
-            font-weight: 600;
-            font-size: 1.35rem;
-            letter-spacing: 0.5px;
-            white-space: nowrap;
-            margin-left: 4px;
-            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-          }
-          .company-name i {
-            margin-right: 6px;
-            opacity: 0.85;
-          }
-
-          .nav-center {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex: 1 1 auto;
-          }
-
-          .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 2rem;
-            list-style: none;
-            margin: 0;
-            padding: 0;
-          }
-
-          .nav-links > li {
-            position: relative;
-            padding: 0.4rem 0;
-          }
-
-          .nav-links > li > a {
-            color: white;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1.05rem;
-            padding: 0.3rem 0.2rem;
-            border-bottom: 2px solid transparent;
-            transition:
-              border-color 0.25s,
-              color 0.2s;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            white-space: nowrap;
-          }
-
-          .nav-links > li > a:hover {
-            border-bottom-color: #ffffff;
-            color: #fff9e6;
-          }
-
-          .nav-links > li > a i.fa-chevron-down {
-            font-size: 0.7rem;
-            margin-left: 4px;
-            color: #ffd9d9;
-            transition: transform 0.3s;
-          }
-
-          /* desktop dropdown */
-          .dropdown-menu {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            background: white;
-            min-width: 560px;
-            padding: 1.6rem 1.8rem;
-            border-radius: 0 0 20px 20px;
-            box-shadow: 0 24px 48px -14px rgba(0, 0, 0, 0.3);
-            display: flex;
-            gap: 2rem;
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(8px) scale(0.98);
-            transition:
-              opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1),
-              transform 0.3s cubic-bezier(0.23, 1, 0.32, 1),
-              visibility 0.3s;
-            pointer-events: none;
-            border-top: 4px solid #c8102e;
-            z-index: 200;
-          }
-
-          @media (min-width: 821px) {
-            .nav-links li:hover .dropdown-menu {
-              opacity: 1;
-              visibility: visible;
-              transform: translateY(0) scale(1);
-              pointer-events: auto;
-            }
-            .nav-links li:hover > a i.fa-chevron-down {
-              transform: rotate(180deg);
-            }
-          }
-
-          .dropdown-list {
-            flex: 1;
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.4rem;
-          }
-
-          .dropdown-list li {
-            padding: 0.6rem 0.9rem;
-            border-radius: 10px;
-            transition:
-              background 0.2s,
-              color 0.2s,
-              transform 0.15s;
-            cursor: default;
-            font-weight: 500;
-            color: #1e293b;
-            font-size: 0.98rem;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            border-left: 3px solid transparent;
-          }
-
-          .dropdown-list li i {
-            color: #c8102e;
-            width: 22px;
-            font-size: 1rem;
-            transition: transform 0.2s;
-          }
-
-          .dropdown-list li:hover {
-            background: #fef0f0;
-            color: #a00f1f;
-            border-left-color: #c8102e;
-            transform: translateX(3px);
-          }
-
-          .dropdown-preview {
-            flex: 0 0 200px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            background: #ffffff;
-            border-radius: 16px;
-            padding: 10px 8px 12px;
-            min-height: 160px;
-            border: 1px solid #f0f0f0;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-          }
-
-          .dropdown-preview img {
-            width: 100%;
-            max-height: 120px;
-            border-radius: 12px;
-            object-fit: cover;
-            transition: opacity 0.35s ease;
-            background: #fafafa;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-          }
-
-          .preview-subtext {
-            margin-top: 10px;
-            font-size: 0.85rem;
-            font-weight: 500;
-            color: #1e293b;
-            background: #f8fafc;
-            padding: 0.3rem 1rem;
-            border-radius: 40px;
-            letter-spacing: 0.2px;
-            text-align: center;
-            width: 100%;
-            border: 1px solid #f0f0f0;
-          }
-
-          .header-right {
-            flex-shrink: 0;
-            display: flex;
-            align-items: center;
-          }
-
-          .btn-contact {
-            background: white;
-            color: #c8102e;
-            border: 2px solid white;
-            padding: 0.55rem 1.6rem;
-            border-radius: 40px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            cursor: pointer;
-            transition: all 0.25s ease;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-            text-decoration: none;
-            letter-spacing: 0.3px;
-            white-space: nowrap;
-          }
-
-          .btn-contact:hover {
-            background: #c8102e;
-            color: white;
-            border-color: white;
-            transform: scale(1.03);
-            box-shadow: 0 8px 20px rgba(200, 16, 46, 0.25);
-          }
-
-          /* hamburger */
-          .menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            color: white;
-            font-size: 1.8rem;
-            cursor: pointer;
-            padding: 0.2rem 0.4rem;
-            transition: transform 0.2s;
-          }
-          .menu-toggle:hover {
-            transform: scale(1.08);
-          }
-
-          /* mobile overlay */
-          .mobile-menu-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(200, 16, 46, 0.97);
-            backdrop-filter: blur(8px);
-            z-index: 999;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            /* justify-content: center; */
-            gap: 1.5rem;
-            opacity: 0;
-            visibility: hidden;
-            transition:
-              opacity 0.35s ease,
-              visibility 0.35s ease;
-            padding: 2rem 1.5rem;
-            overflow-y: auto;
-            padding-top: 6rem;
-          }
-
-          .mobile-menu-overlay.active {
-            opacity: 1;
-            visibility: visible;
-          }
-
-          .mobile-menu-overlay .close-mobile {
-            position: absolute;
-            top: 24px;
-            right: 28px;
-            background: none;
-            border: none;
-            color: white;
-            font-size: 2.4rem;
-            cursor: pointer;
-          }
-
-          .mobile-menu-overlay .mobile-nav-link {
-            color: white;
-            font-size: 1.5rem;
-            font-weight: 500;
-            text-decoration: none;
-            padding: 0.3rem 0.8rem;
-            border-bottom: 2px solid transparent;
-            transition: border-color 0.2s;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-          }
-          .mobile-menu-overlay .mobile-nav-link:hover {
-            border-bottom-color: white;
-          }
-
-          /* mobile services accordion */
-          .mobile-accordion-wrap {
-            width: 100%;
-            max-width: 320px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 0.4rem;
-          }
-
-          .mobile-accordion-header {
-            color: white;
-            font-size: 1.5rem;
-            font-weight: 500;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 0.3rem 0.8rem;
-            border-bottom: 2px solid transparent;
-            transition: border-color 0.2s;
-          }
-          .mobile-accordion-header:hover {
-            border-bottom-color: white;
-          }
-          .mobile-accordion-header i.fa-chevron-down {
-            font-size: 0.9rem;
-            transition: transform 0.3s;
-          }
-          .mobile-accordion-header.open i.fa-chevron-down {
-            transform: rotate(180deg);
-          }
-
-          .mobile-accordion-body {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-            max-height: 0;
-            overflow: hidden;
-            transition:
-              max-height 0.4s ease,
-              opacity 0.3s ease,
-              margin 0.3s ease;
-            opacity: 0;
-            margin-top: 0;
-          }
-          .mobile-accordion-body.open {
-            max-height: 500px;
-            opacity: 1;
-            margin-top: 0.5rem;
-          }
-
-          .mobile-accordion-body .accordion-item {
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 40px;
-            padding: 0.6rem 1.2rem;
-            text-align: center;
-            color: white;
-            font-weight: 500;
-            font-size: 1.1rem;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition:
-              background 0.2s,
-              border-color 0.2s;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-          }
-          .mobile-accordion-body .accordion-item:hover {
-            background: rgba(255, 255, 255, 0.2);
-            border-color: rgba(255, 255, 255, 0.3);
-          }
-          .mobile-accordion-body .accordion-item i {
-            width: 24px;
-          }
-
-          /* social media row */
-          .mobile-social {
-            display: flex;
-            gap: 1.8rem;
-            margin-top: 0.8rem;
-            flex-wrap: wrap;
-            justify-content: center;
-          }
-          .mobile-social a {
-            color: white;
-            font-size: 1.8rem;
-            transition:
-              transform 0.2s,
-              opacity 0.2s;
-            opacity: 0.8;
-          }
-          .mobile-social a:hover {
-            transform: scale(1.15);
-            opacity: 1;
-          }
-
-          .mobile-contact-btn {
-            background: white;
-            color: #c8102e;
-            padding: 0.6rem 2.2rem;
-            border-radius: 40px;
-            font-weight: 600;
-            font-size: 1.1rem;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            margin-top: 0.3rem;
-            transition:
-              transform 0.2s,
-              box-shadow 0.2s;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-          }
-          .mobile-contact-btn:hover {
-            transform: scale(1.04);
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
-          }
-
-          @media (max-width: 820px) {
-            .nav-center,
-            .header-right {
-              display: none;
-            }
-            .menu-toggle {
-              display: block;
-            }
-            .red-header {
-              padding: 0 1rem;
-              height: 68px;
-            }
-            .logo-image {
-              height: 42px;
-            }
-            .company-name {
-              font-size: 1.1rem;
-            }
-            .dropdown-menu {
-              display: none !important;
-            }
-          }
-
-          @media (min-width: 821px) {
-            .mobile-accordion-wrap {
-              display: none !important;
-            }
-            .mobile-social {
-              display: none !important;
-            }
-            .mobile-contact-btn {
-              display: none !important;
-            }
-          }
-
-          /* page content */
-          .page-content {
-            max-width: 1100px;
-            margin: 2.5rem auto;
-            padding: 0 2rem;
-            flex: 1;
-          }
-          .page-content h2 {
-            font-weight: 300;
-            color: #1e293b;
-            border-left: 6px solid #c8102e;
-            padding-left: 1rem;
-          }
-          .page-content p {
-            color: #334155;
-            line-height: 1.6;
-            margin-top: 0.6rem;
-          }
-          .demo-note {
-            background: white;
-            padding: 1.2rem 1.8rem;
-            border-radius: 20px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-            margin-top: 1.5rem;
-            border: 1px solid #e9edf2;
-          }
-          .demo-note i {
-            color: #c8102e;
-          }
-          .badge {
-            background: #c8102e10;
-            color: #c8102e;
-            padding: 0.2rem 1rem;
-            border-radius: 40px;
-            font-size: 0.85rem;
-            font-weight: 500;
-          }
-        </style>
-      </head>
-      <body>
-        <!-- RED HEADER -->
-        <header class="red-header">
-          <div class="header-left">
-            <img
-              class="logo-image"
-              src="Photos/Logo -1-Photoroom.png"
-              alt="Logo"
-            />
-            <span class="company-name">Kailash Investment Co.</span>
-          </div>
-
-          <div class="nav-center">
-            <ul class="nav-links">
-              <li>
-                <a href="#"><i class="fas fa-home"></i> Home</a>
-              </li>
-              <li>
-                <a href="#"> Services <i class="fas fa-chevron-down"></i> </a>
-                <div class="dropdown-menu">
-                  <ul class="dropdown-list" id="serviceList">
-                    <li
-                      data-image="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
-                      data-subtext="Open a Secure Demat Account to Invest in Stocks with Ease"
-                    >
-                      <i class="fas fa-landmark"></i> Demat Account
-                    </li>
-                    <li
-                      data-image="https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
-                      data-subtext="Trade Stocks Confidently with Expert Broking Support"
-                    >
-                      <i class="fas fa-chart-line"></i> Sharing Broking
-                    </li>
-                    <li
-                      data-image="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
-                      data-subtext="Build Long-Term Wealth through Professionally Managed Mutual Funds"
-                    >
-                      <i class="fas fa-coins"></i> Mutual Funds
-                    </li>
-                    <li
-                      data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
-                      data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
-                    >
-                      <i class="fas fa-briefcase"></i> Pms & AIF
-                    </li>
-                    <li
-                      data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
-                      data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance"
-                    >
-                      <i class="fas fa-shield-alt"></i> Insurance
-                    </li>
-                    <li
-                      data-image="https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTJ8fGZpbmFuY2V8ZW58MHx8MHx8fDA%3D"
-                      data-subtext="Get Fast and Hassle-Free Loans Tailored to Your Financial Needs"
-                    >
-                      <i class="fas fa-hand-holding-usd"></i> Loan
-                    </li>
-                  </ul>
-                  <div class="dropdown-preview">
-                    <img
-                      id="previewImage"
-                      src="https://images.unsplash.com/photo-1565373679107-344d38dbf734?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG11dHVhbCUyMGZ1bmRzfGVufDB8fDB8fHww"
-                      alt="preview"
-                    />
-                    <span class="preview-subtext" id="previewSubtext"
-                      >Select a service</span
-                    >
-                  </div>
-                </div>
-              </li>
-              <li>
-                <a href="#"><i class="fas fa-chart-simple"></i> Market</a>
-              </li>
-              <li>
-                <a href="#"><i class="fas fa-sack-dollar"></i> Investment</a>
-              </li>
-            </ul>
-          </div>
-
-          <div class="header-right">
-            <a href="#" class="btn-contact"
-              ><i class="fas fa-phone-alt"></i> Contact Us</a
-            >
-          </div>
-
-          <button class="menu-toggle" id="menuToggle" aria-label="Menu">
-            <i class="fas fa-bars"></i>
-          </button>
-        </header>
-
-        <!-- MOBILE OVERLAY -->
-        <div class="mobile-menu-overlay" id="mobileOverlay">
-          <button class="close-mobile" id="closeMobile">
-            <i class="fas fa-times"></i>
-          </button>
-
-          <!-- Home -->
-          <a href="#" class="mobile-nav-link"
-            ><i class="fas fa-home"></i> Home</a
+    <!-- RED HEADER -->
+    <header class="red-header">
+      <a href="index.html" style="text-decoration: none">
+        <div class="header-left">
+          <img
+            class="logo-image"
+            src="Photos/Logo -1-Photoroom.png"
+            alt="Logo"
+          />
+          <span class="company-name"
+            ><i class="fas fa-chart-pie"></i>Kailash Investment Co.</span
           >
-
-          <!-- Services accordion (mobile) -->
-          <div class="mobile-accordion-wrap">
-            <div class="mobile-accordion-header" id="mobileAccordionHeader">
-              <i class="fas fa-concierge-bell"></i> Services
-              <i class="fas fa-chevron-down"></i>
-            </div>
-            <div class="mobile-accordion-body" id="mobileAccordionBody">
-              <div class="accordion-item" data-service="Demat Account">
-                <i class="fas fa-landmark"></i> Demat Account
-              </div>
-              <div class="accordion-item" data-service="Sharing Broking">
-                <i class="fas fa-chart-line"></i> Sharing Broking
-              </div>
-              <div class="accordion-item" data-service="Mutual Funds">
-                <i class="fas fa-coins"></i> Mutual Funds
-              </div>
-              <div class="accordion-item" data-service="Pms & AIF">
-                <i class="fas fa-briefcase"></i> Pms & AIF
-              </div>
-              <div class="accordion-item" data-service="Insurance">
-                <i class="fas fa-shield-alt"></i> Insurance
-              </div>
-              <div class="accordion-item" data-service="Loan">
-                <i class="fas fa-hand-holding-usd"></i> Loan
-              </div>
-            </div>
-          </div>
-
-          <a href="#" class="mobile-nav-link"
-            ><i class="fas fa-chart-simple"></i> Market</a
-          >
-          <a href="#" class="mobile-nav-link"
-            ><i class="fas fa-sack-dollar"></i> Investment</a
-          >
-
-          <!-- Contact Us (mobile) -->
-          <a href="#" class="mobile-contact-btn"
-            ><i class="fas fa-phone-alt"></i> Contact Us</a
-          >
-
-          <!-- Social Media -->
-          <div class="mobile-social">
-            <a href="#" aria-label="Facebook"
-              ><i class="fab fa-facebook-f"></i
-            ></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-            <a href="#" aria-label="Instagram"
-              ><i class="fab fa-instagram"></i
-            ></a>
-            <a href="#" aria-label="LinkedIn"
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-          </div>
         </div>
+      </a>
 
-        <script>
-          (function () {
-            // ---------- DESKTOP DROPDOWN preview ----------
-            const listItems = document.querySelectorAll("#serviceList li");
-            const previewImg = document.getElementById("previewImage");
-            const previewSubtext = document.getElementById("previewSubtext");
+      <div class="nav-center">
+        <ul class="nav-links">
+          <li>
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="about.html"><i class="fas fa-chart-simple"></i> About</a>
+          </li>
+          <li>
+            <a href="#"> Services <i class="fas fa-chevron-down"></i> </a>
+            <div class="service-dropdown">
+              <ul class="dropdown-list" id="serviceList">
+                <a
+                  href="Service1.html"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
+                    data-subtext="Open a Secure Demat Account to Invest in Stocks with Ease"
+                  >
+                    <i class="fas fa-landmark"></i> Demat Account
+                  </li>
+                </a>
+                <a
+                  href="Service1.html"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
+                    data-subtext="Trade Stocks Confidently with Expert Broking Support"
+                  >
+                    <i class="fas fa-chart-line"></i> Sharing Broking
+                  </li>
+                </a>
+                <a
+                  href="Service1.html"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
+                    data-subtext="Build Long-Term Wealth through Professionally Managed Mutual Funds"
+                  >
+                    <i class="fas fa-coins"></i> Mutual Funds
+                  </li>
+                </a>
+                <a
+                  href="Service2.html"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
+                    data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
+                  >
+                    <i class="fas fa-briefcase"></i> Pms & AIF
+                  </li>
+                </a>
+                <a
+                  href="Service2.html"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
+                    data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance"
+                  >
+                    <i class="fas fa-shield-alt"></i> Insurance
+                  </li>
+                </a>
+                <a
+                  href="Service2.html"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTJ8fGZpbmFuY2V8ZW58MHx8MHx8fDA%3D"
+                    data-subtext="Get Fast and Hassle-Free Loans Tailored to Your Financial Needs"
+                  >
+                    <i class="fas fa-hand-holding-usd"></i> Loan
+                  </li>
+                </a>
+              </ul>
+              <div class="dropdown-preview">
+                <img
+                  id="previewImage"
+                  src="https://images.unsplash.com/photo-1565373679107-344d38dbf734?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG11dHVhbCUyMGZ1bmRzfGVufDB8fDB8fHww"
+                  alt="preview"
+                />
+                <span class="preview-subtext" id="previewSubtext"
+                  >Select a service</span
+                >
+              </div>
+            </div>
+          </li>
+          <li>
+            <a href="#"><i class="fas fa-sack-dollar"></i> FAQ</a>
+          </li>
+        </ul>
+      </div>
 
-            if (previewImg && previewSubtext && listItems.length) {
-              const first = listItems[0];
-              if (first) {
-                const firstImg = first.getAttribute("data-image");
-                const firstText = first.getAttribute("data-subtext");
-                if (firstImg) previewImg.src = firstImg;
-                if (firstText) previewSubtext.textContent = firstText;
+      <div class="header-right">
+        <a href="#" class="btn-contact"
+          ><i class="fas fa-phone-alt"></i> Contact Us</a
+        >
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </header>
+
+    <!-- MOBILE OVERLAY -->
+    <div class="mobile-menu-overlay" id="mobileOverlay">
+      <button class="close-mobile" id="closeMobile">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Home -->
+      <a href="index.html" class="mobile-nav-link"
+        ><i class="fas fa-home"></i> Home</a
+      >
+      <a href="about.html" class="mobile-nav-link"
+        ><i class="fas fa-chart-simple"></i> About</a
+      >
+
+      <!-- Services accordion (mobile) -->
+      <div class="mobile-accordion-wrap">
+        <div class="mobile-accordion-header" id="mobileAccordionHeader">
+          <i class="fas fa-concierge-bell"></i> Services
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="mobile-accordion-body" id="mobileAccordionBody">
+          <a href="Service1.html" style="text-decoration: none; color: inherit">
+            <div class="accordion-item" data-service="Demat Account">
+              <i class="fas fa-landmark"></i> Demat Account
+            </div>
+          </a>
+          <a href="Service1.html" style="text-decoration: none; color: inherit">
+            <div class="accordion-item" data-service="Sharing Broking">
+              <i class="fas fa-chart-line"></i> Sharing Broking
+            </div>
+          </a>
+          <a href="Service1.html" style="text-decoration: none; color: inherit">
+            <div class="accordion-item" data-service="Mutual Funds">
+              <i class="fas fa-coins"></i> Mutual Funds
+            </div>
+          </a>
+          <a href="Service2.html" style="text-decoration: none; color: inherit">
+            <div class="accordion-item" data-service="Pms & AIF">
+              <i class="fas fa-briefcase"></i> Pms & AIF
+            </div>
+          </a>
+          <a href="Service2.html" style="text-decoration: none; color: inherit">
+            <div class="accordion-item" data-service="Insurance">
+              <i class="fas fa-shield-alt"></i> Insurance
+            </div>
+          </a>
+          <a href="Service2.html" style="text-decoration: none; color: inherit">
+            <div class="accordion-item" data-service="Loan">
+              <i class="fas fa-hand-holding-usd"></i> Loan
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <a href="#" class="mobile-nav-link"
+        ><i class="fas fa-sack-dollar"></i> FAQ</a
+      >
+
+      <!-- Contact Us (mobile) -->
+      <a href="#" class="mobile-contact-btn"
+        ><i class="fas fa-phone-alt"></i> Contact Us</a
+      >
+
+      <!-- Social Media -->
+      <div class="mobile-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        // ---------- DESKTOP DROPDOWN preview ----------
+        const listItems = document.querySelectorAll("#serviceList li");
+        const previewImg = document.getElementById("previewImage");
+        const previewSubtext = document.getElementById("previewSubtext");
+
+        if (previewImg && previewSubtext && listItems.length) {
+          const first = listItems[0];
+          if (first) {
+            const firstImg = first.getAttribute("data-image");
+            const firstText = first.getAttribute("data-subtext");
+            if (firstImg) previewImg.src = firstImg;
+            if (firstText) previewSubtext.textContent = firstText;
+          }
+          listItems.forEach((item) => {
+            item.addEventListener("mouseenter", function () {
+              const imgUrl = this.getAttribute("data-image");
+              const sub = this.getAttribute("data-subtext");
+              if (imgUrl) {
+                previewImg.style.opacity = "0.6";
+                previewImg.src = imgUrl;
+                previewImg.onload = () => {
+                  previewImg.style.opacity = "1";
+                };
               }
-              listItems.forEach((item) => {
-                item.addEventListener("mouseenter", function () {
-                  const imgUrl = this.getAttribute("data-image");
-                  const sub = this.getAttribute("data-subtext");
-                  if (imgUrl) {
-                    previewImg.style.opacity = "0.6";
-                    previewImg.src = imgUrl;
-                    previewImg.onload = () => {
-                      previewImg.style.opacity = "1";
-                    };
-                  }
-                  if (sub) previewSubtext.textContent = sub;
-                });
-              });
-              const dropdown = document.querySelector(".dropdown-menu");
-              if (dropdown) {
-                dropdown.addEventListener("mouseleave", function () {
-                  const firstItem = listItems[0];
-                  if (firstItem) {
-                    const img = firstItem.getAttribute("data-image");
-                    const txt = firstItem.getAttribute("data-subtext");
-                    if (img) {
-                      previewImg.style.opacity = "0.6";
-                      previewImg.src = img;
-                      previewImg.onload = () => {
-                        previewImg.style.opacity = "1";
-                      };
-                    }
-                    if (txt) previewSubtext.textContent = txt;
-                  }
-                });
-              }
-            }
-
-            // ---------- MOBILE OVERLAY ----------
-            const menuToggle = document.getElementById("menuToggle");
-            const mobileOverlay = document.getElementById("mobileOverlay");
-            const closeMobile = document.getElementById("closeMobile");
-
-            function openMobile() {
-              mobileOverlay.classList.add("active");
-              document.body.style.overflow = "hidden";
-            }
-            function closeMobileFn() {
-              mobileOverlay.classList.remove("active");
-              document.body.style.overflow = "";
-              // also close accordion body if open
-              const body = document.getElementById("mobileAccordionBody");
-              const header = document.getElementById("mobileAccordionHeader");
-              if (body && body.classList.contains("open")) {
-                body.classList.remove("open");
-                header.classList.remove("open");
-              }
-            }
-
-            if (menuToggle && mobileOverlay) {
-              menuToggle.addEventListener("click", openMobile);
-              if (closeMobile)
-                closeMobile.addEventListener("click", closeMobileFn);
-              mobileOverlay.addEventListener("click", function (e) {
-                if (e.target === mobileOverlay) closeMobileFn();
-              });
-              document.addEventListener("keydown", function (e) {
-                if (
-                  e.key === "Escape" &&
-                  mobileOverlay.classList.contains("active")
-                )
-                  closeMobileFn();
-              });
-            }
-
-            // ---------- MOBILE ACCORDION (Services) ----------
-            const accordionHeader = document.getElementById(
-              "mobileAccordionHeader",
-            );
-            const accordionBody = document.getElementById(
-              "mobileAccordionBody",
-            );
-
-            if (accordionHeader && accordionBody) {
-              accordionHeader.addEventListener("click", function (e) {
-                e.stopPropagation();
-                const isOpen = accordionBody.classList.contains("open");
-                if (isOpen) {
-                  accordionBody.classList.remove("open");
-                  accordionHeader.classList.remove("open");
-                } else {
-                  accordionBody.classList.add("open");
-                  accordionHeader.classList.add("open");
+              if (sub) previewSubtext.textContent = sub;
+            });
+          });
+          const dropdown = document.querySelector(".service-dropdown");
+          if (dropdown) {
+            dropdown.addEventListener("mouseleave", function () {
+              const firstItem = listItems[0];
+              if (firstItem) {
+                const img = firstItem.getAttribute("data-image");
+                const txt = firstItem.getAttribute("data-subtext");
+                if (img) {
+                  previewImg.style.opacity = "0.6";
+                  previewImg.src = img;
+                  previewImg.onload = () => {
+                    previewImg.style.opacity = "1";
+                  };
                 }
-              });
+                if (txt) previewSubtext.textContent = txt;
+              }
+            });
+          }
+        }
+
+        // ---------- MOBILE OVERLAY ----------
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileOverlay = document.getElementById("mobileOverlay");
+        const closeMobile = document.getElementById("closeMobile");
+
+        function openMobile() {
+          mobileOverlay.classList.add("active");
+          document.body.style.overflow = "hidden";
+        }
+        function closeMobileFn() {
+          mobileOverlay.classList.remove("active");
+          document.body.style.overflow = "";
+          // also close accordion body if open
+          const body = document.getElementById("mobileAccordionBody");
+          const header = document.getElementById("mobileAccordionHeader");
+          if (body && body.classList.contains("open")) {
+            body.classList.remove("open");
+            header.classList.remove("open");
+          }
+        }
+
+        if (menuToggle && mobileOverlay) {
+          menuToggle.addEventListener("click", openMobile);
+          if (closeMobile) closeMobile.addEventListener("click", closeMobileFn);
+          mobileOverlay.addEventListener("click", function (e) {
+            if (e.target === mobileOverlay) closeMobileFn();
+          });
+          document.addEventListener("keydown", function (e) {
+            if (
+              e.key === "Escape" &&
+              mobileOverlay.classList.contains("active")
+            )
+              closeMobileFn();
+          });
+        }
+
+        // ---------- MOBILE ACCORDION (Services) ----------
+        const accordionHeader = document.getElementById(
+          "mobileAccordionHeader",
+        );
+        const accordionBody = document.getElementById("mobileAccordionBody");
+
+        if (accordionHeader && accordionBody) {
+          accordionHeader.addEventListener("click", function (e) {
+            e.stopPropagation();
+            const isOpen = accordionBody.classList.contains("open");
+            if (isOpen) {
+              accordionBody.classList.remove("open");
+              accordionHeader.classList.remove("open");
+            } else {
+              accordionBody.classList.add("open");
+              accordionHeader.classList.add("open");
             }
+          });
+        }
 
-            // close overlay when clicking any accordion item (optional)
-            document
-              .querySelectorAll(".mobile-accordion-body .accordion-item")
-              .forEach((el) => {
-                el.addEventListener("click", function () {
-                  if (mobileOverlay.classList.contains("active")) {
-                    // close overlay after a tiny delay to show selection
-                    setTimeout(closeMobileFn, 150);
-                  }
-                });
-              });
+        // close overlay when clicking any accordion item (optional)
+        document
+          .querySelectorAll(".mobile-accordion-body .accordion-item")
+          .forEach((el) => {
+            el.addEventListener("click", function () {
+              if (mobileOverlay.classList.contains("active")) {
+                setTimeout(closeMobileFn, 150);
+              }
+            });
+          });
 
-            // also close overlay when clicking any mobile nav link (except accordion header)
-            document
-              .querySelectorAll(
-                ".mobile-nav-link, .mobile-contact-btn, .mobile-social a",
-              )
-              .forEach((el) => {
-                el.addEventListener("click", function (e) {
-                  if (mobileOverlay.classList.contains("active")) {
-                    // if it's a social link, we might want to keep overlay open? but we close for UX
-                    setTimeout(closeMobileFn, 120);
-                  }
-                });
-              });
-          })();
-        </script>
-      </body>
-    </html>
+        // also close overlay when clicking any mobile nav link (except accordion header)
+        document
+          .querySelectorAll(
+            ".mobile-nav-link, .mobile-contact-btn, .mobile-social a",
+          )
+          .forEach((el) => {
+            el.addEventListener("click", function (e) {
+              if (mobileOverlay.classList.contains("active")) {
+                setTimeout(closeMobileFn, 120);
+              }
+            });
+          });
+      })();
+    </script>
   </body>
 </html>
 
@@ -879,8 +915,8 @@
       .abt-hero {
         position: relative;
         width: 100%;
-        min-height: 100vh;
-        overflow: hidden;
+        /* min-height: 100vh; */
+        /* overflow: hidden; */
         background:
           linear-gradient(
             90deg,
@@ -913,7 +949,7 @@
 
       .abt-hero-content {
         position: relative;
-        z-index: 2;
+        z-index: 1;
         width: 100%;
         max-width: 1300px;
         margin: 0 auto;
@@ -1126,8 +1162,8 @@
 
         <!-- description -->
         <p>
-          <strong>For more than two decades, Kailash Investment Co.</strong> has
-          been helping individuals, families, and businesses make smarter
+          <strong>For more than two decades, Kailash Investment Co.</strong>
+          has been helping individuals, families, and businesses make smarter
           financial decisions.
           <span class="highlight-red">Founded in Batala, Punjab</span>, our
           journey has been driven by trust, expertise, and long-term
@@ -1518,7 +1554,7 @@
 
       .journey-container {
         position: relative;
-        z-index: 2;
+        z-index: 1;
         max-width: 1280px;
         margin: 0 auto;
       }
@@ -1768,7 +1804,9 @@
         <div class="milestones">
           <!-- 1. Started Small -->
           <div class="milestone-item">
-            <div class="milestone-icon"><i class="fas fa-seedling"></i></div>
+            <div class="milestone-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
             <div class="milestone-text">
               <div class="milestone-title">Started Small</div>
               <div class="milestone-desc">
@@ -1778,7 +1816,9 @@
           </div>
 
           <!-- Arrow -->
-          <div class="milestone-arrow"><i class="fas fa-arrow-right"></i></div>
+          <div class="milestone-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
 
           <!-- 2. Expanded Services -->
           <div class="milestone-item">
@@ -1794,7 +1834,9 @@
           </div>
 
           <!-- Arrow -->
-          <div class="milestone-arrow"><i class="fas fa-arrow-right"></i></div>
+          <div class="milestone-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
 
           <!-- 3. Trusted by Thousands -->
           <div class="milestone-item">
@@ -1809,7 +1851,9 @@
           </div>
 
           <!-- Arrow -->
-          <div class="milestone-arrow"><i class="fas fa-arrow-right"></i></div>
+          <div class="milestone-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
 
           <!-- 4. Future Ready -->
           <div class="milestone-item">
@@ -2681,7 +2725,8 @@
               </div>
               <div>
                 <h3>
-                  Client-Centric Solutions <i class="fa-solid fa-circle"></i>
+                  Client-Centric Solutions
+                  <i class="fa-solid fa-circle"></i>
                 </h3>
                 <p>
                   At Kailash Investment Co., our mission is to provide
@@ -2698,7 +2743,8 @@
               </div>
               <div>
                 <h3>
-                  Integrity &amp; Innovation <i class="fa-solid fa-circle"></i>
+                  Integrity &amp; Innovation
+                  <i class="fa-solid fa-circle"></i>
                 </h3>
                 <p>
                   Guided by integrity, expertise, and continuous innovation, we
@@ -2738,6 +2784,13 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
+    <!-- Google Fonts (Inter + Sora) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <style>
       /* ── reset & base ── */
       * {
@@ -2747,14 +2800,17 @@
       }
       body {
         background: #f8fafc;
-        font-family: "Inter", "Sora", system-ui, sans-serif;
-        /* padding: 2rem 0; */
+        font-family:
+          "Inter",
+          "Sora",
+          system-ui,
+          -apple-system,
+          sans-serif;
       }
       .container-founder {
-        max-width: 1185px;
+        max-width: 1200px;
         margin: 0 auto;
-        align-items: center;
-        padding: 4rem 0rem 2rem;
+        padding: 4rem 1.5rem 2.5rem;
       }
 
       /* ── heading ── */
@@ -2763,29 +2819,48 @@
         justify-content: space-between;
         align-items: flex-end;
         flex-wrap: wrap;
-        gap: 1rem;
+        gap: 1rem 0.5rem;
       }
       .ak-section-heading.ak-style-1 .ak-section-subtitle {
-        font-size: 0.8rem;
-        letter-spacing: 2px;
+        font-size: 0.75rem;
+        letter-spacing: 2.5px;
         text-transform: uppercase;
         color: #c8102e;
         font-weight: 600;
-        margin-bottom: 6px;
-        display: inline-block;
-        background: rgba(200, 16, 46, 0.06);
-        padding: 0.2rem 1rem;
+        margin-bottom: 0.4rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        background: rgba(200, 16, 46, 0.07);
+        padding: 0.3rem 1.2rem;
         border-radius: 40px;
+        border: 1px solid rgba(200, 16, 46, 0.08);
       }
       .ak-section-heading.ak-style-1 .ak-section-title {
-        font-size: 2.6rem;
+        font-size: 2.8rem;
         font-weight: 700;
-        line-height: 1.2;
+        line-height: 1.15;
         color: #0b1e2e;
         margin: 0;
+        letter-spacing: -0.02em;
+      }
+      .ak-section-heading.ak-style-1 .ak-section-title span {
+        color: #c8102e;
+        position: relative;
+      }
+      .ak-section-heading.ak-style-1 .ak-section-title span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 4px;
+        width: 100%;
+        height: 6px;
+        background: rgba(200, 16, 46, 0.15);
+        border-radius: 4px;
+        z-index: -1;
       }
       .ak-w-60 {
-        max-width: 65%;
+        max-width: 62%;
       }
       .ak-height-60 {
         height: 60px;
@@ -2799,26 +2874,29 @@
         display: flex;
         gap: 12px;
         flex-shrink: 0;
+        align-items: center;
       }
       .slider-btn {
-        width: 44px;
-        height: 44px;
+        width: 48px;
+        height: 48px;
         border-radius: 50%;
         background: #ffffff;
-        border: 1px solid #e2e8f0;
+        border: 1px solid #e9edf2;
         display: flex;
         align-items: center;
         justify-content: center;
-        transition: 0.25s;
+        transition: 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
         cursor: pointer;
-        color: #0b1e2e;
+        color: #1f2a3a;
         font-size: 1rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
       }
       .slider-btn:hover {
         background: #c8102e;
         border-color: #c8102e;
         color: #ffffff;
-        box-shadow: 0 6px 16px rgba(200, 16, 46, 0.2);
+        box-shadow: 0 8px 20px rgba(200, 16, 46, 0.2);
+        transform: scale(1.04);
       }
       .slider-btn.prev i {
         transform: rotate(180deg);
@@ -2827,19 +2905,20 @@
       /* ── team card ── */
       .team-card {
         background: #ffffff;
-        border-radius: 18px;
+        border-radius: 24px;
         overflow: hidden;
-        transition: 0.3s;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
-        border: 1px solid #f0f2f5;
+        transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.02);
+        border: 1px solid #f0f3f7;
         height: 100%;
         display: flex;
         flex-direction: column;
+        backdrop-filter: blur(2px);
       }
       .team-card:hover {
-        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.07);
-        border-color: #c8102e20;
-        transform: translateY(-4px);
+        box-shadow: 0 20px 48px rgba(0, 0, 0, 0.07);
+        border-color: rgba(200, 16, 46, 0.15);
+        transform: translateY(-6px);
       }
 
       .team-thamnel {
@@ -2852,75 +2931,79 @@
         width: 100%;
         height: 280px;
         object-fit: cover;
-        transition: 0.5s ease;
+        transition: 0.6s ease;
+        will-change: transform;
       }
       .team-card:hover .team-thamnel img {
-        transform: scale(1.03);
+        transform: scale(1.04);
       }
 
-      /* ── overlay: points / info instead of "View More" ── */
+      /* ── overlay: info points ── */
       .team-card-btn {
         position: absolute;
-        bottom: 19px;
+        bottom: 20px;
         right: 20px;
-        left: 131px;
-        width: 236px;
-        background: rgba(255, 255, 255, 0.92);
-        backdrop-filter: blur(4px);
-        border-radius: 10px;
-        padding: 12px 18px;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-radius: 16px;
+        padding: 14px 18px;
         display: flex;
         flex-direction: column;
-        gap: 4px;
-        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+        gap: 6px;
+        box-shadow: 0 10px 32px rgba(0, 0, 0, 0.1);
         opacity: 0;
-        transform: translateY(16px);
-        transition: 0.3s ease;
+        transform: translateY(20px) scale(0.97);
+        transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
         text-decoration: none;
         color: #0b1e2e;
-        font-weight: 500;
-        font-size: 0.75rem;
-        border: none;
-        cursor: default;
+        border: 1px solid rgba(255, 255, 255, 0.3);
         pointer-events: none;
         line-height: 1.4;
       }
       .team-card:hover .team-card-btn {
         opacity: 1;
-        transform: translateY(0);
+        transform: translateY(0) scale(1);
+        pointer-events: auto;
       }
       .team-card-btn .info-point {
         display: flex;
         align-items: center;
-        gap: 8px;
-        color: #1a2b3c;
+        gap: 10px;
+        color: #1e2d3d;
         font-weight: 450;
         font-size: 0.7rem;
         letter-spacing: 0.01em;
-        padding: 2px 0;
+        padding: 3px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+      }
+      .team-card-btn .info-point:last-child {
+        border-bottom: none;
       }
       .team-card-btn .info-point i {
         color: #c8102e;
-        width: 16px;
+        width: 18px;
         font-size: 0.7rem;
         text-align: center;
+        flex-shrink: 0;
       }
       .team-card-btn .info-point strong {
         font-weight: 600;
         color: #0b1e2e;
         margin-right: 2px;
       }
-      /* small badge for "expertise" highlight */
       .team-card-btn .badge-tag {
         display: inline-block;
-        background: #c8102e10;
+        background: rgba(200, 16, 46, 0.08);
         color: #c8102e;
         font-size: 0.6rem;
         font-weight: 600;
-        padding: 0.15rem 0.6rem;
-        border-radius: 20px;
+        padding: 0.2rem 0.65rem;
+        border-radius: 30px;
         margin-left: 4px;
-        letter-spacing: 0.3px;
+        letter-spacing: 0.2px;
+        border: 1px solid rgba(200, 16, 46, 0.06);
       }
 
       .team-body {
@@ -2932,83 +3015,98 @@
       .team-info {
         text-decoration: none;
         display: block;
+        transition: 0.2s;
       }
       .team-info .title {
-        font-size: 1.2rem;
+        font-size: 1.25rem;
         font-weight: 700;
         color: #0b1e2e;
         margin-bottom: 2px;
+        letter-spacing: -0.01em;
       }
       .team-info .short-title {
         font-size: 0.85rem;
         color: #c8102e;
         font-weight: 500;
         margin-bottom: 0;
+        opacity: 0.85;
       }
       .boder-hr {
         height: 1px;
-        background: #eef2f6;
+        background: linear-gradient(to right, #eef2f6, #dce2ea);
         margin: 14px 0 16px;
       }
 
       /* social icons */
       .socile-icon {
         display: flex;
-        gap: 18px;
+        gap: 14px;
         margin-top: auto;
+        align-items: center;
       }
       .socile-icon a {
         display: inline-flex;
         align-items: center;
         justify-content: center;
         color: #2c3f53;
-        transition: 0.2s;
-        font-size: 1rem;
-        width: 2rem;
-        height: 2rem;
+        transition: 0.25s;
+        font-size: 0.95rem;
+        width: 2.2rem;
+        height: 2.2rem;
         border-radius: 50%;
         background: #f4f7fc;
         text-decoration: none;
+        border: 1px solid transparent;
       }
       .socile-icon a:hover {
         background: #c8102e;
         color: #ffffff;
-        transform: translateY(-2px);
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px rgba(200, 16, 46, 0.15);
+        border-color: #c8102e;
       }
       .socile-icon a i {
         font-size: 0.9rem;
       }
 
-      /* ── responsive ── */
+      /* ── responsive fine-tuning ── */
       @media (max-width: 992px) {
         .ak-section-heading.ak-style-1 .ak-section-title {
-          font-size: 2.2rem;
+          font-size: 2.4rem;
         }
         .ak-w-60 {
-          max-width: 80%;
+          max-width: 78%;
         }
         .team-thamnel img {
-          height: 240px;
+          height: 250px;
         }
         .team-card-btn .info-point {
-          font-size: 0.65rem;
+          font-size: 0.68rem;
+        }
+        .slider-btn {
+          width: 44px;
+          height: 44px;
         }
       }
 
       @media (max-width: 768px) {
+        .container-founder {
+          padding: 2.5rem 1rem 2rem;
+        }
         .ak-w-60 {
           max-width: 100%;
         }
         .ak-section-heading.ak-style-1 .ak-section-title {
-          font-size: 1.8rem;
+          font-size: 2rem;
         }
         .ak-section-heading-content {
           flex-direction: column;
           align-items: flex-start;
+          gap: 0.25rem;
         }
         .service-swiper-controller {
           align-self: flex-end;
-          margin-top: 0.5rem;
+          margin-top: 0.25rem;
         }
         .team-thamnel img {
           height: 220px;
@@ -3017,48 +3115,97 @@
           font-size: 1.1rem;
         }
         .team-card-btn {
-          padding: 10px 14px;
-          border-radius: 30px;
+          padding: 12px 16px;
+          border-radius: 14px;
+          bottom: 16px;
+          right: 16px;
+          left: 16px;
         }
         .team-card-btn .info-point {
           font-size: 0.6rem;
-          gap: 5px;
+          gap: 6px;
         }
         .team-card-btn .info-point i {
-          width: 14px;
+          width: 16px;
           font-size: 0.6rem;
+        }
+        .socile-icon a {
+          width: 2rem;
+          height: 2rem;
+          font-size: 0.85rem;
+        }
+        .slider-btn {
+          width: 42px;
+          height: 42px;
+          font-size: 0.9rem;
         }
       }
 
       @media (max-width: 480px) {
+        .container-founder {
+          padding: 1.8rem 0.75rem 1.5rem;
+        }
+        .ak-section-heading.ak-style-1 .ak-section-title {
+          font-size: 1.6rem;
+        }
+        .ak-section-heading.ak-style-1 .ak-section-subtitle {
+          font-size: 0.65rem;
+          padding: 0.2rem 0.9rem;
+        }
         .team-thamnel img {
-          height: 190px;
+          height: 180px;
         }
         .team-body {
-          padding: 1rem 0.9rem 1rem;
+          padding: 0.9rem 0.9rem 0.9rem;
         }
         .team-info .title {
           font-size: 1rem;
         }
+        .team-info .short-title {
+          font-size: 0.75rem;
+        }
         .team-card-btn {
-          padding: 8px 12px;
-          border-radius: 24px;
+          padding: 10px 12px;
+          border-radius: 12px;
           bottom: 12px;
           right: 12px;
           left: 12px;
+          gap: 3px;
         }
         .team-card-btn .info-point {
           font-size: 0.55rem;
           gap: 4px;
+          padding: 2px 0;
         }
         .team-card-btn .info-point i {
-          width: 12px;
+          width: 14px;
           font-size: 0.55rem;
         }
+        .team-card-btn .badge-tag {
+          font-size: 0.5rem;
+          padding: 0.1rem 0.5rem;
+        }
+        .socile-icon {
+          gap: 10px;
+        }
+        .socile-icon a {
+          width: 1.8rem;
+          height: 1.8rem;
+          font-size: 0.75rem;
+        }
         .slider-btn {
-          width: 38px;
-          height: 38px;
-          font-size: 0.8rem;
+          width: 36px;
+          height: 36px;
+          font-size: 0.75rem;
+        }
+        .boder-hr {
+          margin: 10px 0 12px;
+        }
+        .ak-height-60 {
+          height: 30px;
+        }
+        .ak-height-lg-50 {
+          height: 20px;
         }
       }
     </style>
@@ -3072,21 +3219,21 @@
             class="ak-section-heading ak-style-1 animation-title-content animation-style3 ak-w-60"
           >
             <p class="ak-section-subtitle animation-title">
-              <i class="fas fa-users" style="margin-right: 6px"></i> Advisor
+              <i class="fas fa-users" style="font-size: 0.7rem"></i> Advisor
             </p>
             <h2 class="ak-section-title animation-title">
               Meet Our <span>Founders</span>
             </h2>
           </div>
-          <!-- navigation (optional) -->
-          <!-- <div class="service-swiper-controller">
+          <!-- Navigation (optional, but kept for better UX) -->
+          <div class="service-swiper-controller d-none d-sm-flex">
             <div class="slider-btn prev service-prev-btn">
               <i class="fas fa-arrow-right"></i>
             </div>
             <div class="slider-btn next service-next-btn">
               <i class="fas fa-arrow-right"></i>
             </div>
-          </div> -->
+          </div>
         </div>
 
         <div class="ak-height-60 ak-height-lg-50"></div>
@@ -3094,7 +3241,7 @@
         <!-- Swiper slider -->
         <div class="ak-slider ak-team-slider swiper">
           <div class="swiper-wrapper">
-            <!-- 1. Arjun Mehta – points about person -->
+            <!-- 1. Arjun Mehta -->
             <div class="swiper-slide">
               <div class="team-card h-100">
                 <a href="#" class="team-thamnel">
@@ -3102,7 +3249,6 @@
                     src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aW5kaWFuJTIwbWFufGVufDB8MHwwfHx8MA%3D%3D"
                     alt="Arjun Mehta"
                   />
-                  <!-- overlay with info points instead of "View More" -->
                   <div class="team-card-btn">
                     <span class="info-point"
                       ><i class="fas fa-briefcase"></i>
@@ -3115,7 +3261,8 @@
                     <span class="info-point"
                       ><i class="fas fa-star"></i>
                       <span
-                        >Specialist: <span class="badge-tag">retirement</span>
+                        >Specialist:
+                        <span class="badge-tag">retirement</span>
                         <span class="badge-tag">tax</span></span
                       ></span
                     >
@@ -3142,7 +3289,7 @@
               </div>
             </div>
 
-            <!-- 2. Priya Sharma – points -->
+            <!-- 2. Priya Sharma -->
             <div class="swiper-slide">
               <div class="team-card h-100">
                 <a href="#" class="team-thamnel">
@@ -3188,7 +3335,7 @@
               </div>
             </div>
 
-            <!-- 3. Vikram Singh – points -->
+            <!-- 3. Vikram Singh -->
             <div class="swiper-slide">
               <div class="team-card h-100">
                 <a href="#" class="team-thamnel">
@@ -3234,7 +3381,6 @@
               </div>
             </div>
           </div>
-          <!-- pagination / controls (optional) -->
         </div>
       </div>
     </section>
@@ -3243,7 +3389,7 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
-        new Swiper(".ak-team-slider", {
+        const swiper = new Swiper(".ak-team-slider", {
           slidesPerView: 1,
           spaceBetween: 24,
           breakpoints: {
@@ -3251,11 +3397,14 @@
             768: { slidesPerView: 2, spaceBetween: 24 },
             1024: { slidesPerView: 3, spaceBetween: 30 },
           },
-          // optional navigation (currently commented out in html)
-          // navigation: { nextEl: ".service-next-btn", prevEl: ".service-prev-btn" },
+          navigation: {
+            nextEl: ".service-next-btn",
+            prevEl: ".service-prev-btn",
+          },
           loop: true,
           speed: 600,
           watchSlidesProgress: true,
+          grabCursor: true,
         });
       });
     </script>
@@ -3491,6 +3640,9 @@
         letter-spacing: 0.5px;
         border: 1px solid rgba(230, 57, 70, 0.2);
         margin-left: 0.4rem;
+      }
+      a {
+        text-decoration: none;
       }
     </style>
   </head>

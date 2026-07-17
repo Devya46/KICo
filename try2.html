@@ -3,14 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kailash Investment Co. · Toggle Section</title>
-    <!-- Font Awesome 6 (free) -->
+    <title>FAQ · Financial Services</title>
+    <!-- Font Awesome 6 -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
     <style>
-      /* ---------- global reset & base ---------- */
       * {
         margin: 0;
         padding: 0;
@@ -18,2096 +17,566 @@
       }
 
       body {
-        background: #f3f0ed;
-        font-family: "Inter", "Sora", sans-serif;
-        display: flex;
-        justify-content: center;
-        /* padding: 2rem 1.5rem; */
-        color: #1e1e1e;
+        background: #ffffff;
+        font-family: "Sora", sans-serif;
+        padding: 2.5rem 1.8rem;
+        color: #1a1a1a;
       }
 
-      .page {
-        max-width: 1547px;
-        width: 100%;
-        background: white;
-        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
-        overflow: hidden;
-      }
-
-      .section {
-        padding: 2.8rem 2.5rem;
-      }
-
-      .bg-white {
-        background: white;
-      }
-
-      .bg-red {
-        background: #b22222;
-        color: white;
-      }
-
-      .bg-red-light {
-        background: #c72c2c;
-        color: white;
-      }
-
-      .container {
-        max-width: 1200px;
+      .faq-wrapper {
+        max-width: 860px;
         margin: 0 auto;
       }
 
-      h1,
-      h2,
-      h3,
-      h4 {
-        font-weight: 600;
+      /* header */
+      .faq-header {
+        text-align: center;
+        margin-bottom: 2.8rem;
+      }
+
+      .faq-header h1 {
+        font-size: 2.6rem;
+        font-weight: 700;
         letter-spacing: -0.02em;
+        color: #000000;
       }
 
-      .text-center {
-        text-align: center;
+      .faq-header h1 i {
+        color: #e63946;
+        margin-right: 12px;
       }
 
-      .flex-row {
+      .faq-header p {
+        color: #2a2a2a;
+        font-size: 1.15rem;
+        margin-top: 0.5rem;
+        font-weight: 400;
+      }
+
+      /* category tabs — red & black */
+      .category-tabs {
         display: flex;
         flex-wrap: wrap;
-        align-items: center;
         justify-content: center;
-        gap: 2rem;
+        gap: 0.7rem 1rem;
+        margin-bottom: 2.5rem;
       }
 
-      .flex-center {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: center;
-        gap: 2rem;
-      }
-
-      .grid-2 {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 1.8rem;
-      }
-
-      .grid-3 {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1.5rem;
-      }
-
-      .grid-4 {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 1.5rem;
-      }
-
-      .card {
-        background: rgba(255, 255, 255, 0.07);
-        border: 1px solid rgba(255, 255, 255, 0.1);
-        border-radius: 1.5rem;
-        padding: 1.5rem 1.2rem 1.8rem;
-        backdrop-filter: blur(2px);
-        transition:
-          transform 0.2s ease,
-          box-shadow 0.2s ease;
-      }
-
-      .card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.15);
-      }
-
-      .card-icon {
-        font-size: 2.2rem;
-        color: white;
-        margin-bottom: 0.5rem;
-        display: inline-block;
-        opacity: 0.95;
-      }
-
-      .badge {
-        background: rgba(255, 255, 255, 0.12);
-        padding: 0.25rem 1.2rem;
-        border-radius: 40px;
-        font-size: 0.8rem;
-        font-weight: 500;
-        color: white;
-        display: inline-block;
-        letter-spacing: 0.3px;
-        backdrop-filter: blur(4px);
-      }
-
-      .btn-primary {
-        background: #b22222;
-        border: none;
-        color: white;
-        font-weight: 600;
-        padding: 0.9rem 2.8rem;
-        border-radius: 60px;
-        font-size: 1rem;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.7rem;
-        cursor: default;
-        box-shadow: 0 12px 20px -8px rgba(178, 34, 34, 0.25);
-        transition: 0.15s;
-        border: 2px solid #b22222;
-        letter-spacing: 0.3px;
-      }
-
-      .btn-primary i {
-        font-size: 1rem;
-      }
-
-      .btn-white {
+      .category-tab {
         background: white;
-        color: #b22222;
-        border: 2px solid white;
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.04);
-      }
-
-      .btn-white i {
-        color: #b22222;
-      }
-      .services-heading {
-        text-align: center;
-        max-width: 850px;
-        margin: 0 auto 50px;
-      }
-
-      .heading-line {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 18px;
-        margin-bottom: 22px;
-      }
-
-      .heading-line span {
-        width: 70px;
-        height: 2px;
-        background: #d7d7d7;
-      }
-
-      .heading-badge {
+        border: 2px solid #d0d0d0;
+        padding: 0.6rem 1.8rem;
+        border-radius: 60px;
+        font-weight: 600;
+        font-size: 1rem;
+        color: #1a1a1a;
+        cursor: pointer;
+        transition: all 0.2s ease;
         display: inline-flex;
         align-items: center;
-        gap: 10px;
-        background: #b22222;
-        color: #fff;
-        padding: 10px 22px;
-        border-radius: 40px;
-        font-size: 0.82rem;
+        gap: 8px;
+        background: #ffffff;
+        letter-spacing: 0.01em;
+      }
+
+      .category-tab i {
+        color: #4a4a4a;
+        font-size: 1rem;
+      }
+
+      .category-tab:hover {
+        border-color: #e63946;
+        color: #e63946;
+      }
+
+      .category-tab:hover i {
+        color: #e63946;
+      }
+
+      .category-tab.active {
+        background: #e40012;
+        border-color: #e10011;
+        color: #ffffff;
+      }
+
+      .category-tab.active i {
+        color: #ffffff;
+      }
+
+      /* FAQ list — single column */
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+
+      .faq-item {
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 1.3rem 1.8rem 1.3rem 1.8rem;
+        border: 1.5px solid #e8e8e8;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        transition:
+          border 0.2s,
+          box-shadow 0.2s;
+      }
+
+      .faq-item:hover {
+        border-color: #e63946;
+        box-shadow: 0 6px 18px rgba(230, 57, 70, 0.07);
+      }
+
+      .faq-item.expanded {
+        border-color: #e63946;
+        border-left: 5px solid #e63946;
+      }
+
+      /* category badge */
+      .faq-category-badge {
+        font-size: 0.75rem;
         font-weight: 700;
-        letter-spacing: 2px;
         text-transform: uppercase;
-        box-shadow: 0 12px 30px rgba(178, 34, 34, 0.25);
+        letter-spacing: 0.05em;
+        color: #e63946;
+        background: #fff0f0;
+        display: inline-block;
+        padding: 0.2rem 1.1rem;
+        border-radius: 50px;
+        margin-bottom: 0.6rem;
+        border: 1px solid #fcd4d4;
       }
 
-      .heading-badge i {
-        font-size: 0.9rem;
+      .faq-category-badge i {
+        margin-right: 6px;
+        font-size: 0.7rem;
       }
 
-      .services-heading h2 {
-        font-size: 50px;
-        font-weight: 700;
-        line-height: 1.05;
-        color: #111;
-        margin-bottom: 12px;
-        letter-spacing: -2px;
-      }
-
-      .services-heading h2 span {
-        color: #b22222;
-      }
-
-      .services-heading p {
-        font-size: 23px;
-        font-weight: 500;
-        color: #444;
-        margin-bottom: 22px;
-      }
-
-      .heading-divider {
-        width: 90px;
-        height: 4px;
-        margin: 0 auto 22px;
-        border-radius: 20px;
-        background: linear-gradient(90deg, #b22222, #ff5555);
-      }
-
-      .services-heading small {
-        display: block;
-        max-width: 650px;
-        margin: auto;
-        color: #666;
-        font-size: 17px;
-        line-height: 1.8;
-      }
-
-      .bullet-icon {
+      /* question row */
+      .faq-question {
         display: flex;
         align-items: flex-start;
         gap: 0.9rem;
-        margin-bottom: 0.9rem;
+        font-weight: 600;
+        font-size: 1.15rem;
+        line-height: 1.5;
+        color: #000000;
+        cursor: pointer;
+        transition: color 0.15s;
       }
 
-      .bullet-icon i {
-        width: 2.2rem;
-        font-size: 1.3rem;
-        color: #b22222;
-        margin-top: 0.1rem;
+      .faq-question i.fa-circle {
+        color: #e63946;
+        font-size: 0.55rem;
+        margin-top: 0.55rem;
         flex-shrink: 0;
-        text-align: center;
       }
 
-      .bg-red .bullet-icon i,
-      .bg-red-light .bullet-icon i {
-        color: white;
-      }
-      .premium-tabs {
-        display: flex;
-        justify-content: center;
-        gap: 22px;
-        flex-wrap: wrap;
-        margin: 40px 0;
+      .faq-question .q-text {
+        flex: 1;
       }
 
-      .premium-tab {
-        width: 290px;
-        padding: 22px;
-
-        display: flex;
-        align-items: center;
-        gap: 18px;
-
-        background: #fff;
-
-        border: 1px solid #ececec;
-
-        border-radius: 18px;
-
-        cursor: pointer;
-
-        transition: 0.35s;
-
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+      .faq-question .toggle-icon {
+        margin-left: auto;
+        font-size: 0.95rem;
+        color: #6a6a6a;
+        transition: transform 0.25s ease;
+        padding-left: 0.8rem;
       }
 
-      .premium-tab i {
-        font-size: 32px;
-        color: #b22222;
+      .faq-question .toggle-icon i {
+        color: #6a6a6a;
+        font-size: 0.95rem;
+        transition: color 0.2s;
       }
 
-      .premium-tab small {
-        display: block;
-
-        font-size: 12px;
-
-        letter-spacing: 1px;
-
-        text-transform: uppercase;
-
-        color: #888;
-
-        margin-bottom: 5px;
+      .faq-item.expanded .faq-question .toggle-icon i {
+        transform: rotate(180deg);
+        color: #e63946;
       }
 
-      .premium-tab h4 {
-        font-size: 22px;
-
-        margin: 0;
-
-        font-weight: 700;
-
-        color: #111;
-      }
-
-      .premium-tab:hover {
-        transform: translateY(-8px);
-
-        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
-      }
-
-      .premium-tab.active {
-        background: #b22222;
-      }
-
-      .premium-tab.active i,
-      .premium-tab.active h4,
-      .premium-tab.active small {
-        color: #fff;
-      }
-
-      /* ----- HORIZONTAL STEPS (4 in line) ----- */
-      .steps-horizontal {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 1.2rem;
-        margin-top: 1.8rem;
-      }
-
-      .step-horizontal {
-        background: rgba(255, 255, 255, 0.08);
-        backdrop-filter: blur(4px);
-        border: 1px solid rgba(255, 255, 255, 0.15);
-        border-radius: 1.8rem;
-        padding: 1.5rem 1.2rem 1.8rem;
-        text-align: center;
-        transition: all 0.2s ease;
-      }
-
-      .step-horizontal:hover {
-        background: rgba(255, 255, 255, 0.15);
-        transform: translateY(-3px);
-        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.2);
-      }
-
-      .step-horizontal .step-num {
-        font-weight: 700;
-        font-size: 1.6rem;
-        color: white;
-        opacity: 0.9;
-        margin-bottom: 0.25rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 0.3rem;
-      }
-
-      .step-horizontal .step-num i {
-        font-size: 1.2rem;
-        opacity: 0.7;
-      }
-
-      .step-horizontal h4 {
-        font-size: 1.1rem;
-        font-weight: 600;
-        margin: 0.5rem 0 0.3rem;
-        color: white;
-      }
-
-      .step-horizontal p {
-        font-size: 0.9rem;
-        opacity: 0.9;
-        line-height: 1.4;
-        margin: 0;
-      }
-
-      .img-rounded {
-        border-radius: 2rem;
-        width: 100%;
-        height: auto;
-        display: block;
-        border: 1px solid #f0ece8;
-        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.04);
-      }
-
-      .stat-label {
-        font-size: 0.9rem;
-        opacity: 0.7;
-      }
-
-      hr {
-        border: none;
-        border-top: 2px solid rgba(178, 34, 34, 0.08);
-        margin: 1.5rem 0;
-      }
-
-      .mt-2 {
-        margin-top: 1.8rem;
-      }
-      .mb-1 {
-        margin-bottom: 0.5rem;
-      }
-      .mb-2 {
-        margin-bottom: 1.8rem;
-      }
-
-      /* ---------- toggle / tab styles ---------- */
-      .toggle-wrap {
-        display: flex;
-        justify-content: center;
-        gap: 0.75rem;
-        flex-wrap: wrap;
-        margin: 1.2rem 0 0.4rem;
-      }
-
-      .toggle-btn {
-        background: #f0edeb;
-        border: 2px solid transparent;
-        padding: 0.7rem 2rem;
-        border-radius: 60px;
-        font-weight: 600;
-        font-size: 1rem;
-        color: #1e1e1e;
-        cursor: pointer;
-        transition: all 0.2s ease;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.6rem;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
-        letter-spacing: 0.3px;
-      }
-
-      .toggle-btn i {
-        color: #b22222;
-        font-size: 1rem;
-      }
-
-      .toggle-btn.active {
-        background: #b22222;
-        color: white;
-        border-color: #b22222;
-        box-shadow: 0 8px 16px -6px rgba(178, 34, 34, 0.25);
-      }
-
-      .toggle-btn.active i {
-        color: white;
-      }
-
-      .toggle-btn:hover:not(.active) {
-        background: #e6e0db;
-        border-color: #b22222;
-      }
-
-      /* tab content panels */
-      .tab-panel {
-        display: none;
-        animation: fadeIn 0.25s ease;
-      }
-
-      .tab-panel.active {
-        display: block;
-      }
-
-      @keyframes fadeIn {
-        0% {
-          opacity: 0;
-          transform: translateY(6px);
-        }
-        100% {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      /* ---------- full-width inner page wrapper ---------- */
-      .inner-page-wrapper {
-        width: 100%;
-        margin-top: 1.8rem;
-        background: #ffeded;
-        border-radius: 1.8rem;
+      /* answer */
+      .faq-answer {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        color: #1f1f1f;
+        padding-left: 2.2rem;
+        margin-top: 0.2rem;
+        max-height: 0;
+        opacity: 0;
         overflow: hidden;
-        box-shadow: 0 4px 20px rgb(100 0 0);
-        border: 2px solid #ac0000;
+        transition:
+          max-height 0.3s ease,
+          opacity 0.25s ease,
+          margin 0.25s ease;
       }
 
-      .inner-page-wrapper .section {
-        padding: 2rem 2rem;
+      .faq-item.expanded .faq-answer {
+        max-height: 400px;
+        opacity: 1;
+        margin-top: 0.7rem;
       }
 
-      .inner-page-wrapper .bg-red,
-      .inner-page-wrapper .bg-red-light {
-        border-radius: 0;
+      /* empty state */
+      .no-results {
+        text-align: center;
+        padding: 3.5rem 1rem;
+        background: #fafafa;
+        border-radius: 28px;
+        color: #2a2a2a;
+        font-size: 1.1rem;
+        border: 1.5px dashed #d0d0d0;
       }
 
-      /* override container inside inner page to be full width */
-      .inner-page-wrapper .container {
-        max-width: 100%;
-        padding: 0;
+      .no-results i {
+        font-size: 2.2rem;
+        color: #e63946;
+        margin-bottom: 0.6rem;
+        display: block;
       }
 
-      /* ensure steps and grids inside inner page are full width */
-      .inner-page-wrapper .steps-horizontal {
-        grid-template-columns: repeat(4, 1fr);
-      }
-
-      /* ---------- responsive ---------- */
-      @media (max-width: 900px) {
-        .steps-horizontal {
-          grid-template-columns: 1fr 1fr;
-        }
-        .inner-page-wrapper .steps-horizontal {
-          grid-template-columns: 1fr 1fr;
-        }
-      }
-
-      @media (max-width: 780px) {
-        .section {
-          padding: 1.8rem 1.2rem;
-        }
-        .inner-page-wrapper .section {
+      /* responsive */
+      @media (max-width: 640px) {
+        body {
           padding: 1.5rem 1rem;
         }
-        .grid-2,
-        .grid-3,
-        .grid-4 {
-          grid-template-columns: 1fr;
+        .faq-header h1 {
+          font-size: 2rem;
         }
-        .flex-row {
-          gap: 1.5rem;
+        .faq-header p {
+          font-size: 1rem;
         }
-        .steps-horizontal {
-          grid-template-columns: 1fr;
-        }
-        .inner-page-wrapper .steps-horizontal {
-          grid-template-columns: 1fr;
-        }
-        .toggle-wrap {
-          gap: 0.5rem;
-        }
-        .toggle-btn {
-          padding: 0.6rem 1.2rem;
+        .category-tab {
+          padding: 0.5rem 1.2rem;
           font-size: 0.9rem;
         }
-      }
-
-      @media (max-width: 480px) {
-        .step-horizontal {
-          padding: 1.2rem 0.8rem;
+        .faq-item {
+          padding: 1rem 1.2rem;
         }
-        .btn-primary {
-          padding: 0.7rem 1.8rem;
+        .faq-question {
+          font-size: 1.05rem;
         }
-        .toggle-btn {
-          padding: 0.5rem 1rem;
-          font-size: 0.8rem;
-        }
-        .inner-page-wrapper .section {
-          padding: 1rem 0.8rem;
+        .faq-answer {
+          font-size: 0.98rem;
+          padding-left: 1.7rem;
         }
       }
     </style>
   </head>
   <body>
-    <div class="page">
-      <!-- ========================================= -->
-      <!--  TOGGLE / TAB SECTION  (white bg, red & black) -->
-      <!-- ========================================= -->
-      <div class="section bg-white">
-        <div class="container">
-          <!-- clean heading -->
-          <div class="services-heading">
-            <div class="heading-line">
-              <span></span>
-              <div class="heading-badge">
-                <i class="fas fa-chart-line"></i>
-                OUR SERVICES
-              </div>
-              <span></span>
-            </div>
-
-            <h2>Investment <span>Solutions</span></h2>
-
-            <p>Built Around Your Financial Goals</p>
-
-            <div class="heading-divider"></div>
-
-            <!-- <small>
-              Explore trusted investment services including Demat Accounts,
-              Share Broking & Mutual Funds.
-            </small> -->
-          </div>
-
-          <!-- 3 toggle options -->
-          <div class="premium-tabs">
-            <button class="premium-tab active" data-tab="tab-demat">
-              <i class="fas fa-file-invoice"></i>
-              <div>
-                <small>Investment</small>
-                <h4>Demat Account</h4>
-              </div>
-            </button>
-
-            <button class="premium-tab" data-tab="tab-share">
-              <i class="fas fa-chart-line"></i>
-              <div>
-                <small>Trading</small>
-                <h4>Share Broking</h4>
-              </div>
-            </button>
-
-            <button class="premium-tab" data-tab="tab-mf">
-              <i class="fas fa-coins"></i>
-              <div>
-                <small>Wealth</small>
-                <h4>Mutual Funds</h4>
-              </div>
-            </button>
-          </div>
-
-          <!-- ====== TAB 1: DEMAT (full width inner page) ====== -->
-          <div id="tab-demat" class="tab-panel active">
-            <div class="inner-page-wrapper">
-              <!-- full demat page content (copied from given code) -->
-              <div class="section bg-white">
-                <div class="container">
-                  <div
-                    style="
-                      display: flex;
-                      align-items: center;
-                      justify-content: center;
-                      gap: 0.6rem;
-                      flex-wrap: wrap;
-                    "
-                  >
-                    <span
-                      class="badge"
-                      style="background: #b22222; color: white"
-                      ><i class="fas fa-shield-alt"></i> trusted</span
-                    >
-                    <span
-                      class="badge"
-                      style="background: #b22222; color: white"
-                      ><i class="fas fa-circle-check"></i> SEBI registered</span
-                    >
-                  </div>
-                  <div class="flex-row" style="margin-top: 1.2rem">
-                    <div style="flex: 1 1 320px; text-align: center">
-                      <h1
-                        style="
-                          font-size: 53px;
-                          font-weight: 700;
-                          color: #000000;
-                          line-height: 1;
-                          margin-bottom: 19px;
-                        "
-                      >
-                        Demat Account
-                      </h1>
-                      <h2
-                        style="
-                          margin-top: 0.1rem;
-                          display: flex;
-                          justify-content: center;
-                          align-items: center;
-                          gap: 18px;
-                          font-size: 30px;
-                          color: #b22222;
-                          font-weight: 500;
-                          margin-bottom: 30px;
-                        "
-                      >
-                        Invest Digitally. Manage Effortlessly.
-                      </h2>
-                      <p
-                        style="
-                          margin-top: 24px;
-                          line-height: 25px;
-                          font-size: 1rem;
-                          max-width: 801px;
-                          margin-left: auto;
-                          margin-right: auto;
-                          color: #515151;
-                          text-align: justify;
-                        "
-                      >
-                        A Demat Account is your gateway to modern investing,
-                        allowing you to securely hold and manage your financial
-                        assets in electronic form. Whether you're investing in
-                        shares, mutual funds, bonds, ETFs, or government
-                        securities, our seamless Demat solutions make investing
-                        faster, safer, and more convenient. With
-                        <strong>Kailash Investment Co.</strong>, you enjoy a
-                        transparent account opening process, secure
-                        transactions, and expert support at every step.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-red">
-                <div class="container">
-                  <div class="text-center">
-                    <h2
-                      style="
-                        font-size: 2.2rem;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 0.5rem;
-                        flex-wrap: wrap;
-                      "
-                    >
-                      <i class="fas fa-circle-check"></i> WHY CHOOSE OUR
-                      <span style="font-weight: 300">Demat Account?</span>
-                    </h2>
-                    <p
-                      style="
-                        max-width: 700px;
-                        margin: 0.4rem auto 1.8rem;
-                        opacity: 0.9;
-                      "
-                    >
-                      We simplify investing with a completely digital account
-                      opening process backed by secure technology and regulatory
-                      compliance. From first-time investors to experienced
-                      traders, our platform provides everything you need.
-                    </p>
-                  </div>
-                  <div class="grid-4">
-                    <div class="card">
-                      <i class="fas fa-file-signature card-icon"></i>
-                      <h4>Quick & Paperless</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Open your Demat account online in just a few minutes
-                        without any paperwork.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-university card-icon"></i>
-                      <h4>NSDL & CDSL Supported</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Access both NSDL & CDSL platforms for hassle-free
-                        investment management.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-lock card-icon"></i>
-                      <h4>Secure Digital Holding</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Your investments are stored safely in electronic form
-                        with highest security standards.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-chart-pie card-icon"></i>
-                      <h4>Real-Time Portfolio Tracking</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Monitor your investments and market movements in real
-                        time.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-arrow-right-arrow-left card-icon"></i>
-                      <h4>Fast Settlement & Transfer</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Enjoy faster settlements and seamless transfer of
-                        securities anytime.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-file-invoice card-icon"></i>
-                      <h4>Consolidated Statements</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Get consolidated reports of all your holdings and
-                        transactions in one place.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-tag card-icon"></i>
-                      <h4>Transparent Fee Structure</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Clear and transparent pricing with no hidden charges or
-                        surprise fees.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-headset card-icon"></i>
-                      <h4>Dedicated Customer Support</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Our expert team is always here to assist you at every
-                        step of your journey.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-white">
-                <div class="container">
-                  <div class="text-center" style="margin-bottom: 2.5rem">
-                    <span
-                      style="
-                        background: #b22222;
-                        color: white;
-                        padding: 0.2rem 2rem;
-                        border-radius: 40px;
-                        font-weight: 600;
-                        letter-spacing: 0.5px;
-                        font-size: 0.9rem;
-                        display: inline-block;
-                      "
-                      >IDEAL FOR</span
-                    >
-                    <h2
-                      style="
-                        color: #b22222;
-                        font-size: 2.4rem;
-                        margin-top: 0.3rem;
-                      "
-                    >
-                      Who Is It For?
-                    </h2>
-                    <p
-                      style="
-                        max-width: 500px;
-                        margin: 0.2rem auto 0;
-                        color: #3d3d3d;
-                      "
-                    >
-                      Designed for every type of investor — from beginners to
-                      experts.
-                    </p>
-                  </div>
-                  <div
-                    class="flex-center"
-                    style="align-items: center; gap: 2.8rem"
-                  >
-                    <div
-                      style="
-                        flex: 1 1 320px;
-                        min-width: 240px;
-                        max-width: 480px;
-                      "
-                    >
-                      <img
-                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
-                        alt="Investment and portfolio management"
-                        class="img-rounded"
-                        style="
-                          border-radius: 2rem;
-                          width: 100%;
-                          height: auto;
-                          display: block;
-                          border: 1px solid #f0ece8;
-                          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
-                        "
-                      />
-                    </div>
-                    <div style="flex: 1 1 360px; min-width: 250px">
-                      <div style="display: grid">
-                        <div class="bullet-icon">
-                          <i class="fas fa-user-graduate"></i>
-                          <div>
-                            <strong>First-time Investors</strong><br />Start
-                            your investment journey with ease.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-arrow-trend-up"></i>
-                          <div>
-                            <strong>Active Traders</strong><br />Execute trades
-                            and manage your portfolio efficiently.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-tree"></i>
-                          <div>
-                            <strong>Long-term Wealth Builders</strong
-                            ><br />Build and grow your wealth for a secure
-                            financial future.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-hand-holding-dollar"></i>
-                          <div>
-                            <strong>Mutual Fund & ETF Investors</strong
-                            ><br />Invest in a wide range of mutual funds, ETFs,
-                            and more.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-coins"></i>
-                          <div>
-                            <strong
-                              >IPO & Government Securities Investors</strong
-                            ><br />Apply for IPOs and invest in government
-                            securities seamlessly.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-laptop"></i>
-                          <div>
-                            <strong>Secure & Paperless Experience</strong
-                            ><br />Manage your investments securely and entirely
-                            online.
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-red-light">
-                <div class="container">
-                  <div class="text-center">
-                    <h2
-                      style="
-                        font-size: 2rem;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 0.6rem;
-                        flex-wrap: wrap;
-                      "
-                    >
-                      <i class="fas fa-arrow-right-to-bracket"></i> OPEN YOUR
-                      DEMAT ACCOUNT IN 4 SIMPLE STEPS
-                    </h2>
-                  </div>
-                  <div class="steps-horizontal">
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-1"></i></div>
-                      <h4>Submit Your Application</h4>
-                      <p>
-                        Fill out a simple online application with your basic
-                        details and choose the account type that matches your
-                        investment goals.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-2"></i></div>
-                      <h4>Complete Digital KYC</h4>
-                      <p>
-                        Upload your PAN, Aadhaar, bank details, and address
-                        proof through our secure online verification process.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-3"></i></div>
-                      <h4>Verification & Activation</h4>
-                      <p>
-                        Our team reviews your documents and activates your Demat
-                        Account once verification is successfully completed.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-4"></i></div>
-                      <h4>Begin Your Investment Journey</h4>
-                      <p>
-                        Log in, explore investment opportunities, and start
-                        investing in stocks, mutual funds, ETFs, bonds, and
-                        more.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-white">
-                <div class="container">
-                  <div
-                    class="text-center"
-                    style="
-                      display: flex;
-                      flex-wrap: wrap;
-                      align-items: center;
-                      justify-content: center;
-                      gap: 2.2rem;
-                    "
-                  >
-                    <div>
-                      <h2
-                        style="
-                          font-size: 38px;
-                          font-weight: 700;
-                          color: #000000;
-                          letter-spacing: -0.02em;
-                          margin-top: 30px;
-                          margin-bottom: 15px;
-                        "
-                      >
-                        Ready to
-                        <span style="color: #b22222">Start Investing</span> ?
-                      </h2>
-                      <p
-                        style="
-                          font-size: 1.1rem;
-                          max-width: 500px;
-                          margin: 0.3rem auto;
-                          color: #2b2b2b;
-                        "
-                      >
-                        Open your Demat Account today and take the first step
-                        toward smart, secure, and seamless investing with
-                        Kailash Investment Co.
-                      </p>
-                      <div
-                        style="
-                          margin-top: 1.4rem;
-                          display: flex;
-                          flex-wrap: wrap;
-                          justify-content: center;
-                          gap: 1rem;
-                        "
-                      >
-                        <span class="btn-primary"
-                          ><i class="fas fa-arrow-right"></i> Contact Us</span
-                        >
-                      </div>
-                    </div>
-                  </div>
-                  <hr />
-                  <div
-                    class="text-center"
-                    style="
-                      display: flex;
-                      justify-content: center;
-                      flex-wrap: wrap;
-                      gap: 1.2rem;
-                      font-size: 0.95rem;
-                      color: #3d3d3d;
-                    "
-                  >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Trusted by Thousands of Investors</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Quick & Easy Onboarding</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Secure & Regulated</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Expert Support Always</span
-                    >
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="section"
-                style="
-                  background: #1a1a1a;
-                  color: #dddddd;
-                  padding: 1.2rem 2.5rem;
-                  text-align: center;
-                  border-top: 2px solid #b22222;
-                "
-              >
-                <i class="fas fa-copyright"></i> 2026 Kailash Investment Co. —
-                Demat Account · secure · digital · trusted
-              </div>
-            </div>
-          </div>
-
-          <!-- ====== TAB 2: SHARE BROKING (full width inner page) ====== -->
-          <div id="tab-share" class="tab-panel">
-            <div class="inner-page-wrapper">
-              <!-- full share broking page content (copied from given code) -->
-              <div class="section bg-white">
-                <div class="container">
-                  <div
-                    style="
-                      display: flex;
-                      align-items: center;
-                      justify-content: center;
-                      gap: 0.6rem;
-                      flex-wrap: wrap;
-                    "
-                  >
-                    <span
-                      class="badge"
-                      style="background: #b22222; color: white"
-                      ><i class="fas fa-shield-alt"></i> trusted</span
-                    >
-                    <span
-                      class="badge"
-                      style="background: #b22222; color: white"
-                      ><i class="fas fa-circle-check"></i> SEBI registered</span
-                    >
-                  </div>
-                  <div class="flex-row" style="margin-top: 1.2rem">
-                    <div style="flex: 1 1 320px; text-align: center">
-                      <h1
-                        style="
-                          font-size: 53px;
-                          font-weight: 700;
-                          color: #000000;
-                          line-height: 1;
-                          margin-bottom: 19px;
-                        "
-                      >
-                        Share Broking
-                      </h1>
-                      <h2
-                        style="
-                          margin-top: 0.1rem;
-                          display: flex;
-                          justify-content: center;
-                          align-items: center;
-                          gap: 18px;
-                          font-size: 30px;
-                          color: #b22222;
-                          font-weight: 500;
-                          margin-bottom: 30px;
-                        "
-                      >
-                        Trade Smarter. Invest with Confidence.
-                      </h2>
-                      <p
-                        style="
-                          margin-top: 24px;
-                          line-height: 25px;
-                          font-size: 1rem;
-                          max-width: 801px;
-                          margin-left: auto;
-                          margin-right: auto;
-                          color: #515151;
-                          text-align: justify;
-                        "
-                      >
-                        Share Broking is more than just buying and selling
-                        stocks—it's about making informed investment decisions
-                        backed by expert insights and reliable technology. At
-                        <strong>Kailash Investment Co.</strong>, we provide a
-                        secure and seamless trading experience with advanced
-                        trading platforms, real-time market access, transparent
-                        brokerage, and dedicated support. Whether you're a
-                        first-time investor or an active trader, we help you
-                        navigate the stock market with confidence and ease.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-red">
-                <div class="container">
-                  <div class="text-center">
-                    <h2
-                      style="
-                        font-size: 2.2rem;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 0.5rem;
-                        flex-wrap: wrap;
-                      "
-                    >
-                      <i class="fas fa-circle-check"></i> WHY CHOOSE OUR
-                      <span style="font-weight: 300"
-                        >Share Broking Services?</span
-                      >
-                    </h2>
-                    <p
-                      style="
-                        max-width: 700px;
-                        margin: 0.4rem auto 1.8rem;
-                        opacity: 0.9;
-                      "
-                    >
-                      We combine market expertise, cutting-edge technology, and
-                      personalized guidance to help you make smarter investment
-                      decisions. Our platform is designed to deliver speed,
-                      transparency, and convenience—empowering you to trade with
-                      confidence every day.
-                    </p>
-                  </div>
-                  <div class="grid-4">
-                    <div class="card">
-                      <i class="fas fa-chart-line card-icon"></i>
-                      <h4>Expert Market Research</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Get investment insights and research-backed
-                        recommendations to make informed decisions.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-mobile-screen-button card-icon"></i>
-                      <h4>Advanced Trading Platform</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Seamless web & mobile experience with live market data
-                        and interactive charts.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-bolt card-icon"></i>
-                      <h4>Fast & Secure Execution</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Lightning-fast order execution with secure
-                        infrastructure and real-time confirmations.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-circle-dollar card-icon"></i>
-                      <h4>Transparent Brokerage</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Clear pricing with no hidden charges—only the value you
-                        deserve.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-link card-icon"></i>
-                      <h4>Integrated Demat & Trading</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Seamless integration between your Demat and trading
-                        account for a smooth experience.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-wallet card-icon"></i>
-                      <h4>Real-Time Portfolio & Fund Tracking</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Monitor your holdings and funds in real time, all in one
-                        place.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-user-tie card-icon"></i>
-                      <h4>Personalized Investment Guidance</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Get tailored advice and strategies that align with your
-                        financial goals.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-headset card-icon"></i>
-                      <h4>Dedicated Customer Support</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Our expert team is always ready to assist you with any
-                        query or guidance.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-white">
-                <div class="container">
-                  <div class="text-center" style="margin-bottom: 2.5rem">
-                    <span
-                      style="
-                        background: #b22222;
-                        color: white;
-                        padding: 0.2rem 2rem;
-                        border-radius: 40px;
-                        font-weight: 600;
-                        letter-spacing: 0.5px;
-                        font-size: 0.9rem;
-                        display: inline-block;
-                      "
-                      >IDEAL FOR</span
-                    >
-                    <h2
-                      style="
-                        color: #b22222;
-                        font-size: 2.4rem;
-                        margin-top: 0.3rem;
-                      "
-                    >
-                      Who Is It For?
-                    </h2>
-                    <p
-                      style="
-                        max-width: 500px;
-                        margin: 0.2rem auto 0;
-                        color: #3d3d3d;
-                      "
-                    >
-                      Our Share Broking services are designed for every kind of
-                      investor.
-                    </p>
-                  </div>
-                  <div
-                    class="flex-center"
-                    style="align-items: center; gap: 2.8rem"
-                  >
-                    <div
-                      style="
-                        flex: 1 1 320px;
-                        min-width: 240px;
-                        max-width: 480px;
-                      "
-                    >
-                      <img
-                        src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
-                        alt="Stock market trading and investment"
-                        class="img-rounded"
-                        style="
-                          border-radius: 2rem;
-                          width: 100%;
-                          height: auto;
-                          display: block;
-                          border: 1px solid #f0ece8;
-                          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
-                        "
-                      />
-                    </div>
-                    <div style="flex: 1 1 360px; min-width: 250px">
-                      <div style="display: grid">
-                        <div class="bullet-icon">
-                          <i class="fas fa-user-graduate"></i>
-                          <div>
-                            <strong>First-time Stock Market Investors</strong
-                            ><br />Start your trading journey with confidence.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-arrow-trend-up"></i>
-                          <div>
-                            <strong>Active Equity Traders</strong><br />Execute
-                            trades efficiently and capture opportunities.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-tree"></i>
-                          <div>
-                            <strong>Long-term Wealth Creators</strong
-                            ><br />Build and grow your wealth with a long-term
-                            view.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-clock"></i>
-                          <div>
-                            <strong>Intraday & Delivery Traders</strong
-                            ><br />Flexible strategies for every trading style.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-lightbulb"></i>
-                          <div>
-                            <strong>Investors seeking expert guidance</strong
-                            ><br />Get market insights and professional advice.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-lock"></i>
-                          <div>
-                            <strong>Secure & Reliable Platform</strong
-                            ><br />Trade with confidence on a trusted, regulated
-                            platform.
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-red-light">
-                <div class="container">
-                  <div class="text-center">
-                    <h2
-                      style="
-                        font-size: 2rem;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 0.6rem;
-                        flex-wrap: wrap;
-                      "
-                    >
-                      <i class="fas fa-arrow-right-to-bracket"></i> HOW TO GET
-                      STARTED
-                    </h2>
-                  </div>
-                  <div class="steps-horizontal">
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-1"></i></div>
-                      <h4>Open Your Trading Account</h4>
-                      <p>
-                        Complete a simple online application and finish your
-                        digital KYC to activate your trading account quickly.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-2"></i></div>
-                      <h4>Link Your Demat & Bank Account</h4>
-                      <p>
-                        Connect your Demat and bank account for seamless fund
-                        transfers, settlements, and secure transactions.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-3"></i></div>
-                      <h4>Add Funds</h4>
-                      <p>
-                        Deposit funds securely through Net Banking, UPI, or
-                        other supported payment methods and set your trading
-                        preferences.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-4"></i></div>
-                      <h4>Start Trading</h4>
-                      <p>
-                        Access our advanced trading platform, monitor live
-                        markets, place buy or sell orders, and manage your
-                        portfolio with real-time insights.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-white">
-                <div class="container">
-                  <div
-                    class="text-center"
-                    style="
-                      display: flex;
-                      flex-wrap: wrap;
-                      align-items: center;
-                      justify-content: center;
-                      gap: 2.2rem;
-                    "
-                  >
-                    <div>
-                      <h2
-                        style="
-                          font-size: 38px;
-                          font-weight: 700;
-                          color: #000000;
-                          letter-spacing: -0.02em;
-                          margin-top: 30px;
-                          margin-bottom: 15px;
-                        "
-                      >
-                        Ready to
-                        <span style="color: #b22222">Start Trading</span> ?
-                      </h2>
-                      <p
-                        style="
-                          font-size: 1.1rem;
-                          max-width: 500px;
-                          margin: 0.3rem auto;
-                          color: #2b2b2b;
-                        "
-                      >
-                        Open your Trading Account today and take advantage of
-                        real-time market opportunities with a secure and
-                        reliable Share Broking account from Kailash Investment
-                        Co. Trade smarter, invest confidently, and build
-                        long-term wealth with expert guidance by your side.
-                      </p>
-                      <div
-                        style="
-                          margin-top: 1.4rem;
-                          display: flex;
-                          flex-wrap: wrap;
-                          justify-content: center;
-                          gap: 1rem;
-                        "
-                      >
-                        <span class="btn-primary"
-                          ><i class="fas fa-arrow-right"></i> Contact Us</span
-                        >
-                      </div>
-                    </div>
-                  </div>
-                  <hr />
-                  <div
-                    class="text-center"
-                    style="
-                      display: flex;
-                      justify-content: center;
-                      flex-wrap: wrap;
-                      gap: 1.2rem;
-                      font-size: 0.95rem;
-                      color: #3d3d3d;
-                    "
-                  >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Trusted Financial Partner</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Advanced & Secure Trading Platform</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Expert Research & Advisory</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Transparent Brokerage</span
-                    >
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="section"
-                style="
-                  background: #1a1a1a;
-                  color: #dddddd;
-                  padding: 1.2rem 2.5rem;
-                  text-align: center;
-                  border-top: 2px solid #b22222;
-                "
-              >
-                <i class="fas fa-copyright"></i> 2026 Kailash Investment Co. —
-                Share Broking · secure · digital · trusted
-              </div>
-            </div>
-          </div>
-
-          <!-- ====== TAB 3: MUTUAL FUNDS (full width inner page) ====== -->
-          <div id="tab-mf" class="tab-panel">
-            <div class="inner-page-wrapper">
-              <!-- full mutual funds page content (copied from given code) -->
-              <div class="section bg-white">
-                <div class="container">
-                  <div
-                    style="
-                      display: flex;
-                      align-items: center;
-                      justify-content: center;
-                      gap: 0.6rem;
-                      flex-wrap: wrap;
-                    "
-                  >
-                    <span
-                      class="badge"
-                      style="background: #b22222; color: white"
-                      ><i class="fas fa-shield-alt"></i> trusted</span
-                    >
-                    <span
-                      class="badge"
-                      style="background: #b22222; color: white"
-                      ><i class="fas fa-circle-check"></i> SEBI registered</span
-                    >
-                  </div>
-                  <div class="flex-row" style="margin-top: 1.2rem">
-                    <div style="flex: 1 1 320px; text-align: center">
-                      <h1
-                        style="
-                          font-size: 53px;
-                          font-weight: 700;
-                          color: #000000;
-                          line-height: 1;
-                          margin-bottom: 19px;
-                        "
-                      >
-                        Mutual Funds
-                      </h1>
-                      <h2
-                        style="
-                          margin-top: 0.1rem;
-                          display: flex;
-                          justify-content: center;
-                          align-items: center;
-                          gap: 18px;
-                          font-size: 30px;
-                          color: #b22222;
-                          font-weight: 500;
-                          margin-bottom: 30px;
-                        "
-                      >
-                        Invest Systematically. Build Wealth for Tomorrow.
-                      </h2>
-                      <p
-                        style="
-                          margin-top: 24px;
-                          line-height: 25px;
-                          font-size: 1rem;
-                          max-width: 801px;
-                          margin-left: auto;
-                          margin-right: auto;
-                          color: #515151;
-                          text-align: justify;
-                        "
-                      >
-                        Mutual Funds offer one of the smartest and most
-                        convenient ways to grow your wealth through
-                        professionally managed investments. Whether you're
-                        planning for retirement, your child's education, wealth
-                        creation, or regular income,
-                        <strong>Kailash Investment Co.</strong> helps you choose
-                        the right mutual fund solutions based on your financial
-                        goals and risk profile. With access to leading Asset
-                        Management Companies (AMCs), expert guidance, and a
-                        seamless investment process, we make investing simple
-                        and rewarding.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-red">
-                <div class="container">
-                  <div class="text-center">
-                    <h2
-                      style="
-                        font-size: 2.2rem;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 0.5rem;
-                        flex-wrap: wrap;
-                      "
-                    >
-                      <i class="fas fa-circle-check"></i> WHY CHOOSE OUR
-                      <span style="font-weight: 300"
-                        >Mutual Fund Services?</span
-                      >
-                    </h2>
-                    <p
-                      style="
-                        max-width: 700px;
-                        margin: 0.4rem auto 1.8rem;
-                        opacity: 0.9;
-                      "
-                    >
-                      Build a diversified portfolio with professionally managed
-                      funds designed to help you achieve your financial goals.
-                      From selecting the right schemes to tracking your
-                      investments, our experts are with you every step of the
-                      way.
-                    </p>
-                  </div>
-                  <div class="grid-4">
-                    <div class="card">
-                      <i class="fas fa-layer-group card-icon"></i>
-                      <h4>Wide Range of Schemes</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Choose from equity, debt, hybrid, ETF, and more — across
-                        all leading AMCs.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-coins card-icon"></i>
-                      <h4>SIP & Lump Sum Flexibility</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Invest through Systematic Investment Plans (SIP) or Lump
-                        Sum based on your preference.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-chart-pie card-icon"></i>
-                      <h4>Goal-Based Planning</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Our experts align your investments with your long-term
-                        objectives — retirement, education, wealth creation &
-                        more.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-rotate card-icon"></i>
-                      <h4>Diversified Portfolio</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Reduce risk and maximise returns with a well-diversified
-                        portfolio across asset classes.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-mobile-screen card-icon"></i>
-                      <h4>Real-Time Portfolio Tracking</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Monitor your investments online and review fund
-                        performance anytime, anywhere.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-arrow-right-arrow-left card-icon"></i>
-                      <h4>Easy Online Investment & Redemption</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Seamless digital transactions for investing and
-                        redeeming your mutual fund units.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-file-invoice card-icon"></i>
-                      <h4>Transparent Investment Process</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Complete clarity on charges, fund performance, and
-                        portfolio composition.
-                      </p>
-                    </div>
-                    <div class="card">
-                      <i class="fas fa-headset card-icon"></i>
-                      <h4>Dedicated Financial Advisory</h4>
-                      <p style="font-size: 0.9rem; opacity: 0.85">
-                        Get personalised advice and ongoing support from our
-                        expert financial advisors.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-white">
-                <div class="container">
-                  <div class="text-center" style="margin-bottom: 2.5rem">
-                    <span
-                      style="
-                        background: #b22222;
-                        color: white;
-                        padding: 0.2rem 2rem;
-                        border-radius: 40px;
-                        font-weight: 600;
-                        letter-spacing: 0.5px;
-                        font-size: 0.9rem;
-                        display: inline-block;
-                      "
-                      >IDEAL FOR</span
-                    >
-                    <h2
-                      style="
-                        color: #b22222;
-                        font-size: 2.4rem;
-                        margin-top: 0.3rem;
-                      "
-                    >
-                      Who Is It For?
-                    </h2>
-                    <p
-                      style="
-                        max-width: 500px;
-                        margin: 0.2rem auto 0;
-                        color: #3d3d3d;
-                      "
-                    >
-                      Our Mutual Fund services are designed for every kind of
-                      investor.
-                    </p>
-                  </div>
-                  <div
-                    class="flex-center"
-                    style="align-items: center; gap: 2.8rem"
-                  >
-                    <div
-                      style="
-                        flex: 1 1 320px;
-                        min-width: 240px;
-                        max-width: 480px;
-                      "
-                    >
-                      <img
-                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
-                        alt="Investment and portfolio management"
-                        class="img-rounded"
-                        style="
-                          border-radius: 2rem;
-                          width: 100%;
-                          height: auto;
-                          display: block;
-                          border: 1px solid #f0ece8;
-                          box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
-                        "
-                      />
-                    </div>
-                    <div style="flex: 1 1 360px; min-width: 250px">
-                      <div style="display: grid">
-                        <div class="bullet-icon">
-                          <i class="fas fa-user-graduate"></i>
-                          <div>
-                            <strong>First-time Investors</strong><br />Start
-                            your investment journey with ease and expert
-                            guidance.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-tree"></i>
-                          <div>
-                            <strong>Long-term Wealth Creators</strong
-                            ><br />Build wealth steadily with a diversified
-                            mutual fund portfolio.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-calendar-check"></i>
-                          <div>
-                            <strong>SIP Investors</strong><br />Invest small
-                            amounts regularly and benefit from rupee cost
-                            averaging.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-umbrella"></i>
-                          <div>
-                            <strong>Retirement Planners</strong><br />Secure
-                            your future with goal-based retirement planning.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-graduation-cap"></i>
-                          <div>
-                            <strong>Parents Planning for Education</strong
-                            ><br />Save for your child's future with
-                            education-focused funds.
-                          </div>
-                        </div>
-                        <div class="bullet-icon">
-                          <i class="fas fa-file-invoice-dollar"></i>
-                          <div>
-                            <strong>Tax-efficient Investors</strong
-                            ><br />Explore tax-saving ELSS funds and other
-                            tax-efficient options.
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-red-light">
-                <div class="container">
-                  <div class="text-center">
-                    <h2
-                      style="
-                        font-size: 2rem;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        gap: 0.6rem;
-                        flex-wrap: wrap;
-                      "
-                    >
-                      <i class="fas fa-arrow-right-to-bracket"></i> HOW TO GET
-                      STARTED
-                    </h2>
-                  </div>
-                  <div class="steps-horizontal">
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-1"></i></div>
-                      <h4>Complete Your Investment Registration</h4>
-                      <p>
-                        Open your investment account with a quick online
-                        application and complete the digital KYC process.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-2"></i></div>
-                      <h4>Choose the Right Mutual Fund</h4>
-                      <p>
-                        Our financial advisors help you select funds based on
-                        your financial goals, investment horizon, and risk
-                        appetite.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-3"></i></div>
-                      <h4>Select Your Investment Mode</h4>
-                      <p>
-                        Start with a Systematic Investment Plan (SIP) for
-                        disciplined monthly investing or invest through a Lump
-                        Sum.
-                      </p>
-                    </div>
-                    <div class="step-horizontal">
-                      <div class="step-num"><i class="fas fa-4"></i></div>
-                      <h4>Monitor & Grow Your Investments</h4>
-                      <p>
-                        Track your portfolio online, review fund performance
-                        regularly, and receive expert guidance to stay aligned
-                        with your goals.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="section bg-white">
-                <div class="container">
-                  <div
-                    class="text-center"
-                    style="
-                      display: flex;
-                      flex-wrap: wrap;
-                      align-items: center;
-                      justify-content: center;
-                      gap: 2.2rem;
-                    "
-                  >
-                    <div>
-                      <h2
-                        style="
-                          font-size: 38px;
-                          font-weight: 700;
-                          color: #000000;
-                          letter-spacing: -0.02em;
-                          margin-top: 30px;
-                          margin-bottom: 15px;
-                        "
-                      >
-                        Ready to
-                        <span style="color: #b22222">Start Investing</span> ?
-                      </h2>
-                      <p
-                        style="
-                          font-size: 1.1rem;
-                          max-width: 500px;
-                          margin: 0.3rem auto;
-                          color: #2b2b2b;
-                        "
-                      >
-                        Grow your wealth with professionally managed Mutual Fund
-                        investments from Kailash Investment Co. Whether you're
-                        investing through SIPs or Lump Sum, we're here to help
-                        you build long-term wealth with confidence.
-                      </p>
-                      <div
-                        style="
-                          margin-top: 1.4rem;
-                          display: flex;
-                          flex-wrap: wrap;
-                          justify-content: center;
-                          gap: 1rem;
-                        "
-                      >
-                        <span class="btn-primary"
-                          ><i class="fas fa-arrow-right"></i> Start Investing
-                          Today</span
-                        >
-                      </div>
-                    </div>
-                  </div>
-                  <hr />
-                  <div
-                    class="text-center"
-                    style="
-                      display: flex;
-                      justify-content: center;
-                      flex-wrap: wrap;
-                      gap: 1.2rem;
-                      font-size: 0.95rem;
-                      color: #3d3d3d;
-                    "
-                  >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Expert Financial Guidance</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Access to Leading Mutual Fund Houses</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Personalized Investment Solutions</span
-                    >
-                    <span
-                      ><i
-                        class="fas fa-circle-check"
-                        style="color: #b22222"
-                      ></i>
-                      Transparent & Paperless Process</span
-                    >
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="section"
-                style="
-                  background: #1a1a1a;
-                  color: #dddddd;
-                  padding: 1.2rem 2.5rem;
-                  text-align: center;
-                  border-top: 2px solid #b22222;
-                "
-              >
-                <i class="fas fa-copyright"></i> 2026 Kailash Investment Co. —
-                Mutual Funds · invest · grow · secure
-              </div>
-            </div>
-          </div>
-
-          <!-- fine print / trust line -->
-          <div
-            style="
-              text-align: center;
-              margin-top: 2.2rem;
-              border-top: 2px solid #f0ece8;
-              padding-top: 1.5rem;
-            "
-          >
-            <span
-              style="
-                background: #b22222;
-                color: white;
-                padding: 0.2rem 1.8rem;
-                border-radius: 40px;
-                font-weight: 500;
-                font-size: 0.8rem;
-                letter-spacing: 0.5px;
-              "
-            >
-              <i class="fas fa-circle-check"></i> SEBI registered &nbsp;|&nbsp;
-              <i class="fas fa-shield-alt"></i> Trusted since 2026
-            </span>
-          </div>
-        </div>
+    <div class="faq-wrapper" id="faqApp">
+      <div class="faq-header">
+        <h1><i class="fas fa-circle-question"></i>FAQs</h1>
+        <p>Clear, readable answers across all financial services</p>
       </div>
-      <!-- ===== END TOGGLE SECTION ===== -->
+
+      <!-- category tabs -->
+      <div class="category-tabs" id="categoryTabs">
+        <button class="category-tab active" data-category="all">
+          <i class="fas fa-th-list"></i> All
+        </button>
+        <button class="category-tab" data-category="demat">
+          <i class="fas fa-file-invoice"></i> Demat
+        </button>
+        <button class="category-tab" data-category="broking">
+          <i class="fas fa-chart-line"></i> Broking
+        </button>
+        <button class="category-tab" data-category="mutual">
+          <i class="fas fa-coins"></i> Mutual
+        </button>
+        <button class="category-tab" data-category="pms">
+          <i class="fas fa-briefcase"></i> PMS & AIF
+        </button>
+        <button class="category-tab" data-category="insurance">
+          <i class="fas fa-shield-alt"></i> Insurance
+        </button>
+        <button class="category-tab" data-category="loan">
+          <i class="fas fa-hand-holding-usd"></i> Loans
+        </button>
+      </div>
+
+      <!-- FAQ list (single column) -->
+      <div class="faq-list" id="faqList"></div>
     </div>
 
     <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const tabs = document.querySelectorAll(".premium-tab");
-        const panels = document.querySelectorAll(".tab-panel");
+      (function () {
+        // ---------- FAQ DATA ----------
+        const faqData = [
+          // Demat
+          {
+            category: "demat",
+            q: "What is a Demat Account?",
+            a: "A Demat Account allows you to hold shares, mutual funds, ETFs, bonds, and other securities electronically, making investing secure and paperless.",
+          },
+          {
+            category: "demat",
+            q: "How long does it take to open a Demat Account?",
+            a: "After successful KYC verification and document approval, your Demat Account is generally activated within 24–48 working hours.",
+          },
+          {
+            category: "demat",
+            q: "Which documents are required?",
+            a: "Typically you'll need: PAN Card, Aadhaar Card, Address Proof, Bank Account Details, and Passport-size Photograph.",
+          },
+          {
+            category: "demat",
+            q: "Can I have more than one Demat Account?",
+            a: "Yes. You can maintain multiple Demat Accounts with different Depository Participants (DPs).",
+          },
+          {
+            category: "demat",
+            q: "Is my investment safe in a Demat Account?",
+            a: "Yes. Securities are held electronically under NSDL/CDSL regulations with multiple security measures.",
+          },
+          {
+            category: "demat",
+            q: "Can I transfer shares from another Demat Account?",
+            a: "Yes. Existing holdings can be transferred using an off-market transfer or Delivery Instruction Slip (DIS).",
+          },
+          // Share Broking
+          {
+            category: "broking",
+            q: "What is a Trading Account?",
+            a: "A Trading Account enables you to buy and sell shares on the stock exchanges.",
+          },
+          {
+            category: "broking",
+            q: "What charges are applicable while trading?",
+            a: "Charges may include brokerage, STT, exchange transaction charges, GST, stamp duty, and SEBI charges depending on the transaction.",
+          },
+          {
+            category: "broking",
+            q: "Can beginners start investing in shares?",
+            a: "Absolutely. Beginners can start with guidance from experienced advisors and research-backed recommendations.",
+          },
+          {
+            category: "broking",
+            q: "Can I trade through my mobile phone?",
+            a: "Yes. You can trade through web, desktop, or mobile trading platforms with real-time market access.",
+          },
+          {
+            category: "broking",
+            q: "Do you provide research and stock recommendations?",
+            a: "Yes. We offer market research, technical analysis, investment insights, and advisory support.",
+          },
+          {
+            category: "broking",
+            q: "Can I convert Intraday positions into Delivery?",
+            a: "Yes, subject to sufficient margin availability and applicable exchange guidelines.",
+          },
+          // Mutual Funds
+          {
+            category: "mutual",
+            q: "What are Mutual Funds?",
+            a: "Mutual Funds pool money from multiple investors and invest it across diversified assets managed by professional fund managers.",
+          },
+          {
+            category: "mutual",
+            q: "Should I choose SIP or Lump Sum investment?",
+            a: "SIP is suitable for regular investing with smaller amounts, while Lump Sum is ideal if you have a larger amount available for investment.",
+          },
+          {
+            category: "mutual",
+            q: "Can I redeem my Mutual Fund anytime?",
+            a: "Most open-ended funds allow redemption anytime, although exit load may apply for certain schemes.",
+          },
+          {
+            category: "mutual",
+            q: "Can I switch between Mutual Fund schemes?",
+            a: "Yes. Investors can switch between eligible schemes within the same Asset Management Company (AMC).",
+          },
+          {
+            category: "mutual",
+            q: "Are Mutual Funds risky?",
+            a: "Mutual Funds are subject to market risks. The level of risk depends on the type of fund you invest in.",
+          },
+          {
+            category: "mutual",
+            q: "How do I track my investments?",
+            a: "You can monitor your portfolio online through your investment dashboard with real-time NAV updates.",
+          },
+          // PMS & AIF
+          {
+            category: "pms",
+            q: "What is PMS?",
+            a: "Portfolio Management Services (PMS) provide customized investment portfolios managed by professional portfolio managers.",
+          },
+          {
+            category: "pms",
+            q: "What is an Alternative Investment Fund (AIF)?",
+            a: "AIFs are privately pooled investment vehicles that invest in alternative asset classes beyond traditional stocks and mutual funds.",
+          },
+          {
+            category: "pms",
+            q: "Who should invest in PMS or AIF?",
+            a: "These investment options are generally suitable for High Net Worth Individuals (HNIs) and investors seeking customized wealth management.",
+          },
+          {
+            category: "pms",
+            q: "Is there a minimum investment amount?",
+            a: "Yes. PMS and AIF investments are subject to SEBI-prescribed minimum investment requirements.",
+          },
+          {
+            category: "pms",
+            q: "Can I monitor my PMS portfolio?",
+            a: "Yes. Investors receive detailed performance reports and may also have online portfolio access.",
+          },
+          {
+            category: "pms",
+            q: "Can I withdraw funds before maturity?",
+            a: "Withdrawal depends on the investment structure, lock-in period, and scheme terms.",
+          },
+          // Insurance
+          {
+            category: "insurance",
+            q: "Why should I buy Life Insurance?",
+            a: "Life Insurance provides financial protection to your family and helps secure their future in your absence.",
+          },
+          {
+            category: "insurance",
+            q: "What types of Insurance do you offer?",
+            a: "We offer: Term Insurance, Health Insurance, Whole Life Insurance, ULIPs, Child Plans, and Retirement Plans.",
+          },
+          {
+            category: "insurance",
+            q: "Are Health Insurance premiums tax deductible?",
+            a: "Yes. Eligible Health Insurance premiums qualify for tax benefits under applicable Income Tax provisions.",
+          },
+          {
+            category: "insurance",
+            q: "How do I file an insurance claim?",
+            a: "You can submit the required claim documents through the insurer or with assistance from our support team.",
+          },
+          {
+            category: "insurance",
+            q: "Can I increase my insurance coverage later?",
+            a: "Yes. Many policies allow you to enhance coverage or add riders based on eligibility.",
+          },
+          {
+            category: "insurance",
+            q: "What happens if I miss a premium payment?",
+            a: "Most insurers provide a grace period. Policies may also be revived subject to insurer terms and conditions.",
+          },
+          // Loans
+          {
+            category: "loan",
+            q: "What types of loans do you help arrange?",
+            a: "We assist with: Home Loans, Personal Loans, Business Loans, Vehicle Loans, and Education Loans.",
+          },
+          {
+            category: "loan",
+            q: "What determines my loan eligibility?",
+            a: "Eligibility depends on your income, employment, credit score, repayment capacity, and existing liabilities.",
+          },
+          {
+            category: "loan",
+            q: "What documents are required for a loan?",
+            a: "Generally required documents include: Identity Proof, Address Proof, Income Proof, Bank Statements, and Property Documents (for secured loans).",
+          },
+          {
+            category: "loan",
+            q: "Can I apply online?",
+            a: "Yes. You can begin the loan application online and complete the remaining verification process with our assistance.",
+          },
+          {
+            category: "loan",
+            q: "Can I repay my loan before tenure ends?",
+            a: "Many lenders allow part-prepayment or foreclosure, though applicable charges may vary.",
+          },
+          {
+            category: "loan",
+            q: "How long does loan approval take?",
+            a: "Approval timelines depend on the lender, documentation, and eligibility. Many applications receive approval within a few working days after successful verification.",
+          },
+        ];
 
-        function activateTab(tabId) {
-          // Remove active class
-          tabs.forEach((tab) => tab.classList.remove("active"));
-          panels.forEach((panel) => panel.classList.remove("active"));
+        const categoryMeta = {
+          demat: { label: "Demat", icon: "fa-file-invoice" },
+          broking: { label: "Broking", icon: "fa-chart-line" },
+          mutual: { label: "Mutual Funds", icon: "fa-coins" },
+          pms: { label: "PMS & AIF", icon: "fa-briefcase" },
+          insurance: { label: "Insurance", icon: "fa-shield-alt" },
+          loan: { label: "Loans", icon: "fa-hand-holding-usd" },
+        };
 
-          // Activate panel
-          const activePanel = document.getElementById(tabId);
-          const activeTab = document.querySelector(
-            `.premium-tab[data-tab="${tabId}"]`,
-          );
+        const list = document.getElementById("faqList");
+        const tabs = document.querySelectorAll(".category-tab");
+        let currentCategory = "all";
 
-          if (activePanel) activePanel.classList.add("active");
-          if (activeTab) activeTab.classList.add("active");
+        // ----- render single column -----
+        function renderFAQs(category) {
+          const filtered =
+            category === "all"
+              ? faqData
+              : faqData.filter((item) => item.category === category);
 
-          // Optional smooth scroll
-          activePanel.scrollIntoView({
-            behavior: "smooth",
-            block: "start",
+          if (filtered.length === 0) {
+            list.innerHTML = `
+            <div class="no-results">
+              <i class="fas fa-search"></i>
+              No FAQs found for this category.
+            </div>
+          `;
+            return;
+          }
+
+          let html = "";
+          filtered.forEach((item, index) => {
+            const catInfo = categoryMeta[item.category] || {
+              label: item.category,
+              icon: "fa-tag",
+            };
+            const itemId = `faq-${item.category}-${index}`;
+            html += `
+            <div class="faq-item" data-category="${item.category}" id="${itemId}">
+              <span class="faq-category-badge"><i class="fas ${catInfo.icon}"></i>${catInfo.label}</span>
+              <div class="faq-question" data-target="${itemId}">
+                <i class="fas fa-circle"></i>
+                <span class="q-text">${item.q}</span>
+                <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="faq-answer">${item.a}</div>
+            </div>
+          `;
+          });
+
+          list.innerHTML = html;
+
+          // attach toggle click to each question
+          document.querySelectorAll(".faq-question").forEach((qEl) => {
+            qEl.addEventListener("click", function (e) {
+              const item = this.closest(".faq-item");
+              if (!item) return;
+              item.classList.toggle("expanded");
+            });
           });
         }
 
+        // ----- set category & update tabs -----
+        function setCategory(category) {
+          currentCategory = category;
+          tabs.forEach((tab) => {
+            const tabCat = tab.getAttribute("data-category");
+            if (tabCat === category) {
+              tab.classList.add("active");
+            } else {
+              tab.classList.remove("active");
+            }
+          });
+          renderFAQs(category);
+        }
+
+        // ----- tab listeners -----
         tabs.forEach((tab) => {
           tab.addEventListener("click", function () {
-            if (this.classList.contains("active")) return;
-
-            activateTab(this.dataset.tab);
+            const category = this.getAttribute("data-category");
+            setCategory(category);
           });
         });
 
-        // Default Active
-        activateTab("tab-demat");
-      });
+        // ----- initial render: all -----
+        renderFAQs("all");
+      })();
     </script>
   </body>
 </html>

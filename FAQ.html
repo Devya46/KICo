@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ · Financial Services</title>
+    <!-- Font Awesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #ffffff;
+        font-family: "Sora", sans-serif;
+        padding: 2.5rem 1.8rem;
+        color: #1a1a1a;
+      }
+
+      .faq-wrapper {
+        max-width: 860px;
+        margin: 0 auto;
+      }
+
+      /* header */
+      .faq-header {
+        text-align: center;
+        margin-bottom: 2.8rem;
+      }
+
+      .faq-header h1 {
+        font-size: 2.6rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: #000000;
+      }
+
+      .faq-header h1 i {
+        color: #e63946;
+        margin-right: 12px;
+      }
+
+      .faq-header p {
+        color: #2a2a2a;
+        font-size: 1.15rem;
+        margin-top: 0.5rem;
+        font-weight: 400;
+      }
+
+      /* category tabs — red & black */
+      .category-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.7rem 1rem;
+        margin-bottom: 2.5rem;
+      }
+
+      .category-tab {
+        background: white;
+        border: 2px solid #d0d0d0;
+        padding: 0.6rem 1.8rem;
+        border-radius: 60px;
+        font-weight: 600;
+        font-size: 1rem;
+        color: #1a1a1a;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #ffffff;
+        letter-spacing: 0.01em;
+      }
+
+      .category-tab i {
+        color: #4a4a4a;
+        font-size: 1rem;
+      }
+
+      .category-tab:hover {
+        border-color: #e63946;
+        color: #e63946;
+      }
+
+      .category-tab:hover i {
+        color: #e63946;
+      }
+
+      .category-tab.active {
+        background: #e40012;
+        border-color: #e10011;
+        color: #ffffff;
+      }
+
+      .category-tab.active i {
+        color: #ffffff;
+      }
+
+      /* FAQ list — single column */
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+
+      .faq-item {
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 1.3rem 1.8rem 1.3rem 1.8rem;
+        border: 1.5px solid #e8e8e8;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        transition:
+          border 0.2s,
+          box-shadow 0.2s;
+      }
+
+      .faq-item:hover {
+        border-color: #e63946;
+        box-shadow: 0 6px 18px rgba(230, 57, 70, 0.07);
+      }
+
+      .faq-item.expanded {
+        border-color: #e63946;
+        border-left: 5px solid #e63946;
+      }
+
+      /* category badge */
+      .faq-category-badge {
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #e63946;
+        background: #fff0f0;
+        display: inline-block;
+        padding: 0.2rem 1.1rem;
+        border-radius: 50px;
+        margin-bottom: 0.6rem;
+        border: 1px solid #fcd4d4;
+      }
+
+      .faq-category-badge i {
+        margin-right: 6px;
+        font-size: 0.7rem;
+      }
+
+      /* question row */
+      .faq-question {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.9rem;
+        font-weight: 600;
+        font-size: 1.15rem;
+        line-height: 1.5;
+        color: #000000;
+        cursor: pointer;
+        transition: color 0.15s;
+      }
+
+      .faq-question i.fa-circle {
+        color: #e63946;
+        font-size: 0.55rem;
+        margin-top: 0.55rem;
+        flex-shrink: 0;
+      }
+
+      .faq-question .q-text {
+        flex: 1;
+      }
+
+      .faq-question .toggle-icon {
+        margin-left: auto;
+        font-size: 0.95rem;
+        color: #6a6a6a;
+        transition: transform 0.25s ease;
+        padding-left: 0.8rem;
+      }
+
+      .faq-question .toggle-icon i {
+        color: #6a6a6a;
+        font-size: 0.95rem;
+        transition: color 0.2s;
+      }
+
+      .faq-item.expanded .faq-question .toggle-icon i {
+        transform: rotate(180deg);
+        color: #e63946;
+      }
+
+      /* answer */
+      .faq-answer {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        color: #1f1f1f;
+        padding-left: 2.2rem;
+        margin-top: 0.2rem;
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.3s ease,
+          opacity 0.25s ease,
+          margin 0.25s ease;
+      }
+
+      .faq-item.expanded .faq-answer {
+        max-height: 400px;
+        opacity: 1;
+        margin-top: 0.7rem;
+      }
+
+      /* empty state */
+      .no-results {
+        text-align: center;
+        padding: 3.5rem 1rem;
+        background: #fafafa;
+        border-radius: 28px;
+        color: #2a2a2a;
+        font-size: 1.1rem;
+        border: 1.5px dashed #d0d0d0;
+      }
+
+      .no-results i {
+        font-size: 2.2rem;
+        color: #e63946;
+        margin-bottom: 0.6rem;
+        display: block;
+      }
+
+      /* responsive */
+      @media (max-width: 640px) {
+        body {
+          padding: 1.5rem 1rem;
+        }
+        .faq-header h1 {
+          font-size: 2rem;
+        }
+        .faq-header p {
+          font-size: 1rem;
+        }
+        .category-tab {
+          padding: 0.5rem 1.2rem;
+          font-size: 0.9rem;
+        }
+        .faq-item {
+          padding: 1rem 1.2rem;
+        }
+        .faq-question {
+          font-size: 1.05rem;
+        }
+        .faq-answer {
+          font-size: 0.98rem;
+          padding-left: 1.7rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="faq-wrapper" id="faqApp">
+      <div class="faq-header">
+        <h1><i class="fas fa-circle-question"></i>FAQs</h1>
+        <p>Clear, readable answers across all financial services</p>
+      </div>
+
+      <!-- category tabs -->
+      <div class="category-tabs" id="categoryTabs">
+        <button class="category-tab active" data-category="all">
+          <i class="fas fa-th-list"></i> All
+        </button>
+        <button class="category-tab" data-category="demat">
+          <i class="fas fa-file-invoice"></i> Demat
+        </button>
+        <button class="category-tab" data-category="broking">
+          <i class="fas fa-chart-line"></i> Broking
+        </button>
+        <button class="category-tab" data-category="mutual">
+          <i class="fas fa-coins"></i> Mutual
+        </button>
+        <button class="category-tab" data-category="pms">
+          <i class="fas fa-briefcase"></i> PMS & AIF
+        </button>
+        <button class="category-tab" data-category="insurance">
+          <i class="fas fa-shield-alt"></i> Insurance
+        </button>
+        <button class="category-tab" data-category="loan">
+          <i class="fas fa-hand-holding-usd"></i> Loans
+        </button>
+      </div>
+
+      <!-- FAQ list (single column) -->
+      <div class="faq-list" id="faqList"></div>
+    </div>
+
+    <script>
+      (function () {
+        // ---------- FAQ DATA ----------
+        const faqData = [
+          // Demat
+          {
+            category: "demat",
+            q: "What is a Demat Account?",
+            a: "A Demat Account allows you to hold shares, mutual funds, ETFs, bonds, and other securities electronically, making investing secure and paperless.",
+          },
+          {
+            category: "demat",
+            q: "How long does it take to open a Demat Account?",
+            a: "After successful KYC verification and document approval, your Demat Account is generally activated within 24–48 working hours.",
+          },
+          {
+            category: "demat",
+            q: "Which documents are required?",
+            a: "Typically you'll need: PAN Card, Aadhaar Card, Address Proof, Bank Account Details, and Passport-size Photograph.",
+          },
+          {
+            category: "demat",
+            q: "Can I have more than one Demat Account?",
+            a: "Yes. You can maintain multiple Demat Accounts with different Depository Participants (DPs).",
+          },
+          {
+            category: "demat",
+            q: "Is my investment safe in a Demat Account?",
+            a: "Yes. Securities are held electronically under NSDL/CDSL regulations with multiple security measures.",
+          },
+          {
+            category: "demat",
+            q: "Can I transfer shares from another Demat Account?",
+            a: "Yes. Existing holdings can be transferred using an off-market transfer or Delivery Instruction Slip (DIS).",
+          },
+          // Share Broking
+          {
+            category: "broking",
+            q: "What is a Trading Account?",
+            a: "A Trading Account enables you to buy and sell shares on the stock exchanges.",
+          },
+          {
+            category: "broking",
+            q: "What charges are applicable while trading?",
+            a: "Charges may include brokerage, STT, exchange transaction charges, GST, stamp duty, and SEBI charges depending on the transaction.",
+          },
+          {
+            category: "broking",
+            q: "Can beginners start investing in shares?",
+            a: "Absolutely. Beginners can start with guidance from experienced advisors and research-backed recommendations.",
+          },
+          {
+            category: "broking",
+            q: "Can I trade through my mobile phone?",
+            a: "Yes. You can trade through web, desktop, or mobile trading platforms with real-time market access.",
+          },
+          {
+            category: "broking",
+            q: "Do you provide research and stock recommendations?",
+            a: "Yes. We offer market research, technical analysis, investment insights, and advisory support.",
+          },
+          {
+            category: "broking",
+            q: "Can I convert Intraday positions into Delivery?",
+            a: "Yes, subject to sufficient margin availability and applicable exchange guidelines.",
+          },
+          // Mutual Funds
+          {
+            category: "mutual",
+            q: "What are Mutual Funds?",
+            a: "Mutual Funds pool money from multiple investors and invest it across diversified assets managed by professional fund managers.",
+          },
+          {
+            category: "mutual",
+            q: "Should I choose SIP or Lump Sum investment?",
+            a: "SIP is suitable for regular investing with smaller amounts, while Lump Sum is ideal if you have a larger amount available for investment.",
+          },
+          {
+            category: "mutual",
+            q: "Can I redeem my Mutual Fund anytime?",
+            a: "Most open-ended funds allow redemption anytime, although exit load may apply for certain schemes.",
+          },
+          {
+            category: "mutual",
+            q: "Can I switch between Mutual Fund schemes?",
+            a: "Yes. Investors can switch between eligible schemes within the same Asset Management Company (AMC).",
+          },
+          {
+            category: "mutual",
+            q: "Are Mutual Funds risky?",
+            a: "Mutual Funds are subject to market risks. The level of risk depends on the type of fund you invest in.",
+          },
+          {
+            category: "mutual",
+            q: "How do I track my investments?",
+            a: "You can monitor your portfolio online through your investment dashboard with real-time NAV updates.",
+          },
+          // PMS & AIF
+          {
+            category: "pms",
+            q: "What is PMS?",
+            a: "Portfolio Management Services (PMS) provide customized investment portfolios managed by professional portfolio managers.",
+          },
+          {
+            category: "pms",
+            q: "What is an Alternative Investment Fund (AIF)?",
+            a: "AIFs are privately pooled investment vehicles that invest in alternative asset classes beyond traditional stocks and mutual funds.",
+          },
+          {
+            category: "pms",
+            q: "Who should invest in PMS or AIF?",
+            a: "These investment options are generally suitable for High Net Worth Individuals (HNIs) and investors seeking customized wealth management.",
+          },
+          {
+            category: "pms",
+            q: "Is there a minimum investment amount?",
+            a: "Yes. PMS and AIF investments are subject to SEBI-prescribed minimum investment requirements.",
+          },
+          {
+            category: "pms",
+            q: "Can I monitor my PMS portfolio?",
+            a: "Yes. Investors receive detailed performance reports and may also have online portfolio access.",
+          },
+          {
+            category: "pms",
+            q: "Can I withdraw funds before maturity?",
+            a: "Withdrawal depends on the investment structure, lock-in period, and scheme terms.",
+          },
+          // Insurance
+          {
+            category: "insurance",
+            q: "Why should I buy Life Insurance?",
+            a: "Life Insurance provides financial protection to your family and helps secure their future in your absence.",
+          },
+          {
+            category: "insurance",
+            q: "What types of Insurance do you offer?",
+            a: "We offer: Term Insurance, Health Insurance, Whole Life Insurance, ULIPs, Child Plans, and Retirement Plans.",
+          },
+          {
+            category: "insurance",
+            q: "Are Health Insurance premiums tax deductible?",
+            a: "Yes. Eligible Health Insurance premiums qualify for tax benefits under applicable Income Tax provisions.",
+          },
+          {
+            category: "insurance",
+            q: "How do I file an insurance claim?",
+            a: "You can submit the required claim documents through the insurer or with assistance from our support team.",
+          },
+          {
+            category: "insurance",
+            q: "Can I increase my insurance coverage later?",
+            a: "Yes. Many policies allow you to enhance coverage or add riders based on eligibility.",
+          },
+          {
+            category: "insurance",
+            q: "What happens if I miss a premium payment?",
+            a: "Most insurers provide a grace period. Policies may also be revived subject to insurer terms and conditions.",
+          },
+          // Loans
+          {
+            category: "loan",
+            q: "What types of loans do you help arrange?",
+            a: "We assist with: Home Loans, Personal Loans, Business Loans, Vehicle Loans, and Education Loans.",
+          },
+          {
+            category: "loan",
+            q: "What determines my loan eligibility?",
+            a: "Eligibility depends on your income, employment, credit score, repayment capacity, and existing liabilities.",
+          },
+          {
+            category: "loan",
+            q: "What documents are required for a loan?",
+            a: "Generally required documents include: Identity Proof, Address Proof, Income Proof, Bank Statements, and Property Documents (for secured loans).",
+          },
+          {
+            category: "loan",
+            q: "Can I apply online?",
+            a: "Yes. You can begin the loan application online and complete the remaining verification process with our assistance.",
+          },
+          {
+            category: "loan",
+            q: "Can I repay my loan before tenure ends?",
+            a: "Many lenders allow part-prepayment or foreclosure, though applicable charges may vary.",
+          },
+          {
+            category: "loan",
+            q: "How long does loan approval take?",
+            a: "Approval timelines depend on the lender, documentation, and eligibility. Many applications receive approval within a few working days after successful verification.",
+          },
+        ];
+
+        const categoryMeta = {
+          demat: { label: "Demat", icon: "fa-file-invoice" },
+          broking: { label: "Broking", icon: "fa-chart-line" },
+          mutual: { label: "Mutual Funds", icon: "fa-coins" },
+          pms: { label: "PMS & AIF", icon: "fa-briefcase" },
+          insurance: { label: "Insurance", icon: "fa-shield-alt" },
+          loan: { label: "Loans", icon: "fa-hand-holding-usd" },
+        };
+
+        const list = document.getElementById("faqList");
+        const tabs = document.querySelectorAll(".category-tab");
+        let currentCategory = "all";
+
+        // ----- render single column -----
+        function renderFAQs(category) {
+          const filtered =
+            category === "all"
+              ? faqData
+              : faqData.filter((item) => item.category === category);
+
+          if (filtered.length === 0) {
+            list.innerHTML = `
+            <div class="no-results">
+              <i class="fas fa-search"></i>
+              No FAQs found for this category.
+            </div>
+          `;
+            return;
+          }
+
+          let html = "";
+          filtered.forEach((item, index) => {
+            const catInfo = categoryMeta[item.category] || {
+              label: item.category,
+              icon: "fa-tag",
+            };
+            const itemId = `faq-${item.category}-${index}`;
+            html += `
+            <div class="faq-item" data-category="${item.category}" id="${itemId}">
+              <span class="faq-category-badge"><i class="fas ${catInfo.icon}"></i>${catInfo.label}</span>
+              <div class="faq-question" data-target="${itemId}">
+                <i class="fas fa-circle"></i>
+                <span class="q-text">${item.q}</span>
+                <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="faq-answer">${item.a}</div>
+            </div>
+          `;
+          });
+
+          list.innerHTML = html;
+
+          // attach toggle click to each question
+          document.querySelectorAll(".faq-question").forEach((qEl) => {
+            qEl.addEventListener("click", function (e) {
+              const item = this.closest(".faq-item");
+              if (!item) return;
+              item.classList.toggle("expanded");
+            });
+          });
+        }
+
+        // ----- set category & update tabs -----
+        function setCategory(category) {
+          currentCategory = category;
+          tabs.forEach((tab) => {
+            const tabCat = tab.getAttribute("data-category");
+            if (tabCat === category) {
+              tab.classList.add("active");
+            } else {
+              tab.classList.remove("active");
+            }
+          });
+          renderFAQs(category);
+        }
+
+        // ----- tab listeners -----
+        tabs.forEach((tab) => {
+          tab.addEventListener("click", function () {
+            const category = this.getAttribute("data-category");
+            setCategory(category);
+          });
+        });
+
+        // ----- initial render: all -----
+        renderFAQs("all");
+      })();
+    </script>
+  </body>
+</html>

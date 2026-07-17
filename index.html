@@ -19,12 +19,7 @@
       }
 
       body {
-        font-family:
-          "Segoe UI",
-          Roboto,
-          system-ui,
-          -apple-system,
-          sans-serif;
+        font-family: "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
         background: #f8fafc;
         min-height: 100vh;
         display: flex;
@@ -33,7 +28,7 @@
 
       /* ----- RED HEADER (logo left, nav center, contact button right) ----- */
       .red-header {
-        background-color: #f70202;
+        background-color: #d70000;
         padding: 0 5.8rem;
         height: 80px;
         display: flex;
@@ -109,9 +104,7 @@
         font-size: 1.05rem;
         padding: 0.3rem 0.2rem;
         border-bottom: 2px solid transparent;
-        transition:
-          border-color 0.25s,
-          color 0.2s;
+        transition: border-color 0.25s, color 0.2s;
         display: inline-flex;
         align-items: center;
         gap: 6px;
@@ -131,10 +124,10 @@
       }
 
       /* desktop dropdown */
-      .dropdown-menu {
+      .service-dropdown {
         position: absolute;
         top: 100%;
-        left: 0;
+        left: -106px;
         background: white;
         min-width: 560px;
         padding: 1.6rem 1.8rem;
@@ -145,21 +138,21 @@
         opacity: 0;
         visibility: hidden;
         transform: translateY(8px) scale(0.98);
-        transition:
-          opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1),
-          transform 0.3s cubic-bezier(0.23, 1, 0.32, 1),
-          visibility 0.3s;
+        transition: opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1),
+          transform 0.3s cubic-bezier(0.23, 1, 0.32, 1), visibility 0.3s;
         pointer-events: none;
         border-top: 4px solid #c8102e;
         z-index: 200;
       }
 
       @media (min-width: 821px) {
-        .nav-links li:hover .dropdown-menu {
-          opacity: 1;
-          visibility: visible;
-          transform: translateY(0) scale(1);
-          pointer-events: auto;
+        .service-dropdown:hover,
+        .nav-links > li:hover > .service-dropdown,
+        .nav-links > li:focus-within > .service-dropdown {
+          opacity: 1 !important;
+          visibility: visible !important;
+          transform: translateY(0) scale(1) !important;
+          pointer-events: auto !important;
         }
         .nav-links li:hover > a i.fa-chevron-down {
           transform: rotate(180deg);
@@ -177,10 +170,7 @@
       .dropdown-list li {
         padding: 0.6rem 0.9rem;
         border-radius: 10px;
-        transition:
-          background 0.2s,
-          color 0.2s,
-          transform 0.15s;
+        transition: background 0.2s, color 0.2s, transform 0.15s;
         cursor: default;
         font-weight: 500;
         color: #1e293b;
@@ -304,13 +294,10 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        /* justify-content: center; */
-        gap: 1.5rem;
+        gap: 1.2rem;
         opacity: 0;
         visibility: hidden;
-        transition:
-          opacity 0.35s ease,
-          visibility 0.35s ease;
+        transition: opacity 0.35s ease, visibility 0.35s ease;
         padding: 2rem 1.5rem;
         overflow-y: auto;
         padding-top: 6rem;
@@ -388,10 +375,7 @@
         gap: 0.5rem;
         max-height: 0;
         overflow: hidden;
-        transition:
-          max-height 0.4s ease,
-          opacity 0.3s ease,
-          margin 0.3s ease;
+        transition: max-height 0.4s ease, opacity 0.3s ease, margin 0.3s ease;
         opacity: 0;
         margin-top: 0;
       }
@@ -410,9 +394,7 @@
         font-weight: 500;
         font-size: 1.1rem;
         border: 1px solid rgba(255, 255, 255, 0.1);
-        transition:
-          background 0.2s,
-          border-color 0.2s;
+        transition: background 0.2s, border-color 0.2s;
         cursor: pointer;
         display: flex;
         align-items: center;
@@ -438,9 +420,7 @@
       .mobile-social a {
         color: white;
         font-size: 1.8rem;
-        transition:
-          transform 0.2s,
-          opacity 0.2s;
+        transition: transform 0.2s, opacity 0.2s;
         opacity: 0.8;
       }
       .mobile-social a:hover {
@@ -460,9 +440,7 @@
         align-items: center;
         gap: 10px;
         margin-top: 0.3rem;
-        transition:
-          transform 0.2s,
-          box-shadow 0.2s;
+        transition: transform 0.2s, box-shadow 0.2s;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
       }
       .mobile-contact-btn:hover {
@@ -488,7 +466,7 @@
         .company-name {
           font-size: 1.1rem;
         }
-        .dropdown-menu {
+        .service-dropdown {
           display: none !important;
         }
       }
@@ -547,82 +525,74 @@
   <body>
     <!-- RED HEADER -->
     <header class="red-header">
-      <div class="header-left">
-        <img class="logo-image" src="Photos/Logo -1-Photoroom.png" alt="Logo" />
-        <span class="company-name">Kailash Investment Co.</span>
-      </div>
+      <a href="index.html" style="text-decoration: none">
+        <div class="header-left">
+          <img
+            class="logo-image"
+            src="Photos/Logo -1-Photoroom.png"
+            alt="Logo"
+          />
+          <span class="company-name"><i class="fas fa-chart-pie"></i>Kailash Investment Co.</span>
+        </div>
+      </a>
 
       <div class="nav-center">
         <ul class="nav-links">
           <li>
-            <a href="#"><i class="fas fa-home"></i> Home</a>
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+          </li>
+          <li>
+            <a href="about.html"><i class="fas fa-chart-simple"></i> About</a>
           </li>
           <li>
             <a href="#"> Services <i class="fas fa-chevron-down"></i> </a>
-            <div class="dropdown-menu">
+            <div class="service-dropdown">
               <ul class="dropdown-list" id="serviceList">
-                <li
-                  data-image="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
-                  data-subtext="Open a Secure Demat Account to Invest in Stocks with Ease"
-                >
-                  <i class="fas fa-landmark"></i> Demat Account
-                </li>
-                <li
-                  data-image="https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
-                  data-subtext="Trade Stocks Confidently with Expert Broking Support"
-                >
-                  <i class="fas fa-chart-line"></i> Sharing Broking
-                </li>
-                <li
-                  data-image="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
-                  data-subtext="Build Long-Term Wealth through Professionally Managed Mutual Funds"
-                >
-                  <i class="fas fa-coins"></i> Mutual Funds
-                </li>
-                <li
-                  data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
-                  data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
-                >
-                  <i class="fas fa-briefcase"></i> Pms & AIF
-                </li>
-                <li
-                  data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
-                  data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance"
-                >
-                  <i class="fas fa-shield-alt"></i> Insurance
-                </li>
-                <li
-                  data-image="https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTJ8fGZpbmFuY2V8ZW58MHx8MHx8fDA%3D"
-                  data-subtext="Get Fast and Hassle-Free Loans Tailored to Your Financial Needs"
-                >
-                  <i class="fas fa-hand-holding-usd"></i> Loan
-                </li>
+                <a href="Service1.html" style="text-decoration: none; color: inherit;">
+                  <li data-image="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D" data-subtext="Open a Secure Demat Account to Invest in Stocks with Ease">
+                    <i class="fas fa-landmark"></i> Demat Account
+                  </li>
+                </a>
+                <a href="Service1.html" style="text-decoration: none; color: inherit;">
+                  <li data-image="https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D" data-subtext="Trade Stocks Confidently with Expert Broking Support">
+                    <i class="fas fa-chart-line"></i> Sharing Broking
+                  </li>
+                </a>
+                <a href="Service1.html" style="text-decoration: none; color: inherit;">
+                  <li data-image="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D" data-subtext="Build Long-Term Wealth through Professionally Managed Mutual Funds">
+                    <i class="fas fa-coins"></i> Mutual Funds
+                  </li>
+                </a>
+                <a href="Service2.html" style="text-decoration: none; color: inherit;">
+                  <li data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww" data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions">
+                    <i class="fas fa-briefcase"></i> Pms & AIF
+                  </li>
+                </a>
+                <a href="Service2.html" style="text-decoration: none; color: inherit;">
+                  <li data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D" data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance">
+                    <i class="fas fa-shield-alt"></i> Insurance
+                  </li>
+                </a>
+                <a href="Service2.html" style="text-decoration: none; color: inherit;">
+                  <li data-image="https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTJ8fGZpbmFuY2V8ZW58MHx8MHx8fDA%3D" data-subtext="Get Fast and Hassle-Free Loans Tailored to Your Financial Needs">
+                    <i class="fas fa-hand-holding-usd"></i> Loan
+                  </li>
+                </a>
               </ul>
               <div class="dropdown-preview">
-                <img
-                  id="previewImage"
-                  src="https://images.unsplash.com/photo-1565373679107-344d38dbf734?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG11dHVhbCUyMGZ1bmRzfGVufDB8fDB8fHww"
-                  alt="preview"
-                />
-                <span class="preview-subtext" id="previewSubtext"
-                  >Select a service</span
-                >
+                <img id="previewImage" src="https://images.unsplash.com/photo-1565373679107-344d38dbf734?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG11dHVhbCUyMGZ1bmRzfGVufDB8fDB8fHww" alt="preview" />
+                <span class="preview-subtext" id="previewSubtext">Select a service</span>
               </div>
             </div>
           </li>
           <li>
-            <a href="#"><i class="fas fa-chart-simple"></i> Market</a>
-          </li>
-          <li>
-            <a href="#"><i class="fas fa-sack-dollar"></i> Investment</a>
+            <a href="#"><i class="fas fa-sack-dollar"></i> FAQ</a>
           </li>
         </ul>
       </div>
 
       <div class="header-right">
-        <a href="#" class="btn-contact"
-          ><i class="fas fa-phone-alt"></i> Contact Us</a
-        >
+        <a href="#" class="btn-contact"><i class="fas fa-phone-alt"></i> Contact Us</a>
       </div>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Menu">
@@ -637,7 +607,8 @@
       </button>
 
       <!-- Home -->
-      <a href="#" class="mobile-nav-link"><i class="fas fa-home"></i> Home</a>
+      <a href="index.html" class="mobile-nav-link"><i class="fas fa-home"></i> Home</a>
+      <a href="about.html" class="mobile-nav-link"><i class="fas fa-chart-simple"></i> About</a>
 
       <!-- Services accordion (mobile) -->
       <div class="mobile-accordion-wrap">
@@ -646,38 +617,43 @@
           <i class="fas fa-chevron-down"></i>
         </div>
         <div class="mobile-accordion-body" id="mobileAccordionBody">
-          <div class="accordion-item" data-service="Demat Account">
-            <i class="fas fa-landmark"></i> Demat Account
-          </div>
-          <div class="accordion-item" data-service="Sharing Broking">
-            <i class="fas fa-chart-line"></i> Sharing Broking
-          </div>
-          <div class="accordion-item" data-service="Mutual Funds">
-            <i class="fas fa-coins"></i> Mutual Funds
-          </div>
-          <div class="accordion-item" data-service="Pms & AIF">
-            <i class="fas fa-briefcase"></i> Pms & AIF
-          </div>
-          <div class="accordion-item" data-service="Insurance">
-            <i class="fas fa-shield-alt"></i> Insurance
-          </div>
-          <div class="accordion-item" data-service="Loan">
-            <i class="fas fa-hand-holding-usd"></i> Loan
-          </div>
+          <a href="Service1.html" style="text-decoration: none; color: inherit;">
+            <div class="accordion-item" data-service="Demat Account">
+              <i class="fas fa-landmark"></i> Demat Account
+            </div>
+          </a>
+          <a href="Service1.html" style="text-decoration: none; color: inherit;">
+            <div class="accordion-item" data-service="Sharing Broking">
+              <i class="fas fa-chart-line"></i> Sharing Broking
+            </div>
+          </a>
+          <a href="Service1.html" style="text-decoration: none; color: inherit;">
+            <div class="accordion-item" data-service="Mutual Funds">
+              <i class="fas fa-coins"></i> Mutual Funds
+            </div>
+          </a>
+          <a href="Service2.html" style="text-decoration: none; color: inherit;">
+            <div class="accordion-item" data-service="Pms & AIF">
+              <i class="fas fa-briefcase"></i> Pms & AIF
+            </div>
+          </a>
+          <a href="Service2.html" style="text-decoration: none; color: inherit;">
+            <div class="accordion-item" data-service="Insurance">
+              <i class="fas fa-shield-alt"></i> Insurance
+            </div>
+          </a>
+          <a href="Service2.html" style="text-decoration: none; color: inherit;">
+            <div class="accordion-item" data-service="Loan">
+              <i class="fas fa-hand-holding-usd"></i> Loan
+            </div>
+          </a>
         </div>
       </div>
 
-      <a href="#" class="mobile-nav-link"
-        ><i class="fas fa-chart-simple"></i> Market</a
-      >
-      <a href="#" class="mobile-nav-link"
-        ><i class="fas fa-sack-dollar"></i> Investment</a
-      >
+      <a href="#" class="mobile-nav-link"><i class="fas fa-sack-dollar"></i> FAQ</a>
 
       <!-- Contact Us (mobile) -->
-      <a href="#" class="mobile-contact-btn"
-        ><i class="fas fa-phone-alt"></i> Contact Us</a
-      >
+      <a href="#" class="mobile-contact-btn"><i class="fas fa-phone-alt"></i> Contact Us</a>
 
       <!-- Social Media -->
       <div class="mobile-social">
@@ -688,6 +664,8 @@
         <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
       </div>
     </div>
+
+    
 
     <script>
       (function () {
@@ -718,7 +696,7 @@
               if (sub) previewSubtext.textContent = sub;
             });
           });
-          const dropdown = document.querySelector(".dropdown-menu");
+          const dropdown = document.querySelector(".service-dropdown");
           if (dropdown) {
             dropdown.addEventListener("mouseleave", function () {
               const firstItem = listItems[0];
@@ -766,18 +744,12 @@
             if (e.target === mobileOverlay) closeMobileFn();
           });
           document.addEventListener("keydown", function (e) {
-            if (
-              e.key === "Escape" &&
-              mobileOverlay.classList.contains("active")
-            )
-              closeMobileFn();
+            if (e.key === "Escape" && mobileOverlay.classList.contains("active")) closeMobileFn();
           });
         }
 
         // ---------- MOBILE ACCORDION (Services) ----------
-        const accordionHeader = document.getElementById(
-          "mobileAccordionHeader",
-        );
+        const accordionHeader = document.getElementById("mobileAccordionHeader");
         const accordionBody = document.getElementById("mobileAccordionBody");
 
         if (accordionHeader && accordionBody) {
@@ -795,30 +767,22 @@
         }
 
         // close overlay when clicking any accordion item (optional)
-        document
-          .querySelectorAll(".mobile-accordion-body .accordion-item")
-          .forEach((el) => {
-            el.addEventListener("click", function () {
-              if (mobileOverlay.classList.contains("active")) {
-                // close overlay after a tiny delay to show selection
-                setTimeout(closeMobileFn, 150);
-              }
-            });
+        document.querySelectorAll(".mobile-accordion-body .accordion-item").forEach((el) => {
+          el.addEventListener("click", function () {
+            if (mobileOverlay.classList.contains("active")) {
+              setTimeout(closeMobileFn, 150);
+            }
           });
+        });
 
         // also close overlay when clicking any mobile nav link (except accordion header)
-        document
-          .querySelectorAll(
-            ".mobile-nav-link, .mobile-contact-btn, .mobile-social a",
-          )
-          .forEach((el) => {
-            el.addEventListener("click", function (e) {
-              if (mobileOverlay.classList.contains("active")) {
-                // if it's a social link, we might want to keep overlay open? but we close for UX
-                setTimeout(closeMobileFn, 120);
-              }
-            });
+        document.querySelectorAll(".mobile-nav-link, .mobile-contact-btn, .mobile-social a").forEach((el) => {
+          el.addEventListener("click", function (e) {
+            if (mobileOverlay.classList.contains("active")) {
+              setTimeout(closeMobileFn, 120);
+            }
           });
+        });
       })();
     </script>
   </body>
@@ -2195,7 +2159,7 @@
 
             <div class="trust-bottom">
               <a
-                href="https://financewithajay.co/About%20us/"
+                href="about.html"
                 class="trust-btn"
               >
                 READ MORE
@@ -5421,7 +5385,7 @@ border-right:1px solid #eee;
           <div class="logo">
             <i class="fas fa-chess-king"></i>
             Kailash<span> Investment</span>
-            <span class="badge-red">since 1998</span>
+            <!-- <span class="badge-red">since 1998</span> -->
           </div>
           <p>
             <i
