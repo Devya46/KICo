@@ -1,0 +1,3570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Kailash Investment Co.</title>
+    <link rel="shortcut icon" href="Photos/Logo -1-Photoroom.png" type="image/x-icon">
+  </head>
+  <body>
+    <!-- -----header---- -->
+    <!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Kailash Investment Co.</title>
+        <!-- Font Awesome 6 (free) -->
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        />
+        <style>
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+          }
+
+          body {
+            font-family: "Sora", sans-serif;
+            background: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+          }
+
+          /* ----- RED HEADER (logo left, nav center, contact button right) ----- */
+          .red-header {
+            background-color: #d70000;
+            padding: 0 5.8rem;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            gap: 0.5rem;
+            transition: padding 0.2s;
+          }
+
+          .header-left {
+            display: flex;
+            align-items: center;
+            /* gap: 10px; */
+            flex-shrink: 0;
+          }
+
+          .logo-image {
+            height: 50px;
+            width: auto;
+            display: block;
+            filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.12));
+            transition: transform 0.25s ease;
+            border-radius: 8px;
+          }
+          .logo-image:hover {
+            transform: scale(1.04);
+          }
+
+          /* company name beside logo */
+          .company-name {
+            color: white;
+            font-weight: 600;
+            font-size: 1.35rem;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            /* margin-left: 4px; */
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+          }
+          .company-name i {
+            margin-right: 6px;
+            opacity: 0.85;
+          }
+
+          .nav-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex: 1 1 auto;
+          }
+
+          .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+          }
+
+          .nav-links > li {
+            position: relative;
+            padding: 0.4rem 0;
+          }
+
+          .nav-links > li > a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            padding: 0.3rem 0.2rem;
+            border-bottom: 2px solid transparent;
+            transition:
+              border-color 0.25s,
+              color 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+          }
+
+          .nav-links > li > a:hover {
+            border-bottom-color: #ffffff;
+            color: #fff9e6;
+          }
+
+          .nav-links > li > a i.fa-chevron-down {
+            font-size: 0.7rem;
+            margin-left: 4px;
+            color: #ffd9d9;
+            transition: transform 0.3s;
+          }
+
+          /* desktop dropdown */
+          .service-dropdown {
+            position: absolute;
+            top: 100%;
+            left: -106px;
+            background: white;
+            min-width: 560px;
+            padding: 1.6rem 1.8rem;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 24px 48px -14px rgba(0, 0, 0, 0.3);
+            display: flex;
+            gap: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(8px) scale(0.98);
+            transition:
+              opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1),
+              transform 0.3s cubic-bezier(0.23, 1, 0.32, 1),
+              visibility 0.3s;
+            pointer-events: none;
+            border-top: 4px solid #c8102e;
+            z-index: 200;
+          }
+
+          @media (min-width: 821px) {
+            .service-dropdown:hover,
+            .nav-links > li:hover > .service-dropdown,
+            .nav-links > li:focus-within > .service-dropdown {
+              opacity: 1 !important;
+              visibility: visible !important;
+              transform: translateY(0) scale(1) !important;
+              pointer-events: auto !important;
+            }
+            .nav-links li:hover > a i.fa-chevron-down {
+              transform: rotate(180deg);
+            }
+          }
+
+          .dropdown-list {
+            flex: 1;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+          }
+
+          .dropdown-list li {
+            padding: 0.6rem 0.9rem;
+            border-radius: 10px;
+            transition:
+              background 0.2s,
+              color 0.2s,
+              transform 0.15s;
+            cursor: default;
+            font-weight: 500;
+            color: #1e293b;
+            font-size: 0.98rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-left: 3px solid transparent;
+          }
+
+          .dropdown-list li i {
+            color: #c8102e;
+            width: 22px;
+            font-size: 1rem;
+            transition: transform 0.2s;
+          }
+
+          .dropdown-list li:hover {
+            background: #fef0f0;
+            color: #a00f1f;
+            border-left-color: #c8102e;
+            transform: translateX(3px);
+          }
+
+          .dropdown-preview {
+            flex: 0 0 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 10px 8px 12px;
+            min-height: 160px;
+            border: 1px solid #f0f0f0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+          }
+
+          .dropdown-preview img {
+            width: 100%;
+            max-height: 120px;
+            border-radius: 12px;
+            object-fit: cover;
+            transition: opacity 0.35s ease;
+            background: #fafafa;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+          }
+
+          .preview-subtext {
+            margin-top: 10px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #1e293b;
+            background: #f8fafc;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            letter-spacing: 0.2px;
+            text-align: center;
+            width: 100%;
+            border: 1px solid #f0f0f0;
+          }
+
+          .header-right {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+          }
+
+          .btn-contact {
+            background: white;
+            color: #c8102e;
+            border: 2px solid white;
+            padding: 0.55rem 1.6rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+            text-decoration: none;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+          }
+
+          .btn-contact:hover {
+            background: #c8102e;
+            color: white;
+            border-color: white;
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(200, 16, 46, 0.25);
+          }
+
+          /* hamburger */
+          .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.8rem;
+            cursor: pointer;
+            padding: 0.2rem 0.4rem;
+            transition: transform 0.2s;
+          }
+          .menu-toggle:hover {
+            transform: scale(1.08);
+          }
+
+          /* mobile overlay */
+          .mobile-menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(200, 16, 46, 0.97);
+            backdrop-filter: blur(8px);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition:
+              opacity 0.35s ease,
+              visibility 0.35s ease;
+            padding: 2rem 1.5rem;
+            overflow-y: auto;
+            padding-top: 6rem;
+          }
+
+          .mobile-menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+          }
+
+          .mobile-menu-overlay .close-mobile {
+            position: absolute;
+            top: 24px;
+            right: 28px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2.4rem;
+            cursor: pointer;
+          }
+
+          .mobile-menu-overlay .mobile-nav-link {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 500;
+            text-decoration: none;
+            padding: 0.3rem 0.8rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+          }
+          .mobile-menu-overlay .mobile-nav-link:hover {
+            border-bottom-color: white;
+          }
+
+          /* mobile services accordion */
+          .mobile-accordion-wrap {
+            width: 100%;
+            max-width: 320px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+          }
+
+          .mobile-accordion-header {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 0.3rem 0.8rem;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.2s;
+          }
+          .mobile-accordion-header:hover {
+            border-bottom-color: white;
+          }
+          .mobile-accordion-header i.fa-chevron-down {
+            font-size: 0.9rem;
+            transition: transform 0.3s;
+          }
+          .mobile-accordion-header.open i.fa-chevron-down {
+            transform: rotate(180deg);
+          }
+
+          .mobile-accordion-body {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition:
+              max-height 0.4s ease,
+              opacity 0.3s ease,
+              margin 0.3s ease;
+            opacity: 0;
+            margin-top: 0;
+          }
+          .mobile-accordion-body.open {
+            max-height: 500px;
+            opacity: 1;
+            margin-top: 0.5rem;
+          }
+
+          .mobile-accordion-body .accordion-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            padding: 0.6rem 1.2rem;
+            text-align: center;
+            color: white;
+            font-weight: 500;
+            font-size: 1.1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition:
+              background 0.2s,
+              border-color 0.2s;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+          }
+          .mobile-accordion-body .accordion-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: rgba(255, 255, 255, 0.3);
+          }
+          .mobile-accordion-body .accordion-item i {
+            width: 24px;
+          }
+
+          /* social media row */
+          .mobile-social {
+            display: flex;
+            gap: 1.8rem;
+            margin-top: 0.8rem;
+            flex-wrap: wrap;
+            justify-content: center;
+          }
+          .mobile-social a {
+            color: white;
+            font-size: 1.8rem;
+            transition:
+              transform 0.2s,
+              opacity 0.2s;
+            opacity: 0.8;
+          }
+          .mobile-social a:hover {
+            transform: scale(1.15);
+            opacity: 1;
+          }
+
+          .mobile-contact-btn {
+            background: white;
+            color: #c8102e;
+            padding: 0.6rem 2.2rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 0.3rem;
+            transition:
+              transform 0.2s,
+              box-shadow 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+          }
+          .mobile-contact-btn:hover {
+            transform: scale(1.04);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+          }
+
+          @media (max-width: 820px) {
+            .nav-center,
+            .header-right {
+              display: none;
+            }
+            .menu-toggle {
+              display: block;
+            }
+            .red-header {
+              padding: 0 1rem;
+              height: 68px;
+            }
+            .logo-image {
+              height: 42px;
+            }
+            .company-name {
+              font-size: 1.1rem;
+            }
+            .service-dropdown {
+              display: none !important;
+            }
+          }
+
+          @media (min-width: 821px) {
+            .mobile-accordion-wrap {
+              display: none !important;
+            }
+            .mobile-social {
+              display: none !important;
+            }
+            .mobile-contact-btn {
+              display: none !important;
+            }
+          }
+
+          /* page content */
+          .page-content {
+            max-width: 1100px;
+            margin: 2.5rem auto;
+            padding: 0 2rem;
+            flex: 1;
+          }
+          .page-content h2 {
+            font-weight: 300;
+            color: #1e293b;
+            border-left: 6px solid #c8102e;
+            padding-left: 1rem;
+          }
+          .page-content p {
+            color: #334155;
+            line-height: 1.6;
+            margin-top: 0.6rem;
+          }
+          .demo-note {
+            background: white;
+            padding: 1.2rem 1.8rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            margin-top: 1.5rem;
+            border: 1px solid #e9edf2;
+          }
+          .demo-note i {
+            color: #c8102e;
+          }
+          .badge {
+            background: #c8102e10;
+            color: #c8102e;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+          }
+        </style>
+      </head>
+      <body>
+        <!-- RED HEADER -->
+        <header class="red-header">
+          <a href="index.html" style="text-decoration: none">
+            <div class="header-left">
+              <img
+                class="logo-image"
+                src="Photos/Logo -1-Photoroom.png"
+                alt="Logo"
+              />
+              <span class="company-name">Kailash Investment Co.</span>
+            </div>
+          </a>
+
+          <div class="nav-center">
+            <ul class="nav-links">
+              <li>
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+              </li>
+              <li>
+                <a href="about.html"
+                  ><i class="fas fa-chart-simple"></i> About</a
+                >
+              </li>
+              <li>
+                <a href="#">
+                  <i class="fa-brands fa-servicestack"></i>Services
+                  <i class="fas fa-chevron-down"></i>
+                </a>
+                <div class="service-dropdown">
+                  <ul class="dropdown-list" id="serviceList">
+                    <a
+                      href="Service1.html#tab-demat"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
+                        data-subtext="Open a Secure Demat Account to Invest in Stocks with Ease"
+                      >
+                        <i class="fas fa-landmark"></i> Demat Account
+                      </li>
+                    </a>
+                    <a
+                      href="Service1.html#tab-share"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1633158829875-e5316a358c6f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bXV0dWFsJTIwZnVuZHN8ZW58MHx8MHx8fDA%3D"
+                        data-subtext="Trade Stocks Confidently with Expert Broking Support"
+                      >
+                        <i class="fas fa-chart-line"></i> Sharing Broking
+                      </li>
+                    </a>
+                    <a
+                      href="Service1.html#tab-mf"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
+                        data-subtext="Build Long-Term Wealth through Professionally Managed Mutual Funds"
+                      >
+                        <i class="fas fa-coins"></i> Mutual Funds
+                      </li>
+                    </a>
+
+                    <a
+                      href="Service2.html#tab-insurance"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
+                        data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance"
+                      >
+                        <i class="fas fa-shield-alt"></i> Life Insurance
+                      </li>
+                    </a>
+                    <a
+                      href="Service2.html#tab-pms"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
+                        data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
+                      >
+                        <i class="fas fa-briefcase"></i> PMS & AIF
+                      </li>
+                    </a>
+                    <a
+                      href="Service2.html#tab-loan"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTJ8fGZpbmFuY2V8ZW58MHx8MHx8fDA%3D"
+                        data-subtext="Get Fast and Hassle-Free Loans Tailored to Your Financial Needs"
+                      >
+                        <i class="fas fa-hand-holding-usd"></i> Loan
+                      </li>
+                    </a>
+                  </ul>
+                  <div class="dropdown-preview">
+                    <img
+                      id="previewImage"
+                      src="https://images.unsplash.com/photo-1565373679107-344d38dbf734?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fG11dHVhbCUyMGZ1bmRzfGVufDB8fDB8fHww"
+                      alt="preview"
+                    />
+                    <span class="preview-subtext" id="previewSubtext"
+                      >Select a service</span
+                    >
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="FAQ.html"
+                  ><i class="fa-solid fa-circle-question"></i> FAQs</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="header-right">
+            <a href="Contact.html" class="btn-contact"
+              ><i class="fas fa-phone"></i> Contact Us</a
+            >
+          </div>
+
+          <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </header>
+
+        <!-- MOBILE OVERLAY -->
+        <div class="mobile-menu-overlay" id="mobileOverlay">
+          <button class="close-mobile" id="closeMobile">
+            <i class="fas fa-times"></i>
+          </button>
+
+          <!-- Home -->
+          <a href="index.html" class="mobile-nav-link"
+            ><i class="fas fa-home"></i> Home</a
+          >
+          <a href="about.html" class="mobile-nav-link"
+            ><i class="fas fa-chart-simple"></i> About</a
+          >
+
+          <!-- Services accordion (mobile) -->
+          <div class="mobile-accordion-wrap">
+            <div class="mobile-accordion-header" id="mobileAccordionHeader">
+              <i class="fas fa-concierge-bell"></i> Services
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="mobile-accordion-body" id="mobileAccordionBody">
+              <a
+                href="Service1.html"
+                style="text-decoration: none; color: inherit"
+              >
+                <div class="accordion-item" data-service="Demat Account">
+                  <i class="fas fa-landmark"></i> Demat Account
+                </div>
+              </a>
+              <a
+                href="Service1.html"
+                style="text-decoration: none; color: inherit"
+              >
+                <div class="accordion-item" data-service="Sharing Broking">
+                  <i class="fas fa-chart-line"></i> Sharing Broking
+                </div>
+              </a>
+              <a
+                href="Service1.html"
+                style="text-decoration: none; color: inherit"
+              >
+                <div class="accordion-item" data-service="Mutual Funds">
+                  <i class="fas fa-coins"></i> Mutual Funds
+                </div>
+              </a>
+              <a
+                href="Service2.html"
+                style="text-decoration: none; color: inherit"
+              >
+                <div class="accordion-item" data-service="Pms & AIF">
+                  <i class="fas fa-briefcase"></i> Pms & AIF
+                </div>
+              </a>
+              <a
+                href="Service2.html"
+                style="text-decoration: none; color: inherit"
+              >
+                <div class="accordion-item" data-service="Insurance">
+                  <i class="fas fa-shield-alt"></i> Insurance
+                </div>
+              </a>
+              <a
+                href="Service2.html"
+                style="text-decoration: none; color: inherit"
+              >
+                <div class="accordion-item" data-service="Loan">
+                  <i class="fas fa-hand-holding-usd"></i> Loan
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <a href="FAQ.html" class="mobile-nav-link"
+            ><i class="fas fa-sack-dollar"></i> FAQ</a
+          >
+
+          <!-- Contact Us (mobile) -->
+          <a href="Contact.html" class="mobile-contact-btn"
+            ><i class="fas fa-phone-alt"></i> Contact Us</a
+          >
+
+          <!-- Social Media -->
+          <div class="mobile-social">
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <script>
+          (function () {
+            // ---------- DESKTOP DROPDOWN preview ----------
+            const listItems = document.querySelectorAll("#serviceList li");
+            const previewImg = document.getElementById("previewImage");
+            const previewSubtext = document.getElementById("previewSubtext");
+
+            if (previewImg && previewSubtext && listItems.length) {
+              const first = listItems[0];
+              if (first) {
+                const firstImg = first.getAttribute("data-image");
+                const firstText = first.getAttribute("data-subtext");
+                if (firstImg) previewImg.src = firstImg;
+                if (firstText) previewSubtext.textContent = firstText;
+              }
+              listItems.forEach((item) => {
+                item.addEventListener("mouseenter", function () {
+                  const imgUrl = this.getAttribute("data-image");
+                  const sub = this.getAttribute("data-subtext");
+                  if (imgUrl) {
+                    previewImg.style.opacity = "0.6";
+                    previewImg.src = imgUrl;
+                    previewImg.onload = () => {
+                      previewImg.style.opacity = "1";
+                    };
+                  }
+                  if (sub) previewSubtext.textContent = sub;
+                });
+              });
+              const dropdown = document.querySelector(".service-dropdown");
+              if (dropdown) {
+                dropdown.addEventListener("mouseleave", function () {
+                  const firstItem = listItems[0];
+                  if (firstItem) {
+                    const img = firstItem.getAttribute("data-image");
+                    const txt = firstItem.getAttribute("data-subtext");
+                    if (img) {
+                      previewImg.style.opacity = "0.6";
+                      previewImg.src = img;
+                      previewImg.onload = () => {
+                        previewImg.style.opacity = "1";
+                      };
+                    }
+                    if (txt) previewSubtext.textContent = txt;
+                  }
+                });
+              }
+            }
+
+            // ---------- MOBILE OVERLAY ----------
+            const menuToggle = document.getElementById("menuToggle");
+            const mobileOverlay = document.getElementById("mobileOverlay");
+            const closeMobile = document.getElementById("closeMobile");
+
+            function openMobile() {
+              mobileOverlay.classList.add("active");
+              document.body.style.overflow = "hidden";
+            }
+            function closeMobileFn() {
+              mobileOverlay.classList.remove("active");
+              document.body.style.overflow = "";
+              // also close accordion body if open
+              const body = document.getElementById("mobileAccordionBody");
+              const header = document.getElementById("mobileAccordionHeader");
+              if (body && body.classList.contains("open")) {
+                body.classList.remove("open");
+                header.classList.remove("open");
+              }
+            }
+
+            if (menuToggle && mobileOverlay) {
+              menuToggle.addEventListener("click", openMobile);
+              if (closeMobile)
+                closeMobile.addEventListener("click", closeMobileFn);
+              mobileOverlay.addEventListener("click", function (e) {
+                if (e.target === mobileOverlay) closeMobileFn();
+              });
+              document.addEventListener("keydown", function (e) {
+                if (
+                  e.key === "Escape" &&
+                  mobileOverlay.classList.contains("active")
+                )
+                  closeMobileFn();
+              });
+            }
+
+            // ---------- MOBILE ACCORDION (Services) ----------
+            const accordionHeader = document.getElementById(
+              "mobileAccordionHeader",
+            );
+            const accordionBody = document.getElementById(
+              "mobileAccordionBody",
+            );
+
+            if (accordionHeader && accordionBody) {
+              accordionHeader.addEventListener("click", function (e) {
+                e.stopPropagation();
+                const isOpen = accordionBody.classList.contains("open");
+                if (isOpen) {
+                  accordionBody.classList.remove("open");
+                  accordionHeader.classList.remove("open");
+                } else {
+                  accordionBody.classList.add("open");
+                  accordionHeader.classList.add("open");
+                }
+              });
+            }
+
+            // close overlay when clicking any accordion item (optional)
+            document
+              .querySelectorAll(".mobile-accordion-body .accordion-item")
+              .forEach((el) => {
+                el.addEventListener("click", function () {
+                  if (mobileOverlay.classList.contains("active")) {
+                    setTimeout(closeMobileFn, 150);
+                  }
+                });
+              });
+
+            // also close overlay when clicking any mobile nav link (except accordion header)
+            document
+              .querySelectorAll(
+                ".mobile-nav-link, .mobile-contact-btn, .mobile-social a",
+              )
+              .forEach((el) => {
+                el.addEventListener("click", function (e) {
+                  if (mobileOverlay.classList.contains("active")) {
+                    setTimeout(closeMobileFn, 120);
+                  }
+                });
+              });
+          })();
+        </script>
+      </body>
+    </html>
+  </body>
+</html>
+<!-- ----page header--- -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ----- reset & base ----- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .body-toper {
+        font-family: "Sora", sans-serif;
+        background: #f0f4fa;
+        /* min-height: 100vh; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        overflow: hidden;
+      }
+
+      /* ----- FULL WIDTH PAGE HEADER (no card, no max-width) ----- */
+      .page-header {
+        width: 100vw; /* full viewport width */
+        min-height: 310px;
+        height: auto;
+        /* background image – replace with your own */
+        background-image: url("https://images.unsplash.com/photo-1433259651738-0e74537aa8b5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTV8fHJlZHxlbnwwfDB8MHx8fDA%3D");
+        background-size: cover;
+        background-position: center 30%;
+        background-repeat: no-repeat;
+        position: relative;
+        isolation: isolate;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5.5rem 2rem;
+        /* no border-radius, no box-shadow – full width, no card */
+      }
+
+      /* dark overlay for readability (full width) */
+      .page-header::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(0, 20, 40, 0.55) 0%,
+          rgba(0, 10, 25, 0.7) 100%
+        );
+        z-index: 0;
+        backdrop-filter: blur(1px);
+      }
+
+      /* content wrapper – sits above overlay */
+      .header-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        max-width: 820px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0.25rem 0;
+      }
+
+      /* tagline / badge */
+      .tagline-badge {
+        display: inline-block;
+        background: rgba(255, 215, 100, 0.15);
+        backdrop-filter: blur(4px);
+        border: 1px solid rgba(255, 215, 100, 0.25);
+        padding: 0.3rem 1.2rem;
+        border-radius: 60px;
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: #ffe9b6;
+        margin-bottom: 1rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      /* main heading – "Finance with Ajay" */
+      .main-headline {
+        font-size: clamp(2.4rem, 8vw, 3.2rem);
+        font-weight: 550;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        color: white;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        margin-bottom: 0.5rem;
+      }
+      .main-headline span {
+        background: linear-gradient(135deg, #fbd26a, #f8b84a);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        text-shadow: 0 2px 12px rgba(251, 210, 106, 0.25);
+      }
+
+      /* sub-text – proud to be part of India’s growth story */
+      .sub-text {
+        font-size: clamp(1rem, 2.2vw, 16px);
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.92);
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+        letter-spacing: 0.3px;
+        max-width: 550px;
+        margin: 0 auto;
+        padding: 0.25rem 1.2rem;
+        background: rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(2px);
+        border-radius: 40px;
+        display: inline-block;
+      }
+
+      .sub-text i {
+        font-style: normal;
+        display: inline-block;
+      }
+      .sub-text i::after {
+        content: " 🇮🇳";
+        margin-left: 4px;
+        font-size: 0.9em;
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+      }
+
+      /* decorative divider – short height keeps it minimal */
+      .divider-line {
+        width: 60px;
+        height: 3px;
+        background: linear-gradient(90deg, #f8b84a, #fbd26a);
+        margin: 0.5rem auto 0.75rem auto;
+        border-radius: 6px;
+        opacity: 0.7;
+      }
+
+      /* ----- responsive fine-tune (full width, no card) ----- */
+      @media (max-width: 640px) {
+        .page-header {
+          min-height: 220px;
+          padding: 1.8rem 1rem;
+        }
+        .tagline-badge {
+          font-size: 0.6rem;
+          padding: 0.2rem 0.9rem;
+          margin-bottom: 0.5rem;
+        }
+        .main-headline {
+          font-size: clamp(1.8rem, 10vw, 2.8rem);
+        }
+        .sub-text {
+          font-size: clamp(0.8rem, 2.5vw, 1.1rem);
+          padding: 0.15rem 1rem;
+          background: rgba(0, 0, 0, 0.15);
+        }
+        .divider-line {
+          width: 40px;
+          height: 2px;
+          margin: 0.3rem auto 0.5rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .page-header {
+          min-height: 180px;
+          padding: 1.2rem 0.8rem;
+        }
+        .sub-text {
+          background: rgba(0, 0, 0, 0.2);
+          backdrop-filter: blur(2px);
+          padding: 0.2rem 0.8rem;
+          border-radius: 30px;
+        }
+      }
+
+      /* extra small height */
+      @media (max-height: 500px) {
+        .page-header {
+          min-height: 300px;
+          padding: 1rem 1.5rem;
+        }
+        .main-headline {
+          font-size: clamp(1.5rem, 6vw, 2.2rem);
+        }
+        .sub-text {
+          font-size: clamp(0.7rem, 2vw, 1rem);
+        }
+        .tagline-badge {
+          display: none;
+        }
+        .divider-line {
+          margin: 0.1rem auto 0.3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ===== FULL WIDTH PAGE HEADER (no card, no border-radius, no shadow) ===== -->
+    <div class="body-toper">
+      <header class="page-header" role="banner" aria-label="#">
+        <div class="header-content">
+          <!-- small badge -->
+          <div class="tagline-badge">Let's Connect</div>
+
+          <!-- main headline -->
+          <h1 class="main-headline">We're Here to Help</h1>
+
+          <!-- subtle divider -->
+          <div class="divider-line" aria-hidden="true"></div>
+
+          <!-- tagline -->
+          <p class="sub-text">
+            Whether you're planning investments, protecting your future, or
+            seeking financial guidance, our team is ready to assist you.
+          </p>
+        </div>
+      </header>
+    </div>
+  </body>
+</html>
+
+<!-- -----address---- -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>Kailash Investment Co. | Contact</title>
+    <!-- Google Fonts: clean sans -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 (Free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .body-contact-adress {
+        background: #ffffff;
+        font-family: "Inter", "Sora", sans-serif;
+        color: #1a1a1a;
+        line-height: 1.5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* min-height: 100vh; */
+        padding: 2rem 6px;
+      }
+
+      /* ----- MAIN CONTACT SECTION: WHITE BACKGROUND, RED & WHITE ACCENTS ----- */
+      .contact-section {
+        background: #ffffff;
+        padding: 2.8rem 1.5rem 3rem;
+        width: 100%;
+        max-width: 1300px;
+        border-radius: 36px;
+        box-shadow: 0 12px 40px rgba(180, 0, 0, 0.04);
+      }
+
+      .info-grid {
+        max-width: 1250px;
+        margin: 0 auto 2rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 1.8rem;
+      }
+
+      /* clean white cards with RED accents */
+      .contact-card {
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 1.8rem 1.2rem 1.5rem;
+        flex: 1;
+        min-width: 210px;
+        max-width: 250px;
+        transition: all 0.25s ease;
+        border: 1px solid #f0e0e0;
+        box-shadow:
+          0 6px 18px rgba(160, 20, 20, 0.04),
+          0 2px 6px rgba(0, 0, 0, 0.02);
+        text-align: center;
+        background: #fefcfc;
+      }
+
+      .contact-card:hover {
+        transform: translateY(-6px);
+        border-color: #d9a0a0;
+        box-shadow:
+          0 20px 30px -12px rgba(180, 30, 30, 0.14),
+          0 0 0 1px rgba(200, 50, 50, 0.08);
+        background: #ffffff;
+      }
+
+      .card-icon {
+        font-size: 2rem;
+        color: #b81b1b;
+        margin-bottom: 0.5rem;
+        display: inline-block;
+        transition:
+          color 0.2s,
+          background 0.2s;
+        background: #fce8e8;
+        padding: 0.4rem 0.7rem;
+        border-radius: 40px;
+        line-height: 1;
+      }
+
+      .contact-card:hover .card-icon {
+        color: #a00f0f;
+        background: #fad6d6;
+      }
+
+      .card-label {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+        font-weight: 700;
+        color: #b13a3a;
+        margin-bottom: 0.4rem;
+        margin-top: 0.1rem;
+      }
+
+      .card-value {
+        font-size: 15px;
+        font-weight: 600;
+        color: #1f1a1a;
+        line-height: 1.5;
+        word-break: break-word;
+      }
+
+      .card-value a {
+        text-decoration: none;
+        color: #1f1a1a;
+        font-weight: 600;
+        transition: color 0.2s;
+      }
+
+      .card-value a:hover {
+        color: #b81b1b;
+      }
+
+      .card-sub {
+        font-size: 0.7rem;
+        color: #9f4b4b;
+        letter-spacing: 0.3px;
+        margin-top: 0.4rem;
+        border-top: 1px dashed #ebd0d0;
+        padding-top: 0.6rem;
+        font-weight: 500;
+      }
+
+      .address-detail {
+        font-size: 15px;
+        font-weight: 500;
+        color: #1f1a1a;
+        line-height: 1.6;
+      }
+
+      .address-detail i {
+        color: #b81b1b;
+        margin-right: 4px;
+        width: 1.1rem;
+      }
+
+      .card-divider-red {
+        width: 28px;
+        height: 2px;
+        background: #d98c8c;
+        margin: 0.6rem auto 0.5rem;
+        border-radius: 10px;
+        opacity: 0.6;
+      }
+
+      .map-link {
+        font-size: 0.75rem;
+        display: inline-block;
+        margin-top: 0.2rem;
+        color: #b81b1b;
+        font-weight: 600;
+        text-decoration: none;
+        border-bottom: 1px dotted #d98c8c;
+      }
+
+      .map-link i {
+        margin-right: 6px;
+        color: #b81b1b;
+      }
+
+      /* ----- MAP CARD (embedded) ----- */
+      .map-card {
+        background: #ffffff;
+        border-radius: 28px;
+        padding: 1.2rem 1rem 1rem;
+        border: 1px solid #f0e0e0;
+        box-shadow:
+          0 6px 18px rgba(160, 20, 20, 0.04),
+          0 2px 6px rgba(0, 0, 0, 0.02);
+        max-width: 650px;
+        margin: 0 auto;
+        transition: border 0.2s;
+      }
+
+      .map-card:hover {
+        border-color: #d9a0a0;
+      }
+
+      .map-card iframe {
+        width: 100%;
+        height: 280px;
+        border-radius: 20px;
+        border: 0;
+        display: block;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      }
+
+      .map-label {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-weight: 600;
+        color: #b81b1b;
+        font-size: 0.85rem;
+        letter-spacing: 0.3px;
+        margin-bottom: 0.6rem;
+      }
+
+      .map-label i {
+        font-size: 1.2rem;
+        color: #b81b1b;
+      }
+
+      .map-label span {
+        background: #fce8e8;
+        padding: 0.2rem 1rem;
+        border-radius: 40px;
+        font-weight: 600;
+        color: #8a2a2a;
+      }
+
+      /* phone group inside card */
+      .phone-group {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        align-items: center;
+      }
+      .phone-group a {
+        font-weight: 500;
+        font-size: 0.9rem;
+        letter-spacing: 0.2px;
+      }
+      .phone-group i {
+        color: #b81b1b;
+        width: 1.2rem;
+      }
+
+      /* Responsive */
+      @media (max-width: 780px) {
+        .contact-card {
+          min-width: 170px;
+          max-width: 200px;
+          padding: 1.2rem 0.8rem;
+        }
+        .card-value {
+          font-size: 0.8rem;
+        }
+        .address-detail {
+          font-size: 16px;
+        }
+        .map-card iframe {
+          height: 200px;
+        }
+      }
+
+      @media (max-width: 620px) {
+        .info-grid {
+          gap: 1.2rem;
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        }
+        .contact-card {
+          min-width: 150px;
+          max-width: 180px;
+        }
+      }
+
+      @media (max-width: 540px) {
+        .contact-card {
+          flex-basis: calc(50% - 0.8rem);
+          max-width: none;
+          min-width: 140px;
+        }
+        .contact-section {
+          padding: 1.8rem 0.8rem;
+        }
+        .map-card iframe {
+          height: 180px;
+        }
+      }
+
+      .footer-note {
+        text-align: center;
+        font-size: 0.7rem;
+        color: #8f5a5a;
+        letter-spacing: 0.5px;
+        margin-top: 1.8rem;
+        font-weight: 500;
+      }
+
+      .footer-note i {
+        color: #b81b1b;
+        margin: 0 4px;
+      }
+
+      .closed-badge {
+        background: #fce8e8;
+        border-radius: 30px;
+        padding: 0.1rem 0.7rem;
+        font-weight: 600;
+        color: #b81b1b;
+        font-size: 0.65rem;
+        display: inline-block;
+        letter-spacing: 0.3px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="body-contact-adress">
+      <section class="contact-section">
+        <!-- CONTACT CARDS : white bg, red accents, content updated -->
+        <div class="info-grid">
+          <!-- Office Address: Kailash Chambers, Batala (full address) -->
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-location-dot"></i></div>
+            <div class="card-label">Office Address</div>
+            <div class="card-value address-detail">
+              <i class="fas fa-building"></i> Kailash Chamber,<br />
+              Railway Rd, Ward No.3,<br />
+              Batala, Punjab 143505
+            </div>
+            <div class="card-divider-red"></div>
+            <div class="card-sub">
+              <i class="fas fa-map-pin" style="margin-right: 4px"></i>
+              <span style="font-weight: 600; color: #b81b1b"> landmark</span>
+              near Railway Station
+            </div>
+          </div>
+
+          <!-- Phone & Email: show all 3 numbers + email -->
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-phone"></i></div>
+            <div class="card-label">Phone &amp; Email</div>
+            <div class="card-value" style="font-weight: 500">
+              <div class="phone-group">
+                <a href="tel:+919814054501"
+                  ><i class="fas fa-phone" style="color: #b81b1b"></i> 98140
+                  54501</a
+                >
+                <a href="tel:+919814974501"
+                  ><i class="fas fa-phone" style="color: #b81b1b"></i> 98149
+                  74501</a
+                >
+                <a href="tel:+919814305800"
+                  ><i class="fas fa-phone" style="color: #b81b1b"></i> 98143
+                  05800</a
+                >
+              </div>
+              <a
+                href="mailto:kicbatala@yahoo.co.in"
+                style="
+                  font-size: 0.8rem;
+                  font-weight: 500;
+                  display: inline-block;
+                  margin-top: 6px;
+                "
+              >
+                <i
+                  class="fas fa-envelope"
+                  style="color: #b81b1b; margin-right: 4px"
+                ></i>
+                kicbatala@yahoo.co.in
+              </a>
+            </div>
+            <div class="card-divider-red"></div>
+            <div class="card-sub">
+              <i class="fas fa-reply-all" style="margin-right: 4px"></i>
+              response within 24 hrs
+            </div>
+          </div>
+
+          <!-- Office Hours: Mon–Fri 9–6, Sat/Sun closed -->
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-clock"></i></div>
+            <div class="card-label">Office Hours</div>
+            <div class="card-value" style="font-weight: 500; font-size: 0.9rem">
+              <div
+                style="
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 6px;
+                  flex-wrap: wrap;
+                "
+              >
+                <span
+                  ><i class="fas fa-calendar-day" style="color: #b81b1b"></i>
+                  Mon–Fri</span
+                >
+                <span style="font-weight: 700; color: #b81b1b"
+                  >9:00 AM – 6:00 PM</span
+                >
+              </div>
+              <div
+                style="
+                  margin-top: 8px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 8px;
+                  flex-wrap: wrap;
+                "
+              >
+                <span
+                  ><i
+                    class="fas fa-calendar-weekend"
+                    style="color: #b81b1b"
+                  ></i>
+                  Sat &amp; Sun -
+                </span>
+                <span class="closed-badge"
+                  ><i class="fas fa-times-circle"></i>Closed</span
+                >
+              </div>
+            </div>
+            <div class="card-divider-red"></div>
+            <div class="card-sub">
+              <i class="fas fa-clock" style="margin-right: 4px"></i>
+              <span style="font-weight: 600; color: #b81b1b"
+                >we value your time</span
+              >
+            </div>
+          </div>
+
+          <!-- extra card: quick location map link -->
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-map"></i></div>
+            <div class="card-label">Find Us</div>
+            <div
+              class="card-value"
+              style="font-weight: 500; font-size: 0.85rem"
+            >
+              <i
+                class="fas fa-location-dot"
+                style="color: #b81b1b; margin-right: 4px"
+              ></i>
+              Kailash Chamber,<br />
+              Railway Rd, Batala
+            </div>
+            <div class="card-divider-red"></div>
+            <div class="card-sub">
+              <a
+                href="https://maps.app.goo.gl/a4Ub4nPAhTmqQcW9A"
+                target="_blank"
+                class="map-link"
+              >
+                <i class="fas fa-map-pin"></i> Open in Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
+
+<!-- -----all----- -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash · Finance Consulting</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", "Nunito", "Segoe UI", system-ui, sans-serif;
+      }
+
+      .body-contact {
+        background: #fafafc;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 2rem 1.5rem;
+        margin: 0;
+      }
+
+      /* ----- main card (wider, white/red) ----- */
+      .con-card {
+        max-width: 1350px;
+        width: 100%;
+        background: #ffffff;
+        border-radius: 48px;
+        display: grid;
+        grid-template-columns: 1.2fr 1.4fr;
+        overflow: hidden;
+        border: 1px solid rgba(200, 40, 40, 0.08);
+        box-shadow: 0 20px 50px -15px rgba(140, 20, 20, 0.08);
+        transition: box-shadow 0.3s;
+      }
+
+      /* ----- left image side (red overlay) ----- */
+      .con-image-side {
+        background-image:
+          linear-gradient(rgba(100, 20, 20, 0.65), rgba(60, 10, 10, 0.8)),
+          url("https://financewithajay.co/wp-content/uploads/2026/07/SIP.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2.8rem 2rem;
+        position: relative;
+        min-height: 400px;
+        overflow: hidden;
+      }
+      .con-image-side::after {
+        content: "";
+        position: absolute;
+        top: -40%;
+        right: -20%;
+        width: 280px;
+        height: 280px;
+        background: rgba(220, 80, 80, 0.06);
+        border-radius: 50%;
+        pointer-events: none;
+      }
+      .con-illustration {
+        max-width: 100%;
+        text-align: center;
+        color: rgba(255, 255, 255, 0.92);
+        position: relative;
+        z-index: 1;
+      }
+      .con-illustration i {
+        font-size: 5.5rem;
+        color: #f0b3b3;
+        margin-bottom: 1.2rem;
+        display: block;
+        opacity: 0.95;
+        filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.25));
+        animation: conFloat 3s ease-in-out infinite;
+      }
+      @keyframes conFloat {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+      .con-illustration h2 {
+        font-weight: 400;
+        font-size: 2.2rem;
+        letter-spacing: -0.02em;
+        color: white;
+        line-height: 1.2;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+      }
+      .con-illustration h2 strong {
+        font-weight: 700;
+        color: #fad6d6;
+      }
+      .con-illustration p {
+        color: #f0d6d6;
+        margin-top: 0.5rem;
+        font-size: 1rem;
+        opacity: 0.9;
+        letter-spacing: 0.3px;
+      }
+      .con-badge {
+        position: absolute;
+        bottom: 30px;
+        left: 30px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(6px);
+        padding: 0.4rem 1.4rem;
+        border-radius: 60px;
+        color: #f0d6d6;
+        font-size: 0.75rem;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        letter-spacing: 0.5px;
+        z-index: 1;
+      }
+      .con-badge i {
+        color: #f0b3b3;
+        margin-right: 6px;
+      }
+
+      /* ----- right form side (white/red) ----- */
+      .con-form-side {
+        padding: 2.8rem 2.5rem;
+        background: #fefcfc;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+      .con-form-side::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #c00000, #b30000, #c00000);
+        background-size: 200% 100%;
+        animation: conGradient 3s ease infinite;
+      }
+      @keyframes conGradient {
+        0%,
+        100% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+      }
+      .con-form-side h3 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #1f1414;
+        margin-bottom: 0.2rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .con-form-side h3 i {
+        color: #c00000;
+        font-size: 1.6rem;
+        background: #fce8e8;
+        padding: 8px;
+        border-radius: 12px;
+      }
+      .con-sub {
+        color: #6a3a3a;
+        margin-bottom: 2rem;
+        border-left: 4px solid #c00000;
+        padding-left: 1rem;
+        font-weight: 400;
+        font-size: 0.95rem;
+        background: #fdf3f3;
+        padding: 0.6rem 1rem;
+        border-radius: 0 8px 8px 0;
+      }
+
+      .con-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        margin-bottom: 1.2rem;
+      }
+      .con-group label {
+        font-weight: 600;
+        font-size: 17px;
+        color: #2a1a1a;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        letter-spacing: 0.3px;
+      }
+      .con-group label i {
+        color: #c00000;
+        width: 20px;
+        font-size: 0.95rem;
+      }
+      .con-group input,
+      .con-group select {
+        padding: 13px 20px;
+        border: 2px solid #f0e0e0;
+        border-radius: 60px;
+        font-size: 0.95rem;
+        background: white;
+        transition: 0.25s ease;
+        outline: none;
+        width: 92%;
+        font-weight: 500;
+        color: #1f1414;
+      }
+      .con-group input::placeholder {
+        color: #b08a8a;
+        font-weight: 400;
+      }
+      .con-group input:focus,
+      .con-group select:focus {
+        border-color: #c00000;
+        box-shadow: 0 0 0 5px rgba(192, 0, 0, 0.1);
+        background: #ffffff;
+      }
+      .con-group select {
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23c00000' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 18px center;
+        padding-right: 44px;
+        cursor: pointer;
+        width: 99%;
+      }
+
+      /* ---------- NEW RED GRADIENT BUTTON ---------- */
+      .con-btn-submit {
+        background: linear-gradient(135deg, #c00000 0%, #b30000 100%);
+        border: none;
+        padding: 16px 28px;
+        border-radius: 60px;
+        color: white;
+        font-weight: 700;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 0.8rem;
+        box-shadow: 0 8px 24px rgba(192, 0, 0, 0.3);
+        width: 100%;
+        letter-spacing: 0.5px;
+        position: relative;
+        overflow: hidden;
+      }
+      .con-btn-submit::after {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(
+          circle,
+          rgba(255, 255, 255, 0.1) 0%,
+          transparent 60%
+        );
+        opacity: 0;
+        transition: 0.5s;
+      }
+      .con-btn-submit:hover::after {
+        opacity: 1;
+      }
+      .con-btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(192, 0, 0, 0.4);
+      }
+      .con-btn-submit:active {
+        transform: scale(0.98);
+      }
+      .con-btn-submit i {
+        font-size: 1.1rem;
+      }
+      .con-btn-submit.con-loading {
+        opacity: 0.75;
+        pointer-events: none;
+      }
+
+      .con-toast {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: #2a1a1a;
+        color: white;
+        padding: 18px 28px;
+        border-radius: 16px;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+        z-index: 9999;
+        transform: translateY(100px);
+        opacity: 0;
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        max-width: 440px;
+        font-weight: 500;
+        font-size: 0.95rem;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .con-toast.con-show {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      .con-toast.con-success {
+        background: linear-gradient(135deg, #1a5a3a, #0d7a4a);
+      }
+      .con-toast.con-error {
+        background: linear-gradient(135deg, #7a1a1a, #a52828);
+      }
+      .con-toast i {
+        font-size: 1.4rem;
+      }
+
+      /* responsive */
+      @media (max-width: 900px) {
+        .body-contact {
+          padding: 1rem 0.8rem;
+        }
+        .con-card {
+          grid-template-columns: 1fr;
+          border-radius: 32px;
+        }
+        .con-image-side {
+          min-height: 200px;
+          padding: 2rem 1.5rem;
+        }
+        .con-illustration i {
+          font-size: 3.5rem;
+        }
+        .con-illustration h2 {
+          font-size: 1.6rem;
+        }
+        .con-form-side {
+          padding: 1.8rem 1.5rem;
+        }
+        .con-group input,
+        .con-group select {
+          padding: 11px 16px;
+          font-size: 0.9rem;
+          width: 100%;
+        }
+        .con-btn-submit {
+          padding: 14px 20px;
+          font-size: 0.9rem;
+        }
+        .con-toast {
+          bottom: 20px;
+          right: 20px;
+          left: 20px;
+          max-width: none;
+          padding: 14px 20px;
+          font-size: 0.9rem;
+        }
+      }
+      @media (max-width: 500px) {
+        .con-form-side {
+          padding: 1.2rem 1rem;
+        }
+        .con-form-side h3 {
+          font-size: 1.4rem;
+        }
+        .con-group label {
+          font-size: 15px;
+        }
+        .con-sub {
+          font-size: 0.85rem;
+        }
+        .con-btn-submit {
+          font-size: 0.85rem;
+          padding: 12px 16px;
+        }
+        .con-illustration h2 {
+          font-size: 1.3rem;
+        }
+        .con-illustration i {
+          font-size: 2.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="body-contact">
+      <div class="con-card">
+        <!-- left side: image -->
+        <div class="con-image-side">
+          <div class="con-illustration">
+            <i class="fas fa-chart-pie"></i>
+            <h2>Invest &amp; <strong>Protect</strong></h2>
+            <p>Demat · Broking · Mutual Funds · Life Insurance · PMS · Loans</p>
+          </div>
+          <div class="con-badge">
+            <i class="fas fa-shield-alt"></i> Trusted since 1995
+          </div>
+        </div>
+
+        <!-- right side: contact form (no popup) -->
+        <div class="con-form-side">
+          <h3><i class="fas fa-handshake"></i> Get in touch</h3>
+          <div class="con-sub">
+            <i
+              class="fas fa-arrow-right"
+              style="margin-right: 8px; color: #c00000"
+            ></i>
+            Fill in your details &amp; choose a service
+          </div>
+          <form id="conMainForm" novalidate>
+            <div class="con-group">
+              <label><i class="fas fa-user"></i> Full name</label>
+              <input
+                type="text"
+                id="conFullName"
+                placeholder="e.g. Ananya Sharma"
+                required
+              />
+            </div>
+            <div class="con-group">
+              <label><i class="fas fa-envelope"></i> Email address</label>
+              <input
+                type="email"
+                id="conEmail"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+            <div class="con-group">
+              <label><i class="fas fa-phone-alt"></i> Phone number</label>
+              <input
+                type="tel"
+                id="conPhone"
+                placeholder="+91 98765 43210"
+                required
+              />
+            </div>
+            <div class="con-group">
+              <label
+                ><i class="fas fa-briefcase"></i> Service of interest</label
+              >
+              <select id="conServiceSelect">
+                <option value="">— Please select —</option>
+                <option value="demat">Demat Accounts</option>
+                <option value="broking">Share Broking</option>
+                <option value="mutual">Mutual Funds</option>
+                <option value="insurance">Insurance</option>
+                <option value="pms">PMS &amp; AIF</option>
+                <option value="loan">Loan</option>
+              </select>
+            </div>
+            <button type="submit" class="con-btn-submit" id="conSubmitBtn">
+              <i class="fas fa-paper-plane"></i> Send inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toast -->
+    <div class="con-toast" id="conToast"></div>
+
+    <script>
+      (function () {
+        // --- NEW SCRIPT WILL BE ADDED HERE (kept minimal, ready for extension) ---
+        // For now, standard submission with toast, using the new red gradient button.
+        const WEBHOOK_URL =
+          "https://script.google.com/macros/s/AKfycbzxKuGpWIDhYs4fJHzEQYv4lR4m4Bp545LyaMl0f8gpDOH5I5g3_Z7jLaQxpC9LwkGY/exec";
+
+        const form = document.getElementById("conMainForm");
+        const fullName = document.getElementById("conFullName");
+        const email = document.getElementById("conEmail");
+        const phone = document.getElementById("conPhone");
+        const serviceSelect = document.getElementById("conServiceSelect");
+        const submitBtn = document.getElementById("conSubmitBtn");
+        const toast = document.getElementById("conToast");
+
+        let toastTimeout = null;
+
+        function showToast(message, type = "success") {
+          if (toastTimeout) {
+            clearTimeout(toastTimeout);
+            toast.classList.remove("con-show");
+          }
+          toast.innerHTML = `<i class="fas ${type === "success" ? "fa-check-circle" : "fa-exclamation-circle"}"></i> ${message}`;
+          toast.className = `con-toast ${type === "success" ? "con-success" : "con-error"}`;
+          void toast.offsetWidth;
+          toast.classList.add("con-show");
+          toastTimeout = setTimeout(() => {
+            toast.classList.remove("con-show");
+            toastTimeout = null;
+          }, 4500);
+        }
+
+        async function submitToWebhook(payload) {
+          try {
+            await fetch(WEBHOOK_URL, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            return { success: true };
+          } catch (error) {
+            console.error("Webhook error:", error);
+            return { success: false, error: error.message };
+          }
+        }
+
+        form.addEventListener("submit", async function (e) {
+          e.preventDefault();
+
+          const name = fullName.value.trim();
+          const emailVal = email.value.trim();
+          const phoneVal = phone.value.trim();
+          const service = serviceSelect.value;
+
+          if (!name || !emailVal || !phoneVal) {
+            showToast("Please fill in name, email and phone.", "error");
+            return;
+          }
+          if (!service) {
+            showToast("Please select a service.", "error");
+            return;
+          }
+
+          const serviceLabels = {
+            demat: "Demat Accounts",
+            broking: "Share Broking",
+            mutual: "Mutual Funds",
+            insurance: "Insurance",
+            pms: "PMS & AIF",
+            loan: "Loan",
+          };
+
+          const payload = {
+            name: name,
+            email: emailVal,
+            phone: phoneVal,
+            service: service,
+            serviceLabel: serviceLabels[service] || service,
+            timestamp: new Date().toISOString(),
+          };
+
+          submitBtn.classList.add("con-loading");
+          submitBtn.innerHTML =
+            '<i class="fas fa-spinner fa-spin"></i> Sending...';
+          submitBtn.disabled = true;
+
+          try {
+            const result = await submitToWebhook(payload);
+            if (result.success) {
+              showToast(
+                "✅ Inquiry sent! Our team will reach out within 24 hrs.",
+                "success",
+              );
+              form.reset();
+            } else {
+              showToast("❌ Failed to send. Please try again.", "error");
+              console.error("Submission error:", result.error);
+            }
+          } catch (error) {
+            showToast("❌ Network error. Check your connection.", "error");
+            console.error("Submission error:", error);
+          } finally {
+            submitBtn.classList.remove("con-loading");
+            submitBtn.innerHTML =
+              '<i class="fas fa-paper-plane"></i> Send inquiry';
+            submitBtn.disabled = false;
+          }
+        });
+
+        console.log(
+          "✅ Kailash · Finance consulting (red gradient #c00000 → #b30000)",
+        );
+        console.log("📡 Webhook URL:", WEBHOOK_URL);
+        console.log("✅ New script can be added here (placeholder ready)");
+      })();
+    </script>
+  </body>
+</html>
+
+<!-- ------cta----- -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment · Premium Horizontal Card</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .body-cta {
+        background: #ffffff;
+        /* min-height: 100vh; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        font-family: "Sora", sans-serif;
+      }
+
+      /* HORIZONTAL CARD – premium black/red aesthetic */
+      .cta-card {
+        position: relative;
+        width: 100%;
+        max-width: 1250px;
+        min-height: 200px;
+        border-radius: 32px;
+        overflow: hidden;
+        box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        transition: all 0.3s ease;
+
+        /* Black & red dark overlay with bg image */
+        background:
+          linear-gradient(
+            145deg,
+            rgba(0, 0, 0, 0.85) 0%,
+            rgba(30, 0, 0, 0.8) 50%,
+            rgba(0, 0, 0, 0.9) 100%
+          ),
+          url("https://images.unsplash.com/photo-1776161560536-5b43c1d6f972?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVkJTIwZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D");
+        background-size: cover;
+        background-position: center;
+        background-blend-mode: overlay, normal;
+      }
+
+      /* Extra red tint overlay */
+      .cta-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 20% 30%, rgb(58 0 0 / 48%), #0000007a 70%),
+          radial-gradient(circle at 80% 70%, rgb(180 0 0 / 13%), #000000 60%);
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      /* Soft glow orbs */
+      .cta-card::after {
+        content: "";
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        background: #cc0000;
+        border-radius: 50%;
+        right: -120px;
+        top: -120px;
+        filter: blur(100px);
+        opacity: 0.15;
+        z-index: 0;
+      }
+
+      .glow-bottom {
+        position: absolute;
+        width: 200px;
+        height: 200px;
+        background: #aa0000;
+        border-radius: 50%;
+        left: -80px;
+        bottom: -80px;
+        filter: blur(80px);
+        opacity: 0.12;
+        z-index: 0;
+      }
+
+      /* content wrapper */
+      .cta-content {
+        position: relative;
+        z-index: 5;
+        width: 100%;
+        padding: 32px 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px 30px;
+        min-height: 200px;
+      }
+
+      /* left block: tag + headline + text */
+      .cta-text {
+        flex: 2 1 320px;
+        text-align: left;
+      }
+
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 20px;
+        border-radius: 60px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 50, 50, 0.2);
+        color: #ffffff;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        backdrop-filter: blur(4px);
+        box-shadow: 0 0 20px rgba(200, 0, 0, 0.06);
+      }
+
+      .tag i {
+        font-size: 11px;
+      }
+
+      .cta-text h2 {
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: #ffffff;
+        margin-bottom: 8px;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6);
+        letter-spacing: -0.3px;
+        margin-top: 5px;
+      }
+
+      .cta-text h2 span {
+        color: #ff4d4d;
+        position: relative;
+        text-shadow: 0 0 30px rgba(255, 50, 50, 0.15);
+      }
+
+      .cta-text p {
+        font-size: 15.5px;
+        line-height: 1.6;
+        color: #d0d0d0;
+        max-width: 480px;
+        margin: 0;
+        font-weight: 300;
+        text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+      }
+
+      /* right block: buttons – pushed to the right */
+      .cta-actions {
+        flex: 0 1 auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-left: auto;
+      }
+
+      .btn {
+        padding: 12px 32px;
+        border-radius: 60px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 17px;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        letter-spacing: 0.3px;
+        backdrop-filter: blur(2px);
+        white-space: nowrap;
+      }
+
+      .btn i {
+        font-size: 14px;
+      }
+
+      .btn-primary {
+        background: #cc0000;
+        color: #fff;
+        border: 1px solid rgba(255, 80, 80, 0.2);
+        box-shadow: 0 10px 30px rgba(200, 0, 0, 0.35);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-4px);
+        background: #e60000;
+        box-shadow: 0 18px 45px rgba(204, 0, 0, 0.5);
+        border-color: rgba(255, 100, 100, 0.4);
+      }
+
+      .btn-outline {
+        color: #fff;
+        border: 2px solid rgba(255, 255, 255, 0.15);
+        background: rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(6px);
+      }
+
+      .btn-outline:hover {
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(255, 80, 80, 0.4);
+        transform: translateY(-4px);
+        box-shadow: 0 0 30px rgba(200, 0, 0, 0.1);
+      }
+
+      /* floating particles */
+      .particle {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.6);
+        animation: floatUp 10s linear infinite;
+        z-index: 1;
+        pointer-events: none;
+      }
+
+      @keyframes floatUp {
+        0% {
+          transform: translateY(20px) scale(0.2);
+          opacity: 0;
+        }
+        15% {
+          opacity: 0.8;
+        }
+        100% {
+          transform: translateY(-350px) scale(1.3);
+          opacity: 0;
+        }
+      }
+
+      @keyframes fadeSlide {
+        from {
+          opacity: 0;
+          transform: translateX(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      .cta-content {
+        animation: fadeSlide 0.8s ease forwards;
+      }
+
+      /* hover effect on card */
+      .cta-card:hover {
+        box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
+      }
+
+      .cta-card:hover::after {
+        opacity: 0.25;
+      }
+
+      /* ===== responsive ===== */
+      @media (max-width: 900px) {
+        .cta-content {
+          padding: 28px 32px;
+          gap: 16px 24px;
+        }
+        .cta-text h2 {
+          font-size: 24px;
+        }
+        .cta-text p {
+          font-size: 13px;
+          max-width: 100%;
+        }
+        .btn {
+          padding: 10px 26px;
+          font-size: 13px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .cta-card {
+          min-height: 180px;
+          border-radius: 28px;
+        }
+        .cta-content {
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 24px 26px;
+          gap: 14px;
+        }
+        .cta-text {
+          width: 100%;
+          flex: 2 1 190px;
+        }
+        .cta-text h2 {
+          font-size: 22px;
+        }
+        .cta-actions {
+          width: 100%;
+          justify-content: flex-start;
+          margin-left: 0;
+        }
+        .btn {
+          padding: 10px 24px;
+          font-size: 13px;
+        }
+        .glow-bottom {
+          width: 150px;
+          height: 150px;
+          left: -60px;
+          bottom: -60px;
+        }
+        .cta-card::after {
+          width: 220px;
+          height: 220px;
+          right: -80px;
+          top: -80px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .cta-card {
+          min-height: 160px;
+          border-radius: 24px;
+        }
+        .cta-content {
+          padding: 20px;
+        }
+        .cta-text h2 {
+          font-size: 19px;
+        }
+        .cta-text p {
+          font-size: 12px;
+          line-height: 1.5;
+        }
+        .tag {
+          font-size: 9px;
+          padding: 4px 14px;
+          letter-spacing: 1.2px;
+        }
+        .btn {
+          padding: 8px 18px;
+          font-size: 12px;
+          white-space: normal;
+        }
+        .btn i {
+          font-size: 12px;
+        }
+        .cta-actions {
+          gap: 10px;
+          flex-wrap: wrap;
+        }
+        .glow-bottom {
+          width: 120px;
+          height: 120px;
+          left: -40px;
+          bottom: -40px;
+          filter: blur(60px);
+        }
+        .cta-card::after {
+          width: 160px;
+          height: 160px;
+          right: -60px;
+          top: -60px;
+          filter: blur(80px);
+        }
+      }
+
+      @media (max-width: 400px) {
+        .cta-actions {
+          flex-direction: column;
+          width: 100%;
+        }
+        .btn {
+          width: 100%;
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="body-cta">
+      <div class="cta-card">
+        <!-- glow elements -->
+        <div class="glow-bottom"></div>
+
+        <!-- particles injected via js -->
+
+        <div class="cta-content">
+          <!-- left side: text -->
+          <div class="cta-text">
+            <div class="tag">
+              <i class="fa-regular fa-compass"></i> YOUR TRUSTED FINANCIAL
+              PARTNER
+            </div>
+            <h2>
+              Let's Build Your<br />
+              <span>Financial Future Together</span>
+            </h2>
+            <p>
+              Whether you're planning your first investment, growing your
+              wealth, or securing your family's future, Kailash Investment is
+              here to guide you with trusted financial solutions and
+              personalized advice.
+            </p>
+          </div>
+
+          <!-- right side: buttons (pushed to the right) -->
+          <div class="cta-actions">
+            <a href="Contact.html" class="btn btn-primary">
+              <i class="fa-regular fa-handshake"></i> Contact Us
+            </a>
+            <a href="Service2.html" class="btn btn-outline">
+              <i class="fa-regular fa-circle-play"></i> Explore
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // (function () {
+      //   const card = document.querySelector(".cta-card");
+      //   if (!card) return;
+
+      //   // particles for premium feel
+      //   const particleCount = 20;
+
+      //   for (let i = 0; i < particleCount; i++) {
+      //     const p = document.createElement("span");
+      //     p.classList.add("particle");
+
+      //     p.style.left = Math.random() * 90 + 5 + "%";
+      //     p.style.bottom = "-10px";
+
+      //     p.style.animationDelay = Math.random() * 12 + "s";
+      //     p.style.animationDuration = 7 + Math.random() * 9 + "s";
+
+      //     const size = 3 + Math.random() * 10;
+      //     p.style.width = size + "px";
+      //     p.style.height = size + "px";
+
+      //     p.style.background = `rgba(255, 255, 255, ${0.3 + Math.random() * 0.5})`;
+
+      //     card.appendChild(p);
+      //   }
+
+        // fade-in animation
+        const content = document.querySelector(".cta-content");
+        if (content) {
+          content.style.opacity = 0;
+          content.style.transform = "translateX(-20px)";
+          setTimeout(() => {
+            content.style.transition = "all 0.8s ease";
+            content.style.opacity = 1;
+            content.style.transform = "translateX(0)";
+          }, 100);
+        }
+      })();
+    </script>
+  </body>
+</html>
+
+<!-- ------foooter---- -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment · Premium Footer</title>
+    <!-- Font Awesome 6 (free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .investment-footer {
+        background: #000000;
+        color: rgba(255, 255, 255, 0.85);
+        padding: 2.5rem 2rem 1.2rem;
+        border-top: 3px solid #d70000;
+        margin-top: auto;
+        background: #0a0a0a;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+      }
+
+      .footer-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+        gap: 2rem 2.5rem;
+      }
+
+      .footer-brand {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        align-items: flex-start;
+      }
+
+      .logo-wrap {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.1rem;
+      }
+      .logo-img {
+        height: 54px;
+        width: auto;
+        display: block;
+        border-radius: 6px;
+        filter: drop-shadow(0 2px 8px rgba(215, 0, 0, 0.2));
+        transition: transform 0.2s;
+      }
+      .logo-img:hover {
+        transform: scale(1.03);
+      }
+      .brand-text {
+        color: white;
+        font-weight: 600;
+        font-size: 1.35rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+      }
+      .brand-text i {
+        color: #d70000;
+        margin-right: 4px;
+      }
+
+      .footer-desc {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin: 0.1rem 0 0.1rem;
+      }
+
+      .help-block {
+        background: rgba(215, 0, 0, 0.06);
+        border-radius: 12px;
+        padding: 0.7rem 1rem;
+        border-left: 4px solid #d70000;
+        margin: 0.3rem 0 0.2rem;
+        width: 21rem;
+      }
+      .help-block h4 {
+        color: #d70000;
+        font-weight: 600;
+        font-size: 0.9rem;
+        letter-spacing: 0.2px;
+        margin-bottom: 0.1rem;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .help-block h4 i {
+        color: #d70000;
+        font-size: 0.9rem;
+      }
+      .help-block p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.65);
+        margin-bottom: 0;
+      }
+
+      .footer-social {
+        display: flex;
+        gap: 1.2rem;
+        margin-top: 0.4rem;
+      }
+      .footer-social a {
+        color: rgba(255, 255, 255, 0.35);
+        font-size: 26px;
+        transition: 0.2s;
+      }
+      .footer-social a:hover {
+        color: #d70000;
+        transform: scale(1.1);
+      }
+
+      .footer-col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .footer-col h4 {
+        color: #d70000;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        margin-bottom: 0.6rem;
+        border-bottom: 2px solid rgba(215, 0, 0, 0.15);
+        padding-bottom: 0.2rem;
+        display: inline-block;
+      }
+
+      .footer-col ul {
+        list-style: none;
+        text-align: left;
+      }
+      .footer-col ul li {
+        margin-bottom: 0.35rem;
+      }
+      .footer-col ul li a {
+        color: rgba(255, 255, 255, 0.65);
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+      }
+      .footer-col ul li a i {
+        font-size: 0.45rem;
+        color: #d70000;
+        opacity: 0.5;
+        transition: 0.2s;
+      }
+      .footer-col ul li a:hover {
+        color: #ffffff;
+        transform: translateX(3px);
+      }
+      .footer-col ul li a:hover i {
+        opacity: 1;
+      }
+
+      .contact-details {
+        font-size: 0.82rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.7);
+        text-align: left;
+      }
+      .contact-details i {
+        color: #d70000;
+        width: 1.3rem;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+      .contact-details .addr-block {
+        margin: 0.1rem 0 0.3rem;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.8rem;
+        line-height: 1.6;
+      }
+      .contact-details .addr-block strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .contact-details .office-hours {
+        margin-top: 0.2rem;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .contact-details .office-hours strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+
+      .regulatory-wrapper {
+        max-width: 1280px;
+        margin: 2.2rem auto 0.8rem;
+      }
+
+      .regulatory-heading {
+        text-align: left;
+        margin-bottom: 1.6rem;
+      }
+      .regulatory-heading h2 {
+        color: #ffffff;
+        font-weight: 500;
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        opacity: 0.85;
+      }
+      .regulatory-heading h2 span {
+        color: #d70000;
+        font-weight: 600;
+      }
+
+      .reg-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.2rem;
+      }
+
+      .reg-card {
+        background: #0b0b0b;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 16px;
+        padding: 18px 20px 16px;
+        transition: all 0.25s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+      }
+      .reg-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: #d70000;
+      }
+      .reg-card:hover {
+        border-color: #d70000;
+        transform: translateY(-4px);
+        box-shadow: 0 15px 40px rgba(215, 0, 0, 0.07);
+      }
+
+      .reg-card .card-header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 0.7rem;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+        padding-bottom: 0.5rem;
+      }
+      .reg-card .card-header .icon {
+        font-size: 1.2rem;
+        line-height: 1;
+        color: #d70000;
+        width: 1.6rem;
+        text-align: center;
+      }
+      .reg-card .card-header .title-group {
+        display: flex;
+        flex-direction: column;
+      }
+      .reg-card .card-header .title-group .main-title {
+        font-size: 0.7rem;
+        font-weight: 700;
+        color: #ffffff;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+      .reg-card .card-header .title-group .sub-title {
+        font-size: 0.55rem;
+        color: rgba(255, 255, 255, 0.3);
+        letter-spacing: 0.3px;
+        text-transform: uppercase;
+        margin-top: -1px;
+      }
+
+      .reg-card .reg-items {
+        list-style: none;
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .reg-card .reg-items li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.2rem 0;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.04);
+      }
+      .reg-card .reg-items li:last-child {
+        border-bottom: none;
+      }
+      .reg-card .reg-items li .label {
+        color: rgba(255, 255, 255, 0.5);
+        font-weight: 400;
+        letter-spacing: 0.2px;
+      }
+      .reg-card .reg-items li .value {
+        color: #ffffff;
+        font-weight: 500;
+        font-family: "Inter", "Courier New", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.2px;
+      }
+
+      /* ===== DISCLOSURE ===== */
+      .regulatory-disclosure {
+        max-width: 1280px;
+        margin: 1.2rem auto 0.2rem;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.2);
+        text-align: left;
+        letter-spacing: 0.3px;
+        line-height: 1.6;
+        border-top: 1px solid rgba(255, 255, 255, 0.04);
+        padding-top: 0.8rem;
+      }
+      .regulatory-disclosure strong {
+        color: rgba(255, 255, 255, 0.3);
+        font-weight: 500;
+      }
+
+      /* ===== GRIEVANCE OFFICER — CENTERED, MORE VISIBLE ===== */
+      .grievance-center {
+            max-width: 1280px;
+    margin: 0.2rem auto 0.4rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    border-radius: 40px;
+    letter-spacing: 0.4px;
+      }
+      .grievance-center i {
+        color: #d70000;
+        margin: 0 4px 0 0;
+      }
+      .grievance-center strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .grievance-center .sep {
+        color: rgba(255, 255, 255, 0.2);
+        margin: 0 6px;
+      }
+
+      .footer-bottom {
+            max-width: 1280px;
+    margin: 0.8rem 100px 0;
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem 1.2rem;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.3);
+      }
+      .footer-bottom .credit a {
+        color: rgba(255, 255, 255, 0.4);
+        text-decoration: none;
+        border-bottom: 1px dotted rgba(215, 0, 0, 0.2);
+        transition: 0.2s;
+      }
+      .footer-bottom .credit a:hover {
+        color: #d70000;
+        border-bottom-color: #d70000;
+      }
+
+      @media (max-width: 1000px) {
+        .footer-container {
+          grid-template-columns: 1fr 1fr;
+          gap: 2rem 2rem;
+        }
+        .footer-brand {
+          grid-column: 1 / 2;
+        }
+        .footer-col:nth-of-type(1) {
+          grid-column: 2 / 3;
+        }
+        .footer-col:nth-of-type(2) {
+          grid-column: 1 / 2;
+          grid-row: 2 / 3;
+        }
+        .footer-col.contact-col {
+          grid-column: 2 / 3;
+          grid-row: 2 / 3;
+        }
+        .help-block p {
+          font-size: 0.75rem;
+        }
+
+        .reg-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1rem;
+        }
+        .regulatory-heading {
+          text-align: left;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .investment-footer {
+          padding: 1.8rem 1rem 1rem;
+        }
+        .footer-container {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+          text-align: left;
+        }
+        .footer-brand {
+          grid-column: 1;
+          align-items: flex-start;
+          text-align: left;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2),
+        .footer-col.contact-col {
+          grid-column: 1;
+          grid-row: auto;
+          align-items: flex-start;
+          display: flex;
+          flex-direction: column;
+        }
+        .footer-col h4 {
+          display: inline-block;
+          text-align: left;
+        }
+        .footer-col ul {
+          text-align: left;
+        }
+        .footer-col ul li a {
+          justify-content: flex-start;
+        }
+
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          display: inline-block;
+          width: 45%;
+          margin: 0;
+          vertical-align: top;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+          text-align: left;
+        }
+        .footer-container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: flex-start;
+          gap: 1.2rem 1.5rem;
+        }
+        .footer-brand {
+          width: 100%;
+          align-items: flex-start;
+          text-align: left;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 42%;
+          min-width: 130px;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+        }
+
+        .logo-img {
+          height: 42px;
+        }
+        .brand-text {
+          font-size: 1.1rem;
+        }
+        .footer-desc {
+          font-size: 0.75rem;
+        }
+        .help-block {
+          text-align: left;
+          max-width: 400px;
+          margin: 0.3rem 0;
+        }
+        .help-block p {
+          font-size: 0.73rem;
+        }
+        .footer-social {
+          justify-content: flex-start;
+        }
+        .footer-bottom {
+          flex-direction: column;
+          align-items: flex-start;
+          text-align: left;
+          gap: 0.3rem;
+        }
+        .contact-details {
+          text-align: left;
+        }
+        .contact-details .addr-block {
+          text-align: left;
+        }
+
+        .reg-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 0.8rem;
+        }
+        .regulatory-heading {
+          text-align: left;
+        }
+        .regulatory-disclosure {
+          text-align: left;
+        }
+        .grievance-center {
+          text-align: center;
+          font-size: 0.7rem;
+          padding: 0.3rem 0.6rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 100%;
+        }
+        .footer-container {
+          gap: 1rem;
+        }
+        .help-block {
+          max-width: 100%;
+        }
+        .brand-text {
+          font-size: 1rem;
+        }
+        .logo-img {
+          height: 36px;
+        }
+
+        .reg-grid {
+          grid-template-columns: 1fr;
+          gap: 0.7rem;
+        }
+        .reg-card {
+          padding: 16px 16px 14px;
+        }
+        .footer-bottom {
+                  align-items: center;
+        margin: 0 12px;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: auto;
+        }
+        .grievance-center {
+          font-size: 0.65rem;
+          padding: 0.3rem 0.4rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <footer class="investment-footer">
+      <div class="footer-container">
+        <!-- COLUMN 1 -->
+        <div class="footer-brand">
+          <div class="logo-wrap">
+            <img
+              class="logo-img"
+              src="Photos/Logo -1-Photoroom.png"
+              alt="Kailash Investment Co. Logo"
+            />
+            <span class="brand-text"> Kailash Investment Co. </span>
+          </div>
+          <div class="footer-desc">
+            <i
+              class="fas fa-quote-left"
+              style="opacity: 0.15; margin-right: 4px"
+            ></i>
+            Trust · Transparency · Growth.
+          </div>
+
+          <div class="help-block">
+            <h4><i class="fas fa-handshake"></i> We're Here to Help</h4>
+            <p>
+              We value open communication and are always eager to address your
+              queries, guide you through financial decisions, or discuss how we
+              can support your goals. Our dedicated team is just a call or visit
+              away.
+            </p>
+          </div>
+
+          <div class="footer-social">
+            <a
+              href="https://www.linkedin.com/company/kailash-investment/"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/watch?v=FUzBmqAhD_I"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/kailashinvestment?igsh=MXB6bWI0MnFpb2NmZQ%3D%3D"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- COLUMN 2 : Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="Service1.html#tab-demat"
+                ><i class="fas fa-chevron-right"></i> Demat Account</a
+              >
+            </li>
+            <li>
+              <a href="Service1.html#tab-share"
+                ><i class="fas fa-chevron-right"></i> Share Broking</a
+              >
+            </li>
+            <li>
+              <a href="Service1.html#tab-mf"
+                ><i class="fas fa-chevron-right"></i> Mutual Funds</a
+              >
+            </li>
+
+            <li>
+              <a href="Service2.html#tab-pms"
+                ><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a
+              >
+            </li>
+            <li>
+              <a href="Service2.html#tab-insurance"
+                ><i class="fas fa-chevron-right"></i> Life Insurance</a
+              >
+            </li>
+            <li>
+              <a href="Service2.html#tab-loan"
+                ><i class="fas fa-chevron-right"></i> Loan</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3 : Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li>
+              <a href="about.html"
+                ><i class="fas fa-chevron-right"></i> About us</a
+              >
+            </li>
+            <li>
+              <a href="FAQ.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+            </li>
+            <li>
+              <a href="index.html#Whychoseus"
+                ><i class="fas fa-chevron-right"></i> Why choose us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4 : Office Address -->
+        <div class="footer-col contact-col">
+          <h4>Office Address</h4>
+          <div class="contact-details">
+            <div class="addr-block">
+              <strong>Kailash Investment Co.</strong><br />
+              Kailash Chambers, Railway Road,<br />
+              Batala, Punjab - 143505
+            </div>
+            <div><i class="fas fa-phone"></i> 9814054501</div>
+            <div><i class="fas fa-phone"></i> 9814974501</div>
+            <div><i class="fas fa-phone"></i> 9814305800</div>
+            <div><i class="fas fa-envelope"></i> kicbatala@yahoo.co.in</div>
+            <div class="office-hours">
+              <i class="far fa-clock"></i> <strong>Office Hours</strong><br />
+              Monday – Friday: 9:00 AM – 6:00 PM
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== REGULATORY REGISTRATIONS (5 cards) ===== -->
+      <div class="regulatory-wrapper">
+        <div class="regulatory-heading">
+          <h2><span>REGULATORY</span> REGISTRATIONS</h2>
+        </div>
+
+        <div class="reg-grid">
+          <!-- Card 1: Authorised Person (AP) -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-user-tie"></i></span>
+              <div class="title-group">
+                <span class="main-title">Authorised Person</span>
+                <span class="sub-title">Registration Numbers</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">NSE-CM</span
+                ><span class="value">AP0153029972</span>
+              </li>
+              <li>
+                <span class="label">NSE-F&O</span
+                ><span class="value">AP0153029972</span>
+              </li>
+              <li>
+                <span class="label">NSE-CDS</span
+                ><span class="value">AP0153029972</span>
+              </li>
+              <li>
+                <span class="label">BSE-CM</span
+                ><span class="value">AP01095201125612</span>
+              </li>
+              <li>
+                <span class="label">BSE-F&O</span
+                ><span class="value">AP01095201125612</span>
+              </li>
+              <li>
+                <span class="label">MCX</span
+                ><span class="value">MCX/AP-160635</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: SEBI -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-shield-alt"></i></span>
+              <div class="title-group">
+                <span class="main-title">SEBI</span>
+                <span class="sub-title">Registration Number</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">CASH</span
+                ><span class="value">INZ000210539</span>
+              </li>
+              <li>
+                <span class="label">Equity Derivatives</span
+                ><span class="value">INZ000210539</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 3: NISM -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-graduation-cap"></i></span>
+              <div class="title-group">
+                <span class="main-title">NISM</span>
+                <span class="sub-title">Registration Numbers</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">RAHUL VIJ</span
+                ><span class="value">NISM-202400068135</span>
+              </li>
+              <li>
+                <span class="label">RAMESH KUMAR</span
+                ><span class="value">NISM-202500077347</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Mutual Fund ARN -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-chart-line"></i></span>
+              <div class="title-group">
+                <span class="main-title">Mutual Fund ARN</span>
+                <span class="sub-title">AMFI Registration</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">KAILASH FINMART PVT.LTD</span
+                ><span class="value">ARN-310400</span>
+              </li>
+              <li>
+                <span class="label">SHALINI VIJ</span
+                ><span class="value">ARN-192458</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 5: License Numbers (NEW) -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-id-card"></i></span>
+              <div class="title-group">
+                <span class="main-title">License Numbers</span>
+                <span class="sub-title">TATA AIA / KAILASH SECURITIES</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">TATA AIA · AMIT VIJ</span
+                ><span class="value">4807482</span>
+              </li>
+              <li>
+                <span class="label">KAILASH SECURITIES · <br> ROHIT VIJ</span
+                ><span class="value">4804371</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== DISCLAIMER (full text) ===== -->
+        <div class="regulatory-disclosure">
+          <strong>Risk Factors</strong> – Investments in Mutual Funds &amp;
+          Securities Markets are subject to Market Risks. Read all scheme
+          related documents carefully before investing. Mutual Fund Schemes do
+          not assure or guarantee any returns. Past performances of any Mutual
+          Fund Scheme may or may not be sustained in future. There is no
+          guarantee that the investment objective of any suggested scheme shall
+          be achieved. All existing and prospective investors are advised to
+          check and evaluate the Exit loads and other cost structure (TER)
+          applicable at the time of making the investment before finalizing on
+          any investment decision for Mutual Funds schemes. We deal in Regular
+          Plans only for Mutual Fund Schemes and earn a Trailing Commission on
+          client investments. Disclosure for Commission earnings is made to
+          clients at the time of investments. Option of Direct Plan for every
+          Mutual Fund Scheme is available to investors offering advantage of
+          lower expense ratio. We are not entitled to earn any commission on
+          Direct plans. Hence we do not deal in Direct Plans. </div> <br>
+        </div>
+
+        <!-- ===== GRIEVANCE OFFICER – CENTERED, VISIBLE ===== -->
+        <div class="grievance-center">
+          <i class="fas fa-envelope"></i>
+          <strong>Grievance Officer:</strong> Rahul Vij
+          <span class="sep">|</span>
+          <i class="fas fa-at"></i> kicbatala@yahoo.co.in
+          <span class="sep">|</span>
+          <i class="fas fa-phone"></i> 9814974501
+        </div>
+      </div>
+
+      <!-- bottom bar -->
+      <div class="footer-bottom">
+        <span>
+          <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — All
+          Rights Reserved.
+        </span>
+        <div class="credit">
+          Designed &amp; developed by
+          <a href="https://skilled-va.com/" target="_blank">Skilled VA</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

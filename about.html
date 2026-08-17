@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Us · Kailash Investment Co.</title>
+    <link rel="shortcut icon" href="Photos/Logo -1-Photoroom.png" type="image/x-icon">
   </head>
   <body></body>
 </html>
@@ -29,12 +30,7 @@
       }
 
       body {
-        font-family:
-          "Segoe UI",
-          Roboto,
-          system-ui,
-          -apple-system,
-          sans-serif;
+        font-family: "Sora", sans-serif;
         background: #f8fafc;
         min-height: 100vh;
         display: flex;
@@ -60,7 +56,7 @@
       .header-left {
         display: flex;
         align-items: center;
-        gap: 10px;
+        /* gap: 10px; */
         flex-shrink: 0;
       }
 
@@ -83,7 +79,7 @@
         font-size: 1.35rem;
         letter-spacing: 0.5px;
         white-space: nowrap;
-        margin-left: 4px;
+        /* margin-left: 4px; */
         text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
       }
       .company-name i {
@@ -248,7 +244,7 @@
         color: #1e293b;
         background: #f8fafc;
         padding: 0.3rem 1rem;
-        border-radius: 40px;
+        border-radius: 20px;
         letter-spacing: 0.2px;
         text-align: center;
         width: 100%;
@@ -565,9 +561,7 @@
             src="Photos/Logo -1-Photoroom.png"
             alt="Logo"
           />
-          <span class="company-name"
-            ><i class="fas fa-chart-pie"></i>Kailash Investment Co.</span
-          >
+          <span class="company-name">Kailash Investment Co.</span>
         </div>
       </a>
 
@@ -580,11 +574,14 @@
             <a href="about.html"><i class="fas fa-chart-simple"></i> About</a>
           </li>
           <li>
-            <a href="#"> Services <i class="fas fa-chevron-down"></i> </a>
+            <a href="#">
+              <i class="fa-brands fa-servicestack"></i>Services
+              <i class="fas fa-chevron-down"></i>
+            </a>
             <div class="service-dropdown">
               <ul class="dropdown-list" id="serviceList">
                 <a
-                  href="Service1.html"
+                  href="Service1.html#tab-demat"
                   style="text-decoration: none; color: inherit"
                 >
                   <li
@@ -595,7 +592,7 @@
                   </li>
                 </a>
                 <a
-                  href="Service1.html"
+                  href="Service1.html#tab-share"
                   style="text-decoration: none; color: inherit"
                 >
                   <li
@@ -606,7 +603,7 @@
                   </li>
                 </a>
                 <a
-                  href="Service1.html"
+                  href="Service1.html#tab-mf"
                   style="text-decoration: none; color: inherit"
                 >
                   <li
@@ -616,30 +613,31 @@
                     <i class="fas fa-coins"></i> Mutual Funds
                   </li>
                 </a>
+
                 <a
-                  href="Service2.html"
-                  style="text-decoration: none; color: inherit"
-                >
-                  <li
-                    data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
-                    data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
-                  >
-                    <i class="fas fa-briefcase"></i> Pms & AIF
-                  </li>
-                </a>
-                <a
-                  href="Service2.html"
+                  href="Service2.html#tab-insurance"
                   style="text-decoration: none; color: inherit"
                 >
                   <li
                     data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
                     data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance"
                   >
-                    <i class="fas fa-shield-alt"></i> Insurance
+                    <i class="fas fa-shield-alt"></i> Life Insurance
                   </li>
                 </a>
                 <a
-                  href="Service2.html"
+                  href="Service2.html#tab-pms"
+                  style="text-decoration: none; color: inherit"
+                >
+                  <li
+                    data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
+                    data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
+                  >
+                    <i class="fas fa-briefcase"></i> PMS & AIF
+                  </li>
+                </a>
+                <a
+                  href="Service2.html#tab-loan"
                   style="text-decoration: none; color: inherit"
                 >
                   <li
@@ -663,14 +661,16 @@
             </div>
           </li>
           <li>
-            <a href="#"><i class="fas fa-sack-dollar"></i> FAQ</a>
+            <a href="FAQ.html"
+              ><i class="fa-solid fa-circle-question"></i> FAQs</a
+            >
           </li>
         </ul>
       </div>
 
       <div class="header-right">
-        <a href="#" class="btn-contact"
-          ><i class="fas fa-phone-alt"></i> Contact Us</a
+        <a href="Contact.html" class="btn-contact"
+          ><i class="fas fa-phone"></i> Contact Us</a
         >
       </div>
 
@@ -733,12 +733,12 @@
         </div>
       </div>
 
-      <a href="#" class="mobile-nav-link"
+      <a href="FAQ.html" class="mobile-nav-link"
         ><i class="fas fa-sack-dollar"></i> FAQ</a
       >
 
       <!-- Contact Us (mobile) -->
-      <a href="#" class="mobile-contact-btn"
+      <a href="Contact.html" class="mobile-contact-btn"
         ><i class="fas fa-phone-alt"></i> Contact Us</a
       >
 
@@ -922,10 +922,10 @@
             90deg,
             rgba(5, 5, 5, 0.96) 0%,
             rgba(10, 10, 10, 0.92) 35%,
-            rgba(20, 0, 0, 0.75) 70%,
-            rgba(35, 0, 0, 0.55) 100%
+            rgb(20 0 0 / 0%) 70%,
+            rgb(35 0 0 / 0%) 100%
           ),
-          url("Photos/about-hero.png");
+          url(Photos/112.png);
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
@@ -1081,6 +1081,7 @@
       @media (max-width: 768px) {
         .abt-hero {
           padding: 12vh 10px 8vh;
+          background-position: left;
         }
         .abt-hero-content {
           padding: 0 6vw;
@@ -1157,12 +1158,12 @@
         <h1>
           Building <span>Financial</span> <br />Confidence<br />
           for
-          <span>Over 25 Years</span>
+          <span>Over 30 Years</span>
         </h1>
 
         <!-- description -->
         <p>
-          <strong>For more than two decades, Kailash Investment Co.</strong>
+          <strong>For more than three Decades, Kailash Investment Co.</strong>
           has been helping individuals, families, and businesses make smarter
           financial decisions.
           <span class="highlight-red">Founded in Batala, Punjab</span>, our
@@ -1173,11 +1174,11 @@
         <!-- meta badges – all white, clean -->
         <div class="abt-meta">
           <span class="badge-abt">
-            <span class="icon-abt">◈</span> 12,000+ Clients Served
+            <span class="icon-abt">◈</span> 8000+ Clients Served
           </span>
-          <span class="badge-outline-abt">
+          <!-- <span class="badge-outline-abt">
             <span class="icon-abt">◦</span> 4,000+ Active Clients
-          </span>
+          </span> -->
           <span
             class="badge-outline-abt"
             style="
@@ -1185,7 +1186,7 @@
               border-color: rgba(255, 255, 255, 0.1);
             "
           >
-            <span class="icon-abt">★</span> <strong>25+</strong> Years of
+            <span class="icon-abt">★</span> <strong>30+</strong> Years of
             Excellence
           </span>
         </div>
@@ -1404,14 +1405,14 @@
 
       @media (max-width: 420px) {
         .story-section {
-          padding: 2rem 1rem;
+          padding: 2rem 2rem;
         }
         .story-content h1 {
           font-size: 1.7rem;
         }
         .service-grid {
-          grid-template-columns: 1fr;
-          gap: 0.4rem 0;
+          /* grid-template-columns: 1fr; */
+          gap: 6px 0;
         }
         .service-item[style="grid-column: span 2"] {
           grid-column: span 1;
@@ -1476,7 +1477,7 @@
         <!-- Right Image -->
         <div class="story-image">
           <img
-            src="Photos/about-25.png"
+            src="Photos/abt-11.png"
             alt="Our team or office"
             loading="lazy"
           />
@@ -1797,7 +1798,7 @@
         <!-- Header -->
         <div class="journey-header">
           <div class="badge"><i class="fas fa-route"></i> Our Journey</div>
-          <h2>25+ Years of <span>Continuous Growth</span></h2>
+          <h2>30+ Years of <span>Continuous Growth</span></h2>
         </div>
 
         <!-- Milestones: icon on left, no cards -->
@@ -1863,454 +1864,6 @@
               <div class="milestone-desc">
                 Embracing innovation while staying committed to personalized
                 advice.
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </body>
-</html>
-
-<!-- ----why us----- -->
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Trust & Why Choose Us – Indian Finance</title>
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-    />
-    <style>
-      /* ===== RESET & BASE ===== */
-      /* * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      body {
-        font-family: "Sora", "Inter", system-ui, sans-serif;
-        background: #ffffff;
-        color: #1a1a1a;
-      }
-      a {
-        text-decoration: none;
-        color: inherit;
-      }
-      img {
-        max-width: 100%;
-        display: block;
-      } */
-
-      /* ===== SECTION WRAPPER ===== */
-      .trust-choose-section {
-        background: #ffffff;
-        padding: 80px 0 60px;
-        width: 100%;
-      }
-
-      .container-wcu {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 20px;
-      }
-
-      /* ===== TRUST SECTION ===== */
-      .trust-section-wcu {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 50px;
-        align-items: center;
-        margin-bottom: 80px;
-        padding-bottom: 60px;
-        border-bottom: 1px solid #eee;
-      }
-
-      /* Trust Left */
-      .trust-left-wcu {
-        opacity: 0;
-        animation: fadeInUp 0.8s ease forwards;
-      }
-      .trust-left-wcu .trust-headline {
-        font-size: clamp(2rem, 3.5vw, 3rem);
-        font-weight: 700;
-        line-height: 1.2;
-        margin-bottom: 16px;
-        color: #1a1a1a;
-      }
-      .trust-left-wcu .trust-headline span {
-        color: #e63946; /* India-inspired red */
-      }
-      .trust-left-wcu p {
-        color: #5a5a5a;
-        line-height: 1.7;
-        font-size: 1rem;
-        max-width: 500px;
-      }
-
-      /* Trust Right - Client Logos Grid */
-      .trust-right-wcu {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-        opacity: 0;
-        animation: fadeInRight 0.8s ease forwards;
-        animation-delay: 0.3s;
-      }
-      .trust-logo-item {
-        background: #f8f8f8;
-        border-radius: 12px;
-        padding: 20px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: all 0.3s ease;
-        border: 1px solid #f0f0f0;
-        min-height: 80px;
-      }
-      .trust-logo-item:hover {
-        border-color: #e63946;
-        transform: scale(1.03);
-        box-shadow: 0 4px 20px rgba(230, 57, 70, 0.06);
-      }
-      .trust-logo-item img {
-        max-width: 100%;
-        max-height: 50px;
-        width: auto;
-        height: auto;
-        object-fit: contain;
-      }
-
-      /* ===== WHY CHOOSE US SECTION (2 columns) ===== */
-      .why-row {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 50px;
-        align-items: center;
-      }
-
-      /* LEFT COLUMN - Image */
-      .why-image-wrapper {
-        position: relative;
-        border-radius: 20px;
-        overflow: hidden;
-        background: #f5f5f5;
-        border: 1px solid #e8e8e8;
-        opacity: 0;
-        animation: fadeInLeft 1s ease forwards;
-        animation-delay: 0.2s;
-      }
-      .why-image-wrapper img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        min-height: 400px;
-        display: block;
-      }
-      /* Floating ornament on image */
-      .floating-ornament {
-        position: absolute;
-        top: 20px;
-        right: 20px;
-        width: 60px;
-        opacity: 0;
-        animation: bounceInDown 1s ease forwards;
-        animation-delay: 0.6s;
-      }
-
-      /* RIGHT COLUMN - Content */
-      .why-content {
-        opacity: 0;
-        animation: fadeInRight 1s ease forwards;
-        animation-delay: 0.4s;
-      }
-      .why-content .tag {
-        display: inline-block;
-        font-size: 0.85rem;
-        font-weight: 600;
-        color: #e63946;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        margin-bottom: 12px;
-        background: rgba(230, 57, 70, 0.06);
-        padding: 4px 16px;
-        border-radius: 50px;
-        border: 1px solid rgba(230, 57, 70, 0.1);
-      }
-      .why-content h2 {
-        font-size: clamp(2rem, 3.5vw, 2.8rem);
-        font-weight: 700;
-        line-height: 1.2;
-        margin-bottom: 16px;
-        color: #1a1a1a;
-      }
-      .why-content h2 span {
-        color: #e63946;
-      }
-      .why-content .description {
-        color: #5a5a5a;
-        line-height: 1.8;
-        margin-bottom: 30px;
-        font-size: 1rem;
-      }
-
-      /* Feature items with icon */
-      .why-features {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-      }
-      .why-feature-item {
-        display: flex;
-        gap: 16px;
-        align-items: flex-start;
-      }
-      .why-feature-item .check-icon {
-        width: 32px;
-        height: 32px;
-        min-width: 32px;
-        background: rgb(230 1 18);
-        border-radius: 17%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #ffffff;
-        font-size: 19px;
-        margin-top: 1px;
-      }
-      .why-feature-item .feature-text h4 {
-        font-size: 1.05rem;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-bottom: 4px;
-      }
-      .why-feature-item .feature-text p {
-        color: #5a5a5a;
-        line-height: 1.6;
-        font-size: 0.92rem;
-      }
-
-      /* ===== ANIMATIONS ===== */
-      @keyframes fadeInUp {
-        from {
-          opacity: 0;
-          transform: translateY(30px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      @keyframes fadeInRight {
-        from {
-          opacity: 0;
-          transform: translateX(40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-      @keyframes fadeInLeft {
-        from {
-          opacity: 0;
-          transform: translateX(-40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-      @keyframes bounceInDown {
-        0% {
-          opacity: 0;
-          transform: translateY(-40px);
-          animation-timing-function: ease-in;
-        }
-        60% {
-          opacity: 1;
-          transform: translateY(10px);
-          animation-timing-function: ease-out;
-        }
-        80% {
-          transform: translateY(-4px);
-        }
-        100% {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
-      /* ===== RESPONSIVE ===== */
-      @media (max-width: 992px) {
-        .trust-section-wcu {
-          grid-template-columns: 1fr;
-          gap: 30px;
-        }
-        .trust-right-wcu {
-          grid-template-columns: repeat(3, 1fr);
-        }
-        .why-row {
-          grid-template-columns: 1fr;
-          gap: 30px;
-        }
-      }
-
-      @media (max-width: 768px) {
-        .trust-section-wcu {
-          margin-bottom: 50px;
-          padding-bottom: 40px;
-        }
-        .trust-right-wcu {
-          grid-template-columns: repeat(2, 1fr);
-          gap: 15px;
-        }
-        .trust-logo-item {
-          padding: 15px;
-          min-height: 60px;
-        }
-        .why-image-wrapper img {
-          min-height: 280px;
-        }
-        .floating-ornament {
-          width: 40px;
-          top: 12px;
-          right: 12px;
-        }
-        .why-features {
-          gap: 16px;
-        }
-      }
-
-      @media (max-width: 480px) {
-        .trust-choose-section {
-          padding: 50px 0 40px;
-        }
-        .trust-left-wcu .trust-headline {
-          font-size: 1.8rem;
-        }
-        .trust-right-wcu {
-          grid-template-columns: 1fr 1fr;
-          gap: 10px;
-        }
-        .trust-logo-item {
-          padding: 12px;
-          min-height: 50px;
-          border-radius: 8px;
-        }
-        .trust-logo-item img {
-          max-height: 35px;
-        }
-        .why-image-wrapper img {
-          min-height: 220px;
-        }
-        .why-content h2 {
-          font-size: 1.8rem;
-        }
-        .why-feature-item {
-          flex-direction: column;
-          gap: 8px;
-        }
-        .why-feature-item .check-icon {
-          width: 28px;
-          height: 28px;
-          min-width: 28px;
-          font-size: 12px;
-        }
-        .why-feature-item .feature-text h4 {
-          font-size: 1rem;
-        }
-        .floating-ornament {
-          width: 30px;
-          top: 8px;
-          right: 8px;
-        }
-      }
-
-      @media (max-width: 360px) {
-        .trust-right-wcu {
-          grid-template-columns: 1fr 1fr;
-          gap: 8px;
-        }
-        .trust-logo-item {
-          padding: 10px;
-          min-height: 40px;
-        }
-        .trust-logo-item img {
-          max-height: 28px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <!-- ===== TRUST + WHY CHOOSE US SECTION ===== -->
-    <section class="trust-choose-section">
-      <div class="container-wcu">
-        <!-- ===== TRUST SECTION ===== -->
-
-        <!-- ===== WHY CHOOSE US SECTION ===== -->
-        <div class="why-row">
-          <!-- LEFT: Image (Indian context) -->
-          <div class="why-image-wrapper">
-            <img
-              src="Photos/wcu-2.png"
-              alt="Indian investor celebrating financial growth with tablet"
-            />
-            <!-- <img
-              class="floating-ornament"
-              src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Or_1-1.png"
-              alt="ornament"
-            /> -->
-          </div>
-
-          <!-- RIGHT: Content -->
-          <div class="why-content">
-            <div class="tag">Why Choose Us</div>
-            <h2>
-              Invest with a <span>calculated</span> mind, grow with
-              <span>India's</span> Wealth
-            </h2>
-            <p class="description">
-              We combine local expertise with global best practices — offering
-              Indian investors a seamless, transparent, and low-cost investment
-              experience.
-            </p>
-
-            <!-- Feature Items (Indian finance flavour) -->
-            <div class="why-features">
-              <div class="why-feature-item">
-                <div class="check-icon"><i class="fas fa-check"></i></div>
-                <div class="feature-text">
-                  <h4>Smart tools for every Indian investor</h4>
-                  <p>
-                    From SIP calculators to stock screeners — our platform
-                    empowers you to make data-driven decisions with confidence.
-                  </p>
-                </div>
-              </div>
-              <div class="why-feature-item">
-                <div class="check-icon"><i class="fas fa-check"></i></div>
-                <div class="feature-text">
-                  <h4>Beginner-friendly, expert-approved</h4>
-                  <p>
-                    Whether you're a new investor or a seasoned trader, our
-                    intuitive interface and educational resources make investing
-                    easy.
-                  </p>
-                </div>
-              </div>
-              <div class="why-feature-item">
-                <div class="check-icon"><i class="fas fa-check"></i></div>
-                <div class="feature-text">
-                  <h4>Multiple markets, one unified portfolio</h4>
-                  <p>
-                    Track equity, mutual funds, bonds, and fixed deposits across
-                    Indian and global exchanges — all in one place.
-                  </p>
-                </div>
               </div>
             </div>
           </div>
@@ -2762,651 +2315,477 @@
   </body>
 </html>
 
-<!-- ---founder--- -->
+<!-- ------cta----- -->
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="x-ua-compatible" content="ie=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Advisor Team · Indian Names</title>
-    <!-- Bootstrap + Swiper -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment · Premium Horizontal Card</title>
     <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
     />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
-    <!-- Font Awesome for clean icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-    />
-    <!-- Google Fonts (Inter + Sora) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Sora:wght@400;600;700&display=swap"
-      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
     />
     <style>
-      /* ── reset & base ── */
       * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
       }
-      body {
-        background: #f8fafc;
-        font-family:
-          "Inter",
-          "Sora",
-          system-ui,
-          -apple-system,
-          sans-serif;
-      }
-      .container-founder {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 4rem 1.5rem 2.5rem;
+
+      .body-cta {
+        background: #ffffff;
+        /* min-height: 100vh; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        font-family: "Sora", sans-serif;
       }
 
-      /* ── heading ── */
-      .ak-section-heading-content {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-end;
-        flex-wrap: wrap;
-        gap: 1rem 0.5rem;
-      }
-      .ak-section-heading.ak-style-1 .ak-section-subtitle {
-        font-size: 0.75rem;
-        letter-spacing: 2.5px;
-        text-transform: uppercase;
-        color: #c8102e;
-        font-weight: 600;
-        margin-bottom: 0.4rem;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.4rem;
-        background: rgba(200, 16, 46, 0.07);
-        padding: 0.3rem 1.2rem;
-        border-radius: 40px;
-        border: 1px solid rgba(200, 16, 46, 0.08);
-      }
-      .ak-section-heading.ak-style-1 .ak-section-title {
-        font-size: 2.8rem;
-        font-weight: 700;
-        line-height: 1.15;
-        color: #0b1e2e;
-        margin: 0;
-        letter-spacing: -0.02em;
-      }
-      .ak-section-heading.ak-style-1 .ak-section-title span {
-        color: #c8102e;
+      /* HORIZONTAL CARD – premium black/red aesthetic */
+      .cta-card {
         position: relative;
+        width: 100%;
+        max-width: 1140px;
+        min-height: 200px;
+        border-radius: 32px;
+        overflow: hidden;
+        box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        transition: all 0.3s ease;
+
+        /* Black & red dark overlay with bg image */
+        background:
+          linear-gradient(
+            145deg,
+            rgba(0, 0, 0, 0.85) 0%,
+            rgba(30, 0, 0, 0.8) 50%,
+            rgba(0, 0, 0, 0.9) 100%
+          ),
+          url("https://images.unsplash.com/photo-1776161560536-5b43c1d6f972?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVkJTIwZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D");
+        background-size: cover;
+        background-position: center;
+        background-blend-mode: overlay, normal;
       }
-      .ak-section-heading.ak-style-1 .ak-section-title span::after {
+
+      /* Extra red tint overlay */
+      .cta-card::before {
         content: "";
         position: absolute;
-        left: 0;
-        bottom: 4px;
-        width: 100%;
-        height: 6px;
-        background: rgba(200, 16, 46, 0.15);
-        border-radius: 4px;
-        z-index: -1;
-      }
-      .ak-w-60 {
-        max-width: 62%;
-      }
-      .ak-height-60 {
-        height: 60px;
-      }
-      .ak-height-lg-50 {
-        height: 50px;
-      }
-
-      /* ── navigation arrows ── */
-      .service-swiper-controller {
-        display: flex;
-        gap: 12px;
-        flex-shrink: 0;
-        align-items: center;
-      }
-      .slider-btn {
-        width: 48px;
-        height: 48px;
-        border-radius: 50%;
-        background: #ffffff;
-        border: 1px solid #e9edf2;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        cursor: pointer;
-        color: #1f2a3a;
-        font-size: 1rem;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-      }
-      .slider-btn:hover {
-        background: #c8102e;
-        border-color: #c8102e;
-        color: #ffffff;
-        box-shadow: 0 8px 20px rgba(200, 16, 46, 0.2);
-        transform: scale(1.04);
-      }
-      .slider-btn.prev i {
-        transform: rotate(180deg);
-      }
-
-      /* ── team card ── */
-      .team-card {
-        background: #ffffff;
-        border-radius: 24px;
-        overflow: hidden;
-        transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.02);
-        border: 1px solid #f0f3f7;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-        backdrop-filter: blur(2px);
-      }
-      .team-card:hover {
-        box-shadow: 0 20px 48px rgba(0, 0, 0, 0.07);
-        border-color: rgba(200, 16, 46, 0.15);
-        transform: translateY(-6px);
-      }
-
-      .team-thamnel {
-        position: relative;
-        display: block;
-        overflow: hidden;
-        background: #eef2f6;
-      }
-      .team-thamnel img {
-        width: 100%;
-        height: 280px;
-        object-fit: cover;
-        transition: 0.6s ease;
-        will-change: transform;
-      }
-      .team-card:hover .team-thamnel img {
-        transform: scale(1.04);
-      }
-
-      /* ── overlay: info points ── */
-      .team-card-btn {
-        position: absolute;
-        bottom: 20px;
-        right: 20px;
-        left: 20px;
-        background: rgba(255, 255, 255, 0.94);
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-        border-radius: 16px;
-        padding: 14px 18px;
-        display: flex;
-        flex-direction: column;
-        gap: 6px;
-        box-shadow: 0 10px 32px rgba(0, 0, 0, 0.1);
-        opacity: 0;
-        transform: translateY(20px) scale(0.97);
-        transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-        text-decoration: none;
-        color: #0b1e2e;
-        border: 1px solid rgba(255, 255, 255, 0.3);
+        inset: 0;
+        background:
+          radial-gradient(circle at 20% 30%, rgb(58 0 0 / 48%), #0000007a 70%),
+          radial-gradient(circle at 80% 70%, rgb(180 0 0 / 13%), #000000 60%);
         pointer-events: none;
-        line-height: 1.4;
-      }
-      .team-card:hover .team-card-btn {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-        pointer-events: auto;
-      }
-      .team-card-btn .info-point {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        color: #1e2d3d;
-        font-weight: 450;
-        font-size: 0.7rem;
-        letter-spacing: 0.01em;
-        padding: 3px 0;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.03);
-      }
-      .team-card-btn .info-point:last-child {
-        border-bottom: none;
-      }
-      .team-card-btn .info-point i {
-        color: #c8102e;
-        width: 18px;
-        font-size: 0.7rem;
-        text-align: center;
-        flex-shrink: 0;
-      }
-      .team-card-btn .info-point strong {
-        font-weight: 600;
-        color: #0b1e2e;
-        margin-right: 2px;
-      }
-      .team-card-btn .badge-tag {
-        display: inline-block;
-        background: rgba(200, 16, 46, 0.08);
-        color: #c8102e;
-        font-size: 0.6rem;
-        font-weight: 600;
-        padding: 0.2rem 0.65rem;
-        border-radius: 30px;
-        margin-left: 4px;
-        letter-spacing: 0.2px;
-        border: 1px solid rgba(200, 16, 46, 0.06);
+        z-index: 0;
       }
 
-      .team-body {
-        padding: 1.5rem 1.25rem 1.25rem;
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-      }
-      .team-info {
-        text-decoration: none;
-        display: block;
-        transition: 0.2s;
-      }
-      .team-info .title {
-        font-size: 1.25rem;
-        font-weight: 700;
-        color: #0b1e2e;
-        margin-bottom: 2px;
-        letter-spacing: -0.01em;
-      }
-      .team-info .short-title {
-        font-size: 0.85rem;
-        color: #c8102e;
-        font-weight: 500;
-        margin-bottom: 0;
-        opacity: 0.85;
-      }
-      .boder-hr {
-        height: 1px;
-        background: linear-gradient(to right, #eef2f6, #dce2ea);
-        margin: 14px 0 16px;
+      /* Soft glow orbs */
+      .cta-card::after {
+        content: "";
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        background: #cc0000;
+        border-radius: 50%;
+        right: -120px;
+        top: -120px;
+        filter: blur(100px);
+        opacity: 0.15;
+        z-index: 0;
       }
 
-      /* social icons */
-      .socile-icon {
-        display: flex;
-        gap: 14px;
-        margin-top: auto;
-        align-items: center;
+      .glow-bottom {
+        position: absolute;
+        width: 200px;
+        height: 200px;
+        background: #aa0000;
+        border-radius: 50%;
+        left: -80px;
+        bottom: -80px;
+        filter: blur(80px);
+        opacity: 0.12;
+        z-index: 0;
       }
-      .socile-icon a {
+
+      /* content wrapper */
+      .cta-content {
+        position: relative;
+        z-index: 5;
+        width: 100%;
+        padding: 32px 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px 30px;
+        min-height: 200px;
+      }
+
+      /* left block: tag + headline + text */
+      .cta-text {
+        flex: 2 1 320px;
+        text-align: left;
+      }
+
+      .tag {
         display: inline-flex;
         align-items: center;
-        justify-content: center;
-        color: #2c3f53;
-        transition: 0.25s;
-        font-size: 0.95rem;
-        width: 2.2rem;
-        height: 2.2rem;
-        border-radius: 50%;
-        background: #f4f7fc;
-        text-decoration: none;
-        border: 1px solid transparent;
-      }
-      .socile-icon a:hover {
-        background: #c8102e;
+        gap: 8px;
+        padding: 5px 20px;
+        border-radius: 60px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 50, 50, 0.2);
         color: #ffffff;
-        transform: translateY(-3px);
-        box-shadow: 0 6px 16px rgba(200, 16, 46, 0.15);
-        border-color: #c8102e;
-      }
-      .socile-icon a i {
-        font-size: 0.9rem;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        backdrop-filter: blur(4px);
+        box-shadow: 0 0 20px rgba(200, 0, 0, 0.06);
       }
 
-      /* ── responsive fine-tuning ── */
-      @media (max-width: 992px) {
-        .ak-section-heading.ak-style-1 .ak-section-title {
-          font-size: 2.4rem;
+      .tag i {
+        font-size: 11px;
+      }
+
+      .cta-text h2 {
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: #ffffff;
+        margin-bottom: 8px;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6);
+        letter-spacing: -0.3px;
+        margin-top: 5px;
+      }
+
+      .cta-text h2 span {
+        color: #ff4d4d;
+        position: relative;
+        text-shadow: 0 0 30px rgba(255, 50, 50, 0.15);
+      }
+
+      .cta-text p {
+        font-size: 15.5px;
+        line-height: 1.6;
+        color: #d0d0d0;
+        max-width: 480px;
+        margin: 0;
+        font-weight: 300;
+        text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+      }
+
+      /* right block: buttons – pushed to the right */
+      .cta-actions {
+        flex: 0 1 auto;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-left: auto;
+      }
+
+      .btn {
+        padding: 12px 32px;
+        border-radius: 60px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 17px;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        letter-spacing: 0.3px;
+        backdrop-filter: blur(2px);
+        white-space: nowrap;
+      }
+
+      .btn i {
+        font-size: 14px;
+      }
+
+      .btn-primary {
+        background: #cc0000;
+        color: #fff;
+        border: 1px solid rgba(255, 80, 80, 0.2);
+        box-shadow: 0 10px 30px rgba(200, 0, 0, 0.35);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-4px);
+        background: #e60000;
+        box-shadow: 0 18px 45px rgba(204, 0, 0, 0.5);
+        border-color: rgba(255, 100, 100, 0.4);
+      }
+
+      .btn-outline {
+        color: #fff;
+        border: 2px solid rgba(255, 255, 255, 0.15);
+        background: rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(6px);
+      }
+
+      .btn-outline:hover {
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(255, 80, 80, 0.4);
+        transform: translateY(-4px);
+        box-shadow: 0 0 30px rgba(200, 0, 0, 0.1);
+      }
+
+      /* floating particles */
+      .particle {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.6);
+        animation: floatUp 10s linear infinite;
+        z-index: 1;
+        pointer-events: none;
+      }
+
+      @keyframes floatUp {
+        0% {
+          transform: translateY(20px) scale(0.2);
+          opacity: 0;
         }
-        .ak-w-60 {
-          max-width: 78%;
+        15% {
+          opacity: 0.8;
         }
-        .team-thamnel img {
-          height: 250px;
+        100% {
+          transform: translateY(-350px) scale(1.3);
+          opacity: 0;
         }
-        .team-card-btn .info-point {
-          font-size: 0.68rem;
+      }
+
+      @keyframes fadeSlide {
+        from {
+          opacity: 0;
+          transform: translateX(-20px);
         }
-        .slider-btn {
-          width: 44px;
-          height: 44px;
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      .cta-content {
+        animation: fadeSlide 0.8s ease forwards;
+      }
+
+      /* hover effect on card */
+      .cta-card:hover {
+        box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
+      }
+
+      .cta-card:hover::after {
+        opacity: 0.25;
+      }
+
+      /* ===== responsive ===== */
+      @media (max-width: 900px) {
+        .cta-content {
+          padding: 28px 32px;
+          gap: 16px 24px;
+        }
+        .cta-text h2 {
+          font-size: 24px;
+        }
+        .cta-text p {
+          font-size: 13px;
+          max-width: 100%;
+        }
+        .btn {
+          padding: 10px 26px;
+          font-size: 13px;
         }
       }
 
       @media (max-width: 768px) {
-        .container-founder {
-          padding: 2.5rem 1rem 2rem;
+        .cta-card {
+          min-height: 180px;
+          border-radius: 28px;
         }
-        .ak-w-60 {
-          max-width: 100%;
-        }
-        .ak-section-heading.ak-style-1 .ak-section-title {
-          font-size: 2rem;
-        }
-        .ak-section-heading-content {
+        .cta-content {
           flex-direction: column;
           align-items: flex-start;
-          gap: 0.25rem;
+          padding: 24px 26px;
+          gap: 14px;
         }
-        .service-swiper-controller {
-          align-self: flex-end;
-          margin-top: 0.25rem;
+        .cta-text {
+          width: 100%;
+              flex: 2 1 190px;
         }
-        .team-thamnel img {
+        .cta-text h2 {
+          font-size: 22px;
+        }
+        .cta-actions {
+          width: 100%;
+          justify-content: flex-start;
+          margin-left: 0;
+        }
+        .btn {
+          padding: 10px 24px;
+          font-size: 13px;
+        }
+        .glow-bottom {
+          width: 150px;
+          height: 150px;
+          left: -60px;
+          bottom: -60px;
+        }
+        .cta-card::after {
+          width: 220px;
           height: 220px;
-        }
-        .team-info .title {
-          font-size: 1.1rem;
-        }
-        .team-card-btn {
-          padding: 12px 16px;
-          border-radius: 14px;
-          bottom: 16px;
-          right: 16px;
-          left: 16px;
-        }
-        .team-card-btn .info-point {
-          font-size: 0.6rem;
-          gap: 6px;
-        }
-        .team-card-btn .info-point i {
-          width: 16px;
-          font-size: 0.6rem;
-        }
-        .socile-icon a {
-          width: 2rem;
-          height: 2rem;
-          font-size: 0.85rem;
-        }
-        .slider-btn {
-          width: 42px;
-          height: 42px;
-          font-size: 0.9rem;
+          right: -80px;
+          top: -80px;
         }
       }
 
       @media (max-width: 480px) {
-        .container-founder {
-          padding: 1.8rem 0.75rem 1.5rem;
+        .cta-card {
+          min-height: 160px;
+          border-radius: 24px;
         }
-        .ak-section-heading.ak-style-1 .ak-section-title {
-          font-size: 1.6rem;
+        .cta-content {
+          padding: 20px;
         }
-        .ak-section-heading.ak-style-1 .ak-section-subtitle {
-          font-size: 0.65rem;
-          padding: 0.2rem 0.9rem;
+        .cta-text h2 {
+          font-size: 19px;
         }
-        .team-thamnel img {
-          height: 180px;
+        .cta-text p {
+          font-size: 12px;
+          line-height: 1.5;
         }
-        .team-body {
-          padding: 0.9rem 0.9rem 0.9rem;
+        .tag {
+          font-size: 9px;
+          padding: 4px 14px;
+          letter-spacing: 1.2px;
         }
-        .team-info .title {
-          font-size: 1rem;
+        .btn {
+          padding: 8px 18px;
+          font-size: 12px;
+          white-space: normal;
         }
-        .team-info .short-title {
-          font-size: 0.75rem;
+        .btn i {
+          font-size: 12px;
         }
-        .team-card-btn {
-          padding: 10px 12px;
-          border-radius: 12px;
-          bottom: 12px;
-          right: 12px;
-          left: 12px;
-          gap: 3px;
-        }
-        .team-card-btn .info-point {
-          font-size: 0.55rem;
-          gap: 4px;
-          padding: 2px 0;
-        }
-        .team-card-btn .info-point i {
-          width: 14px;
-          font-size: 0.55rem;
-        }
-        .team-card-btn .badge-tag {
-          font-size: 0.5rem;
-          padding: 0.1rem 0.5rem;
-        }
-        .socile-icon {
+        .cta-actions {
           gap: 10px;
+          flex-wrap: wrap;
         }
-        .socile-icon a {
-          width: 1.8rem;
-          height: 1.8rem;
-          font-size: 0.75rem;
+        .glow-bottom {
+          width: 120px;
+          height: 120px;
+          left: -40px;
+          bottom: -40px;
+          filter: blur(60px);
         }
-        .slider-btn {
-          width: 36px;
-          height: 36px;
-          font-size: 0.75rem;
+        .cta-card::after {
+          width: 160px;
+          height: 160px;
+          right: -60px;
+          top: -60px;
+          filter: blur(80px);
         }
-        .boder-hr {
-          margin: 10px 0 12px;
+      }
+
+      @media (max-width: 400px) {
+        .cta-actions {
+          flex-direction: column;
+          width: 100%;
         }
-        .ak-height-60 {
-          height: 30px;
-        }
-        .ak-height-lg-50 {
-          height: 20px;
+        .btn {
+          width: 100%;
+          justify-content: center;
         }
       }
     </style>
   </head>
   <body>
-    <section>
-      <div class="container-founder">
-        <!-- heading + navigation -->
-        <div class="ak-section-heading-content">
-          <div
-            class="ak-section-heading ak-style-1 animation-title-content animation-style3 ak-w-60"
-          >
-            <p class="ak-section-subtitle animation-title">
-              <i class="fas fa-users" style="font-size: 0.7rem"></i> Advisor
-            </p>
-            <h2 class="ak-section-title animation-title">
-              Meet Our <span>Founders</span>
+    <section class="body-cta">
+      <div class="cta-card">
+        <!-- glow elements -->
+        <div class="glow-bottom"></div>
+
+        <!-- particles injected via js -->
+
+        <div class="cta-content">
+          <!-- left side: text -->
+          <div class="cta-text">
+            <div class="tag">
+              <i class="fa-regular fa-compass"></i> YOUR TRUSTED FINANCIAL
+              PARTNER
+            </div>
+            <h2>
+              Let's Build Your<br />
+              <span>Financial Future Together</span>
             </h2>
+            <p>
+              Whether you're planning your first investment, growing your
+              wealth, or securing your family's future, Kailash Investment is
+              here to guide you with trusted financial solutions and
+              personalized advice.
+            </p>
           </div>
-          <!-- Navigation (optional, but kept for better UX) -->
-          <div class="service-swiper-controller d-none d-sm-flex">
-            <div class="slider-btn prev service-prev-btn">
-              <i class="fas fa-arrow-right"></i>
-            </div>
-            <div class="slider-btn next service-next-btn">
-              <i class="fas fa-arrow-right"></i>
-            </div>
-          </div>
-        </div>
 
-        <div class="ak-height-60 ak-height-lg-50"></div>
-
-        <!-- Swiper slider -->
-        <div class="ak-slider ak-team-slider swiper">
-          <div class="swiper-wrapper">
-            <!-- 1. Arjun Mehta -->
-            <div class="swiper-slide">
-              <div class="team-card h-100">
-                <a href="#" class="team-thamnel">
-                  <img
-                    src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aW5kaWFuJTIwbWFufGVufDB8MHwwfHx8MA%3D%3D"
-                    alt="Arjun Mehta"
-                  />
-                  <div class="team-card-btn">
-                    <span class="info-point"
-                      ><i class="fas fa-briefcase"></i>
-                      <strong>20+ yr</strong> wealth management</span
-                    >
-                    <span class="info-point"
-                      ><i class="fas fa-graduation-cap"></i> CFA, IIM
-                      Ahmedabad</span
-                    >
-                    <span class="info-point"
-                      ><i class="fas fa-star"></i>
-                      <span
-                        >Specialist:
-                        <span class="badge-tag">retirement</span>
-                        <span class="badge-tag">tax</span></span
-                      ></span
-                    >
-                  </div>
-                </a>
-                <div class="team-body">
-                  <a href="#" class="team-info">
-                    <h5 class="title">Arjun Mehta</h5>
-                    <p class="short-title">Senior Financial Advisor</p>
-                  </a>
-                  <div class="boder-hr"></div>
-                  <div class="socile-icon">
-                    <a href="#" aria-label="Facebook"
-                      ><i class="fab fa-facebook-f"></i
-                    ></a>
-                    <a href="#" aria-label="Twitter"
-                      ><i class="fab fa-twitter"></i
-                    ></a>
-                    <a href="#" aria-label="Instagram"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 2. Priya Sharma -->
-            <div class="swiper-slide">
-              <div class="team-card h-100">
-                <a href="#" class="team-thamnel">
-                  <img
-                    src="https://images.unsplash.com/photo-1590233357551-265f689a51ea?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTB8fGluZGlhbiUyMG1hbnxlbnwwfDB8MHx8fDA%3D"
-                    alt="Priya Sharma"
-                  />
-                  <div class="team-card-btn">
-                    <span class="info-point"
-                      ><i class="fas fa-chart-line"></i>
-                      <strong>12 yr</strong> equity research</span
-                    >
-                    <span class="info-point"
-                      ><i class="fas fa-university"></i> MBA (Finance),
-                      ISB</span
-                    >
-                    <span class="info-point"
-                      ><i class="fas fa-trophy"></i>
-                      <span
-                        >Top 5 analyst <span class="badge-tag">2024</span></span
-                      ></span
-                    >
-                  </div>
-                </a>
-                <div class="team-body">
-                  <a href="#" class="team-info">
-                    <h5 class="title">Priya Sharma</h5>
-                    <p class="short-title">Investment Analyst</p>
-                  </a>
-                  <div class="boder-hr"></div>
-                  <div class="socile-icon">
-                    <a href="#" aria-label="Facebook"
-                      ><i class="fab fa-facebook-f"></i
-                    ></a>
-                    <a href="#" aria-label="Twitter"
-                      ><i class="fab fa-twitter"></i
-                    ></a>
-                    <a href="#" aria-label="Instagram"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 3. Vikram Singh -->
-            <div class="swiper-slide">
-              <div class="team-card h-100">
-                <a href="#" class="team-thamnel">
-                  <img
-                    src="https://images.unsplash.com/photo-1642304883172-ab497f62e0a6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTEwfHxpbmRpYW4lMjBtYW58ZW58MHwwfDB8fHww"
-                    alt="Vikram Singh"
-                  />
-                  <div class="team-card-btn">
-                    <span class="info-point"
-                      ><i class="fas fa-handshake"></i>
-                      <strong>15+ yr</strong> private banking</span
-                    >
-                    <span class="info-point"
-                      ><i class="fas fa-certificate"></i> CFP, CAIA</span
-                    >
-                    <span class="info-point"
-                      ><i class="fas fa-globe"></i>
-                      <span
-                        >Ex-Morgan Stanley
-                        <span class="badge-tag">global</span></span
-                      ></span
-                    >
-                  </div>
-                </a>
-                <div class="team-body">
-                  <a href="#" class="team-info">
-                    <h5 class="title">Vikram Singh</h5>
-                    <p class="short-title">Planning Specialist</p>
-                  </a>
-                  <div class="boder-hr"></div>
-                  <div class="socile-icon">
-                    <a href="#" aria-label="Facebook"
-                      ><i class="fab fa-facebook-f"></i
-                    ></a>
-                    <a href="#" aria-label="Twitter"
-                      ><i class="fab fa-twitter"></i
-                    ></a>
-                    <a href="#" aria-label="Instagram"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <!-- right side: buttons (pushed to the right) -->
+          <div class="cta-actions">
+            <a href="Contact.html" class="btn btn-primary">
+              <i class="fa-regular fa-handshake"></i> Contact Us
+            </a>
+            <a href="Service1.html" class="btn btn-outline">
+              <i class="fa-regular fa-circle-play"></i> Explore
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const swiper = new Swiper(".ak-team-slider", {
-          slidesPerView: 1,
-          spaceBetween: 24,
-          breakpoints: {
-            640: { slidesPerView: 1, spaceBetween: 20 },
-            768: { slidesPerView: 2, spaceBetween: 24 },
-            1024: { slidesPerView: 3, spaceBetween: 30 },
-          },
-          navigation: {
-            nextEl: ".service-next-btn",
-            prevEl: ".service-prev-btn",
-          },
-          loop: true,
-          speed: 600,
-          watchSlidesProgress: true,
-          grabCursor: true,
-        });
-      });
+      // (function () {
+      //   const card = document.querySelector(".cta-card");
+      //   if (!card) return;
+
+      //   // particles for premium feel
+      //   const particleCount = 20;
+
+      //   for (let i = 0; i < particleCount; i++) {
+      //     const p = document.createElement("span");
+      //     p.classList.add("particle");
+
+      //     p.style.left = Math.random() * 90 + 5 + "%";
+      //     p.style.bottom = "-10px";
+
+      //     p.style.animationDelay = Math.random() * 12 + "s";
+      //     p.style.animationDuration = 7 + Math.random() * 9 + "s";
+
+      //     const size = 3 + Math.random() * 10;
+      //     p.style.width = size + "px";
+      //     p.style.height = size + "px";
+
+      //     p.style.background = `rgba(255, 255, 255, ${0.3 + Math.random() * 0.5})`;
+
+      //     card.appendChild(p);
+      //   }
+
+        // fade-in animation
+        const content = document.querySelector(".cta-content");
+        if (content) {
+          content.style.opacity = 0;
+          content.style.transform = "translateX(-20px)";
+          setTimeout(() => {
+            content.style.transition = "all 0.8s ease";
+            content.style.opacity = 1;
+            content.style.transform = "translateX(0)";
+          }, 100);
+        }
+      })();
     </script>
   </body>
 </html>
@@ -3417,7 +2796,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kailash Investment · Footer</title>
+    <title>Kailash Investment · Premium Footer</title>
     <!-- Font Awesome 6 (free) -->
     <link
       rel="stylesheet"
@@ -3430,352 +2809,863 @@
         box-sizing: border-box;
       }
 
-      /* ----- simple spacer to show only footer (no extra content) ----- */
-      .page-spacer {
-        flex: 1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 2rem;
-      }
-
-      .page-spacer .hint {
-        color: #444;
-        font-size: 0.9rem;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        border: 1px dashed #222;
-        padding: 1rem 2rem;
-        border-radius: 60px;
-        background: #0a0a0a;
-      }
-
-      /* ===== FOOTER — BLACK BACKGROUND, RED & WHITE ===== */
       .investment-footer {
-        background: #000000; /* deep black base */
-        background: radial-gradient(circle at 30% 20%, #0a0404, #000000 90%);
-        color: rgba(255, 255, 255, 0.9);
-        padding: 2.5rem 2rem 1.5rem;
-        border-top: 2px solid #a3000b; /* bold red accent */
-        /* box-shadow: 0 -8px 30px rgba(200, 20, 30, 0.15); */
+        background: #000000;
+        color: rgba(255, 255, 255, 0.85);
+        padding: 2.5rem 2rem 1.2rem;
+        border-top: 3px solid #d70000;
+        margin-top: auto;
+        background: #0a0a0a;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
       }
 
       .footer-container {
-        max-width: 1200px;
+        max-width: 1280px;
         margin: 0 auto;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 2.5rem 3rem;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+        gap: 2rem 2.5rem;
       }
 
-      /* brand column */
       .footer-brand {
-        flex: 1 1 240px;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        align-items: flex-start;
       }
 
-      .footer-brand .logo {
+      .logo-wrap {
         display: flex;
         align-items: center;
-        gap: 0.6rem;
-        font-size: 1.9rem;
+        margin-bottom: 0.1rem;
+      }
+      .logo-img {
+        height: 54px;
+        width: auto;
+        display: block;
+        border-radius: 6px;
+        filter: drop-shadow(0 2px 8px rgba(215, 0, 0, 0.2));
+        transition: transform 0.2s;
+      }
+      .logo-img:hover {
+        transform: scale(1.03);
+      }
+      .brand-text {
+        color: white;
         font-weight: 600;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 0.5rem;
+        font-size: 1.35rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+      }
+      .brand-text i {
+        color: #d70000;
+        margin-right: 4px;
       }
 
-      .footer-brand .logo i {
-        color: #e63946; /* vibrant red */
-        font-size: 2rem;
+      .footer-desc {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin: 0.1rem 0 0.1rem;
       }
 
-      .footer-brand .logo span {
-        font-weight: 300;
-        color: #cccccc;
+      .help-block {
+        background: rgba(215, 0, 0, 0.06);
+        border-radius: 12px;
+        padding: 0.7rem 1rem;
+        border-left: 4px solid #d70000;
+        margin: 0.3rem 0 0.2rem;
+        width: 21rem;
       }
-
-      .footer-brand p {
+      .help-block h4 {
+        color: #d70000;
+        font-weight: 600;
         font-size: 0.9rem;
-        line-height: 1.6;
-        opacity: 0.7;
-        max-width: 260px;
+        letter-spacing: 0.2px;
+        margin-bottom: 0.1rem;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .help-block h4 i {
+        color: #d70000;
+        font-size: 0.9rem;
+      }
+      .help-block p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.65);
+        margin-bottom: 0;
       }
 
       .footer-social {
-        margin-top: 1.2rem;
         display: flex;
         gap: 1.2rem;
+        margin-top: 0.4rem;
       }
-
       .footer-social a {
-        color: rgba(255, 255, 255, 0.5);
-        font-size: 1.3rem;
+        color: rgba(255, 255, 255, 0.35);
+        font-size: 26px;
         transition: 0.2s;
       }
-
       .footer-social a:hover {
-        color: #e63946; /* red hover */
+        color: #d70000;
         transform: scale(1.1);
       }
 
-      /* link columns */
-      .footer-links {
+      .footer-col {
         display: flex;
-        flex-wrap: wrap;
-        gap: 2.5rem 4rem;
+        flex-direction: column;
+        align-items: flex-start;
       }
-
       .footer-col h4 {
-        color: #e63946; /* red heading */
+        color: #d70000;
         font-weight: 600;
-        font-size: 0.95rem;
+        font-size: 0.85rem;
         text-transform: uppercase;
-        letter-spacing: 1px;
-        margin-bottom: 1rem;
-        border-bottom: 2px solid rgba(230, 57, 70, 0.3);
-        padding-bottom: 0.4rem;
+        letter-spacing: 0.6px;
+        margin-bottom: 0.6rem;
+        border-bottom: 2px solid rgba(215, 0, 0, 0.15);
+        padding-bottom: 0.2rem;
         display: inline-block;
       }
 
       .footer-col ul {
         list-style: none;
+        text-align: left;
       }
-
       .footer-col ul li {
-        margin-bottom: 0.6rem;
+        margin-bottom: 0.35rem;
       }
-
       .footer-col ul li a {
-        color: rgba(255, 255, 255, 0.7);
+        color: rgba(255, 255, 255, 0.65);
         text-decoration: none;
-        font-size: 0.95rem;
+        font-size: 0.85rem;
         transition: 0.2s ease;
         display: inline-flex;
         align-items: center;
-        gap: 0.5rem;
+        gap: 0.3rem;
       }
-
       .footer-col ul li a i {
-        font-size: 0.65rem;
-        color: #e63946; /* red chevron */
-        opacity: 0.8;
+        font-size: 0.45rem;
+        color: #d70000;
+        opacity: 0.5;
         transition: 0.2s;
       }
-
       .footer-col ul li a:hover {
         color: #ffffff;
-        transform: translateX(4px);
+        transform: translateX(3px);
       }
-
       .footer-col ul li a:hover i {
         opacity: 1;
-        color: #ff4d5a;
       }
 
-      .footer-contact li i {
-        width: 1.5rem;
-        color: #e63946; /* red icons */
+      .contact-details {
+        font-size: 0.82rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.7);
+        text-align: left;
+      }
+      .contact-details i {
+        color: #d70000;
+        width: 1.3rem;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+      .contact-details .addr-block {
+        margin: 0.1rem 0 0.3rem;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.8rem;
+        line-height: 1.6;
+      }
+      .contact-details .addr-block strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .contact-details .office-hours {
+        margin-top: 0.2rem;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .contact-details .office-hours strong {
+        color: #ffffff;
+        font-weight: 600;
       }
 
-      /* bottom bar */
-      .footer-bottom {
-        max-width: 1200px;
-        margin: 2.2rem auto 0;
-        padding-top: 1.2rem;
-        border-top: 1px solid rgba(255, 255, 255, 0.06);
+      .regulatory-wrapper {
+        max-width: 1280px;
+        margin: 2.2rem auto 0.8rem;
+      }
+
+      .regulatory-heading {
+        text-align: left;
+        margin-bottom: 1.6rem;
+      }
+      .regulatory-heading h2 {
+        color: #ffffff;
+        font-weight: 500;
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        opacity: 0.85;
+      }
+      .regulatory-heading h2 span {
+        color: #d70000;
+        font-weight: 600;
+      }
+
+      .reg-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.2rem;
+      }
+
+      .reg-card {
+        background: #0b0b0b;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 16px;
+        padding: 18px 20px 16px;
+        transition: all 0.25s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+      }
+      .reg-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: #d70000;
+      }
+      .reg-card:hover {
+        border-color: #d70000;
+        transform: translateY(-4px);
+        box-shadow: 0 15px 40px rgba(215, 0, 0, 0.07);
+      }
+
+      .reg-card .card-header {
         display: flex;
-        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 0.7rem;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+        padding-bottom: 0.5rem;
+      }
+      .reg-card .card-header .icon {
+        font-size: 1.2rem;
+        line-height: 1;
+        color: #d70000;
+        width: 1.6rem;
+        text-align: center;
+      }
+      .reg-card .card-header .title-group {
+        display: flex;
+        flex-direction: column;
+      }
+      .reg-card .card-header .title-group .main-title {
+        font-size: 0.7rem;
+        font-weight: 700;
+        color: #ffffff;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+      .reg-card .card-header .title-group .sub-title {
+        font-size: 0.55rem;
+        color: rgba(255, 255, 255, 0.3);
+        letter-spacing: 0.3px;
+        text-transform: uppercase;
+        margin-top: -1px;
+      }
+
+      .reg-card .reg-items {
+        list-style: none;
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .reg-card .reg-items li {
+        display: flex;
         justify-content: space-between;
         align-items: center;
-        gap: 0.8rem 1.5rem;
-        font-size: 0.8rem;
-        color: rgba(255, 255, 255, 0.4);
+        padding: 0.2rem 0;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.04);
+      }
+      .reg-card .reg-items li:last-child {
+        border-bottom: none;
+      }
+      .reg-card .reg-items li .label {
+        color: rgba(255, 255, 255, 0.5);
+        font-weight: 400;
+        letter-spacing: 0.2px;
+      }
+      .reg-card .reg-items li .value {
+        color: #ffffff;
+        font-weight: 500;
+        font-family: "Inter", "Courier New", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.2px;
       }
 
-      .footer-bottom .legal a {
+      /* ===== DISCLOSURE ===== */
+      .regulatory-disclosure {
+        max-width: 1280px;
+        margin: 1.2rem auto 0.2rem;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.2);
+        text-align: left;
+        letter-spacing: 0.3px;
+        line-height: 1.6;
+        border-top: 1px solid rgba(255, 255, 255, 0.04);
+        padding-top: 0.8rem;
+      }
+      .regulatory-disclosure strong {
+        color: rgba(255, 255, 255, 0.3);
+        font-weight: 500;
+      }
+
+      /* ===== GRIEVANCE OFFICER — CENTERED, MORE VISIBLE ===== */
+      .grievance-center {
+            max-width: 1280px;
+    margin: 0.2rem auto 0.4rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    border-radius: 40px;
+    letter-spacing: 0.4px;
+      }
+      .grievance-center i {
+        color: #d70000;
+        margin: 0 4px 0 0;
+      }
+      .grievance-center strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .grievance-center .sep {
+        color: rgba(255, 255, 255, 0.2);
+        margin: 0 6px;
+      }
+
+      .footer-bottom {
+            max-width: 1280px;
+    margin: 0.8rem 100px 0;
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem 1.2rem;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.3);
+      }
+      .footer-bottom .credit a {
         color: rgba(255, 255, 255, 0.4);
         text-decoration: none;
-        margin-left: 1.5rem;
+        border-bottom: 1px dotted rgba(215, 0, 0, 0.2);
         transition: 0.2s;
       }
-
-      .footer-bottom .legal a:hover {
-        color: #e63946;
-        text-decoration: underline;
+      .footer-bottom .credit a:hover {
+        color: #d70000;
+        border-bottom-color: #d70000;
       }
 
-      .footer-bottom .legal a:first-child {
-        margin-left: 0;
-      }
-
-      /* responsive */
-      @media (max-width: 700px) {
+      @media (max-width: 1000px) {
         .footer-container {
-          flex-direction: column;
-          gap: 2rem;
+          grid-template-columns: 1fr 1fr;
+          gap: 2rem 2rem;
         }
-        .footer-links {
+        .footer-brand {
+          grid-column: 1 / 2;
+        }
+        .footer-col:nth-of-type(1) {
+          grid-column: 2 / 3;
+        }
+        .footer-col:nth-of-type(2) {
+          grid-column: 1 / 2;
+          grid-row: 2 / 3;
+        }
+        .footer-col.contact-col {
+          grid-column: 2 / 3;
+          grid-row: 2 / 3;
+        }
+        .help-block p {
+          font-size: 0.75rem;
+        }
+
+        .reg-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1rem;
+        }
+        .regulatory-heading {
+          text-align: left;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .investment-footer {
+          padding: 1.8rem 1rem 1rem;
+        }
+        .footer-container {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+          text-align: left;
+        }
+        .footer-brand {
+          grid-column: 1;
+          align-items: flex-start;
+          text-align: left;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2),
+        .footer-col.contact-col {
+          grid-column: 1;
+          grid-row: auto;
+          align-items: flex-start;
+          display: flex;
           flex-direction: column;
-          gap: 2rem;
+        }
+        .footer-col h4 {
+          display: inline-block;
+          text-align: left;
+        }
+        .footer-col ul {
+          text-align: left;
+        }
+        .footer-col ul li a {
+          justify-content: flex-start;
+        }
+
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          display: inline-block;
+          width: 45%;
+          margin: 0;
+          vertical-align: top;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+          text-align: left;
+        }
+        .footer-container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: flex-start;
+          gap: 1.2rem 1.5rem;
+        }
+        .footer-brand {
+          width: 100%;
+          align-items: flex-start;
+          text-align: left;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 42%;
+          min-width: 130px;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+        }
+
+        .logo-img {
+          height: 42px;
+        }
+        .brand-text {
+          font-size: 1.1rem;
+        }
+        .footer-desc {
+          font-size: 0.75rem;
+        }
+        .help-block {
+          text-align: left;
+          max-width: 400px;
+          margin: 0.3rem 0;
+        }
+        .help-block p {
+          font-size: 0.73rem;
+        }
+        .footer-social {
+          justify-content: flex-start;
         }
         .footer-bottom {
           flex-direction: column;
           align-items: flex-start;
+          text-align: left;
+          gap: 0.3rem;
         }
-        .footer-bottom .legal a {
-          margin-left: 0;
-          margin-right: 1.2rem;
+        .contact-details {
+          text-align: left;
+        }
+        .contact-details .addr-block {
+          text-align: left;
+        }
+
+        .reg-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 0.8rem;
+        }
+        .regulatory-heading {
+          text-align: left;
+        }
+        .regulatory-disclosure {
+          text-align: left;
+        }
+        .grievance-center {
+          text-align: center;
+          font-size: 0.7rem;
+          padding: 0.3rem 0.6rem;
         }
       }
 
-      /* red badge / tiny accent */
-      .badge-red {
-        background: rgba(230, 57, 70, 0.15);
-        color: #e63946;
-        padding: 0.15rem 0.7rem;
-        border-radius: 30px;
-        font-size: 0.6rem;
-        font-weight: 600;
-        letter-spacing: 0.5px;
-        border: 1px solid rgba(230, 57, 70, 0.2);
-        margin-left: 0.4rem;
-      }
-      a {
-        text-decoration: none;
+      @media (max-width: 480px) {
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 100%;
+        }
+        .footer-container {
+          gap: 1rem;
+        }
+        .help-block {
+          max-width: 100%;
+        }
+        .brand-text {
+          font-size: 1rem;
+        }
+        .logo-img {
+          height: 36px;
+        }
+
+        .reg-grid {
+          grid-template-columns: 1fr;
+          gap: 0.7rem;
+        }
+        .reg-card {
+          padding: 16px 16px 14px;
+        }
+        .footer-bottom {
+                  align-items: center;
+        margin: 0 12px;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: auto;
+        }
+        .grievance-center {
+          font-size: 0.65rem;
+          padding: 0.3rem 0.4rem;
+        }
       }
     </style>
   </head>
   <body>
-    <!-- ===== FOOTER — BLACK, RED & WHITE ===== -->
     <footer class="investment-footer">
       <div class="footer-container">
-        <!-- Brand -->
+        <!-- COLUMN 1 -->
         <div class="footer-brand">
-          <div class="logo">
-            <i class="fas fa-chess-king"></i>
-            Kailash<span> Investment</span>
-            <span class="badge-red">since 1998</span>
+          <div class="logo-wrap">
+            <img
+              class="logo-img"
+              src="Photos/Logo -1-Photoroom.png"
+              alt="Kailash Investment Co. Logo"
+            />
+            <span class="brand-text"> Kailash Investment Co. </span>
           </div>
-          <p>
+          <div class="footer-desc">
             <i
               class="fas fa-quote-left"
-              style="opacity: 0.25; margin-right: 4px"
+              style="opacity: 0.15; margin-right: 4px"
             ></i>
-            Trust · transparency · growth.
-          </p>
+            Trust · Transparency · Growth.
+          </div>
+
+          <div class="help-block">
+            <h4><i class="fas fa-handshake"></i> We're Here to Help</h4>
+            <p>
+              We value open communication and are always eager to address your
+              queries, guide you through financial decisions, or discuss how we
+              can support your goals. Our dedicated team is just a call or visit
+              away.
+            </p>
+          </div>
+
           <div class="footer-social">
-            <a href="#" aria-label="LinkedIn"
-              ><i class="fab fa-linkedin-in"></i
+            <a
+              href="https://www.linkedin.com/company/kailash-investment/"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
             ></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            <a href="#" aria-label="Instagram"
+            <a
+              href="https://www.youtube.com/watch?v=FUzBmqAhD_I"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/kailashinvestment?igsh=MXB6bWI0MnFpb2NmZQ%3D%3D"
+              aria-label="Instagram"
               ><i class="fab fa-instagram"></i
             ></a>
           </div>
         </div>
 
-        <!-- Footer links: services exactly as requested -->
-        <div class="footer-links">
-          <div class="footer-col">
-            <h4>Services</h4>
-            <ul>
+        <!-- COLUMN 2 : Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="Service1.html#tab-demat"
+                ><i class="fas fa-chevron-right"></i> Demat Account</a
+              >
+            </li>
+            <li>
+              <a href="Service1.html#tab-share"
+                ><i class="fas fa-chevron-right"></i> Share Broking</a
+              >
+            </li>
+            <li>
+              <a href="Service1.html#tab-mf"
+                ><i class="fas fa-chevron-right"></i> Mutual Funds</a
+              >
+            </li>
+
+            <li>
+              <a href="Service2.html#tab-pms"
+                ><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a
+              >
+            </li>
+            <li>
+              <a href="Service2.html#tab-insurance"
+                ><i class="fas fa-chevron-right"></i> Life Insurance</a
+              >
+            </li>
+            <li>
+              <a href="Service2.html#tab-loan"
+                ><i class="fas fa-chevron-right"></i> Loan</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3 : Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li>
+              <a href="about.html"
+                ><i class="fas fa-chevron-right"></i> About us</a
+              >
+            </li>
+            <li>
+              <a href="FAQ.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+            </li>
+            <li>
+              <a href="index.html#Whychoseus"
+                ><i class="fas fa-chevron-right"></i> Why choose us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4 : Office Address -->
+        <div class="footer-col contact-col">
+          <h4>Office Address</h4>
+          <div class="contact-details">
+            <div class="addr-block">
+              <strong>Kailash Investment Co.</strong><br />
+              Kailash Chambers, Railway Road,<br />
+              Batala, Punjab - 143505
+            </div>
+            <div><i class="fas fa-phone"></i> 9814054501</div>
+            <div><i class="fas fa-phone"></i> 9814974501</div>
+            <div><i class="fas fa-phone"></i> 9814305800</div>
+            <div><i class="fas fa-envelope"></i> kicbatala@yahoo.co.in</div>
+            <div class="office-hours">
+              <i class="far fa-clock"></i> <strong>Office Hours</strong><br />
+              Monday – Friday: 9:00 AM – 6:00 PM
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== REGULATORY REGISTRATIONS (5 cards) ===== -->
+      <div class="regulatory-wrapper">
+        <div class="regulatory-heading">
+          <h2><span>REGULATORY</span> REGISTRATIONS</h2>
+        </div>
+
+        <div class="reg-grid">
+          <!-- Card 1: Authorised Person (AP) -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-user-tie"></i></span>
+              <div class="title-group">
+                <span class="main-title">Authorised Person</span>
+                <span class="sub-title">Registration Numbers</span>
+              </div>
+            </div>
+            <ul class="reg-items">
               <li>
-                <a href="#"
-                  ><i class="fas fa-chevron-right"></i> Demat Account</a
-                >
+                <span class="label">NSE-CM</span
+                ><span class="value">AP0153029972</span>
               </li>
               <li>
-                <a href="#"
-                  ><i class="fas fa-chevron-right"></i> Share Broking</a
-                >
+                <span class="label">NSE-F&O</span
+                ><span class="value">AP0153029972</span>
               </li>
               <li>
-                <a href="#"
-                  ><i class="fas fa-chevron-right"></i> Mutual Funds</a
-                >
+                <span class="label">NSE-CDS</span
+                ><span class="value">AP0153029972</span>
               </li>
               <li>
-                <a href="#"
-                  ><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a
-                >
+                <span class="label">BSE-CM</span
+                ><span class="value">AP01095201125612</span>
               </li>
               <li>
-                <a href="#"><i class="fas fa-chevron-right"></i> Insurance</a>
+                <span class="label">BSE-F&O</span
+                ><span class="value">AP01095201125612</span>
               </li>
               <li>
-                <a href="#"><i class="fas fa-chevron-right"></i> Loan</a>
+                <span class="label">MCX</span
+                ><span class="value">MCX/AP-160635</span>
               </li>
             </ul>
           </div>
 
-          <div class="footer-col">
-            <h4>Resources</h4>
-            <ul>
+          <!-- Card 2: SEBI -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-shield-alt"></i></span>
+              <div class="title-group">
+                <span class="main-title">SEBI</span>
+                <span class="sub-title">Registration Number</span>
+              </div>
+            </div>
+            <ul class="reg-items">
               <li>
-                <a href="#"><i class="fas fa-chevron-right"></i> Research</a>
+                <span class="label">CASH</span
+                ><span class="value">INZ000210539</span>
               </li>
               <li>
-                <a href="#"
-                  ><i class="fas fa-chevron-right"></i> Market insights</a
-                >
-              </li>
-              <li>
-                <a href="#"><i class="fas fa-chevron-right"></i> Calculators</a>
-              </li>
-            </ul>
-          </div>
-
-          <div class="footer-col">
-            <h4>Company</h4>
-            <ul>
-              <li>
-                <a href="#"><i class="fas fa-chevron-right"></i> About us</a>
-              </li>
-              <li>
-                <a href="#"><i class="fas fa-chevron-right"></i> Careers</a>
-              </li>
-              <li>
-                <a href="#"
-                  ><i class="fas fa-chevron-right"></i> Investor relations</a
-                >
+                <span class="label">Equity Derivatives</span
+                ><span class="value">INZ000210539</span>
               </li>
             </ul>
           </div>
 
-          <div class="footer-col">
-            <h4>Connect</h4>
-            <ul class="footer-contact">
+          <!-- Card 3: NISM -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-graduation-cap"></i></span>
+              <div class="title-group">
+                <span class="main-title">NISM</span>
+                <span class="sub-title">Registration Numbers</span>
+              </div>
+            </div>
+            <ul class="reg-items">
               <li>
-                <a href="#"
-                  ><i class="fas fa-phone-alt"></i> +91 1800-123-4567</a
-                >
+                <span class="label">RAHUL VIJ</span
+                ><span class="value">NISM-202400068135</span>
               </li>
               <li>
-                <a href="#"><i class="fas fa-envelope"></i> care@kailash.in</a>
-              </li>
-              <li>
-                <a href="#"
-                  ><i class="fas fa-map-pin"></i> BKC, Mumbai, India</a
-                >
+                <span class="label">RAMESH KUMAR</span
+                ><span class="value">NISM-202500077347</span>
               </li>
             </ul>
           </div>
+
+          <!-- Card 4: Mutual Fund ARN -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-chart-line"></i></span>
+              <div class="title-group">
+                <span class="main-title">Mutual Fund ARN</span>
+                <span class="sub-title">AMFI Registration</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">KAILASH FINMART PVT.LTD</span
+                ><span class="value">ARN-310400</span>
+              </li>
+              <li>
+                <span class="label">SHALINI VIJ</span
+                ><span class="value">ARN-192458</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 5: License Numbers (NEW) -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-id-card"></i></span>
+              <div class="title-group">
+                <span class="main-title">License Numbers</span>
+                <span class="sub-title">TATA AIA / KAILASH SECURITIES</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">TATA AIA · AMIT VIJ</span
+                ><span class="value">4807482</span>
+              </li>
+              <li>
+                <span class="label">KAILASH SECURITIES · <br> ROHIT VIJ</span
+                ><span class="value">4804371</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== DISCLAIMER (full text) ===== -->
+        <div class="regulatory-disclosure">
+          <strong>Risk Factors</strong> – Investments in Mutual Funds &amp;
+          Securities Markets are subject to Market Risks. Read all scheme
+          related documents carefully before investing. Mutual Fund Schemes do
+          not assure or guarantee any returns. Past performances of any Mutual
+          Fund Scheme may or may not be sustained in future. There is no
+          guarantee that the investment objective of any suggested scheme shall
+          be achieved. All existing and prospective investors are advised to
+          check and evaluate the Exit loads and other cost structure (TER)
+          applicable at the time of making the investment before finalizing on
+          any investment decision for Mutual Funds schemes. We deal in Regular
+          Plans only for Mutual Fund Schemes and earn a Trailing Commission on
+          client investments. Disclosure for Commission earnings is made to
+          clients at the time of investments. Option of Direct Plan for every
+          Mutual Fund Scheme is available to investors offering advantage of
+          lower expense ratio. We are not entitled to earn any commission on
+          Direct plans. Hence we do not deal in Direct Plans. </div> <br>
+        </div>
+
+        <!-- ===== GRIEVANCE OFFICER – CENTERED, VISIBLE ===== -->
+        <div class="grievance-center">
+          <i class="fas fa-envelope"></i>
+          <strong>Grievance Officer:</strong> Rahul Vij
+          <span class="sep">|</span>
+          <i class="fas fa-at"></i> kicbatala@yahoo.co.in
+          <span class="sep">|</span>
+          <i class="fas fa-phone"></i> 9814974501
         </div>
       </div>
 
       <!-- bottom bar -->
       <div class="footer-bottom">
         <span>
-          <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — all
-          rights reserved.
+          <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — All
+          Rights Reserved.
         </span>
-        <div class="legal">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="#">Disclaimers</a>
-          <a href="#">Compliance</a>
+        <div class="credit">
+          Designed &amp; developed by
+          <a href="https://skilled-va.com/" target="_blank">Skilled VA</a>
         </div>
       </div>
     </footer>

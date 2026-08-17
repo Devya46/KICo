@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Investment | Kailash Investment</title>
+    <link rel="shortcut icon" href="Photos/Logo -1-Photoroom.png" type="image/x-icon">
   </head>
   <body>
     <!-- ----header----- -->
@@ -27,12 +28,7 @@
           }
 
           body {
-            font-family:
-              "Segoe UI",
-              Roboto,
-              system-ui,
-              -apple-system,
-              sans-serif;
+            font-family: "Sora", sans-serif;
             background: #f8fafc;
             min-height: 100vh;
             display: flex;
@@ -58,7 +54,7 @@
           .header-left {
             display: flex;
             align-items: center;
-            gap: 10px;
+            /* gap: 10px; */
             flex-shrink: 0;
           }
 
@@ -81,7 +77,7 @@
             font-size: 1.35rem;
             letter-spacing: 0.5px;
             white-space: nowrap;
-            margin-left: 4px;
+            /* margin-left: 4px; */
             text-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
           }
           .company-name i {
@@ -246,7 +242,7 @@
             color: #1e293b;
             background: #f8fafc;
             padding: 0.3rem 1rem;
-            border-radius: 40px;
+            border-radius: 20px;
             letter-spacing: 0.2px;
             text-align: center;
             width: 100%;
@@ -563,9 +559,7 @@
                 src="Photos/Logo -1-Photoroom.png"
                 alt="Logo"
               />
-              <span class="company-name"
-                ><i class="fas fa-chart-pie"></i>Kailash Investment Co.</span
-              >
+              <span class="company-name">Kailash Investment Co.</span>
             </div>
           </a>
 
@@ -580,11 +574,14 @@
                 >
               </li>
               <li>
-                <a href="#"> Services <i class="fas fa-chevron-down"></i> </a>
+                <a href="#">
+                  <i class="fa-brands fa-servicestack"></i>Services
+                  <i class="fas fa-chevron-down"></i>
+                </a>
                 <div class="service-dropdown">
                   <ul class="dropdown-list" id="serviceList">
                     <a
-                      href="Service1.html"
+                      href="Service1.html#tab-demat"
                       style="text-decoration: none; color: inherit"
                     >
                       <li
@@ -595,7 +592,7 @@
                       </li>
                     </a>
                     <a
-                      href="Service1.html"
+                      href="Service1.html#tab-share"
                       style="text-decoration: none; color: inherit"
                     >
                       <li
@@ -606,7 +603,7 @@
                       </li>
                     </a>
                     <a
-                      href="Service1.html"
+                      href="Service1.html#tab-mf"
                       style="text-decoration: none; color: inherit"
                     >
                       <li
@@ -616,30 +613,31 @@
                         <i class="fas fa-coins"></i> Mutual Funds
                       </li>
                     </a>
+
                     <a
-                      href="Service2.html"
-                      style="text-decoration: none; color: inherit"
-                    >
-                      <li
-                        data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
-                        data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
-                      >
-                        <i class="fas fa-briefcase"></i> Pms & AIF
-                      </li>
-                    </a>
-                    <a
-                      href="Service2.html"
+                      href="Service2.html#tab-insurance"
                       style="text-decoration: none; color: inherit"
                     >
                       <li
                         data-image="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGluc3VyYW5jZXxlbnwwfHwwfHx8MA%3D%3D"
                         data-subtext="Protect Your Family, Health, and Future with Comprehensive Insurance"
                       >
-                        <i class="fas fa-shield-alt"></i> Insurance
+                        <i class="fas fa-shield-alt"></i> Life Insurance
                       </li>
                     </a>
                     <a
-                      href="Service2.html"
+                      href="Service2.html#tab-pms"
+                      style="text-decoration: none; color: inherit"
+                    >
+                      <li
+                        data-image="https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cG9ydGZvbGlvfGVufDB8fDB8fHww"
+                        data-subtext="Access Premium Investment Strategies with PMS & AIF Solutions"
+                      >
+                        <i class="fas fa-briefcase"></i> PMS & AIF
+                      </li>
+                    </a>
+                    <a
+                      href="Service2.html#tab-loan"
                       style="text-decoration: none; color: inherit"
                     >
                       <li
@@ -663,14 +661,16 @@
                 </div>
               </li>
               <li>
-                <a href="#"><i class="fas fa-sack-dollar"></i> FAQ</a>
+                <a href="FAQ.html"
+                  ><i class="fa-solid fa-circle-question"></i> FAQs</a
+                >
               </li>
             </ul>
           </div>
 
           <div class="header-right">
-            <a href="#" class="btn-contact"
-              ><i class="fas fa-phone-alt"></i> Contact Us</a
+            <a href="Contact.html" class="btn-contact"
+              ><i class="fas fa-phone"></i> Contact Us</a
             >
           </div>
 
@@ -751,12 +751,12 @@
             </div>
           </div>
 
-          <a href="#" class="mobile-nav-link"
+          <a href="FAQ.html" class="mobile-nav-link"
             ><i class="fas fa-sack-dollar"></i> FAQ</a
           >
 
           <!-- Contact Us (mobile) -->
-          <a href="#" class="mobile-contact-btn"
+          <a href="Contact.html" class="mobile-contact-btn"
             ><i class="fas fa-phone-alt"></i> Contact Us</a
           >
 
@@ -1203,11 +1203,11 @@
             <!-- meta badges – all white, clean, investment-focused -->
             <div class="inv-meta">
               <span class="badge-inv">
-                <span class="icon-inv">◈</span> 12,000+ Clients Served
+                <span class="icon-inv">◈</span> 8000+ Clients Served
               </span>
-              <span class="badge-outline-inv">
+              <!-- <span class="badge-outline-inv">
                 <span class="icon-inv">◦</span> 4,000+ Active Portfolios
-              </span>
+              </span> -->
               <span
                 class="badge-outline-inv"
                 style="
@@ -1215,7 +1215,7 @@
                   border-color: rgba(255, 255, 255, 0.1);
                 "
               >
-                <span class="icon-inv">★</span> <strong>25+</strong> Years of
+                <span class="icon-inv">★</span> <strong>30+</strong> Years of
                 Excellence
               </span>
             </div>
@@ -2175,7 +2175,7 @@
               </div>
 
               <!-- 3 toggle options -->
-              <div class="premium-tabs">
+              <div class="premium-tabs" id="service-tabs">
                 <button class="premium-tab active" data-tab="tab-demat">
                   <i class="fas fa-file-invoice"></i>
                   <div>
@@ -2233,9 +2233,9 @@
                               linear-gradient(130deg, #ae0000, #af0000, #7e0000);
                             color: white;
                           "
-                          ><i class="fas fa-shield-alt"></i> trusted</span
+                          ><i class="fas fa-shield-alt"></i> Trusted</span
                         >
-                        <span
+                        <!-- <span
                           class="badge"
                           style="
                             background:
@@ -2254,7 +2254,7 @@
                           "
                           ><i class="fas fa-circle-check"></i> SEBI
                           registered</span
-                        >
+                        > -->
                       </div>
                       <div class="flex-row" style="margin-top: 1.2rem">
                         <div style="flex: 1 1 320px; text-align: center">
@@ -2394,7 +2394,7 @@
                   <div class="section bg-white">
                     <div class="container">
                       <div class="text-center" style="margin-bottom: 2.5rem">
-                        <span
+                        <!-- <span
                           style="
                             background:
                               radial-gradient(
@@ -2417,7 +2417,7 @@
                             display: inline-block;
                           "
                           >IDEAL FOR</span
-                        >
+                        > -->
                         <h2
                           style="
                             color: #af0000;
@@ -2613,7 +2613,7 @@
                           >
                             Open your Demat Account today and take the first
                             step toward smart, secure, and seamless investing
-                            with Kailash Investment Co.
+                            with <br> Kailash Investment Co.
                           </p>
                           <div
                             style="
@@ -2624,9 +2624,11 @@
                               gap: 1rem;
                             "
                           >
-                            <span class="btn-primary"
-                              ><i class="fas fa-arrow-right"></i> Contact
-                              Us</span
+                            <a href="https://q.qboard.in/zKwbcn"
+                              ><span class="btn-primary"
+                                ><i class="fas fa-arrow-right"></i> Invest
+                                Now</span
+                              ></a
                             >
                           </div>
                         </div>
@@ -2723,9 +2725,9 @@
                               linear-gradient(130deg, #ae0000, #af0000, #7e0000);
                             color: white;
                           "
-                          ><i class="fas fa-shield-alt"></i> trusted</span
+                          ><i class="fas fa-shield-alt"></i> Trusted</span
                         >
-                        <span
+                        <!-- <span
                           class="badge"
                           style="
                             background:
@@ -2744,7 +2746,7 @@
                           "
                           ><i class="fas fa-circle-check"></i> SEBI
                           registered</span
-                        >
+                        > -->
                       </div>
                       <div class="flex-row" style="margin-top: 1.2rem">
                         <div style="flex: 1 1 320px; text-align: center">
@@ -2886,7 +2888,7 @@
                   <div class="section bg-white">
                     <div class="container">
                       <div class="text-center" style="margin-bottom: 2.5rem">
-                        <span
+                        <!-- <span
                           style="
                             background:
                               radial-gradient(
@@ -2909,7 +2911,7 @@
                             display: inline-block;
                           "
                           >IDEAL FOR</span
-                        >
+                        > -->
                         <h2
                           style="
                             color: #af0000;
@@ -3121,10 +3123,12 @@
                               gap: 1rem;
                             "
                           >
-                            <span class="btn-primary"
-                              ><i class="fas fa-arrow-right"></i> Contact
-                              Us</span
-                            >
+                            <a href="Contact.html">
+                              <span class="btn-primary"
+                                ><i class="fas fa-arrow-right"></i> Contact
+                                Us</span
+                              >
+                            </a>
                           </div>
                         </div>
                       </div>
@@ -3220,9 +3224,9 @@
                               linear-gradient(130deg, #ae0000, #af0000, #7e0000);
                             color: white;
                           "
-                          ><i class="fas fa-shield-alt"></i> trusted</span
+                          ><i class="fas fa-shield-alt"></i> Trusted</span
                         >
-                        <span
+                        <!-- <span
                           class="badge"
                           style="
                             background:
@@ -3241,7 +3245,7 @@
                           "
                           ><i class="fas fa-circle-check"></i> SEBI
                           registered</span
-                        >
+                        > -->
                       </div>
                       <div class="flex-row" style="margin-top: 1.2rem">
                         <div style="flex: 1 1 320px; text-align: center">
@@ -3385,7 +3389,7 @@
                   <div class="section bg-white">
                     <div class="container">
                       <div class="text-center" style="margin-bottom: 2.5rem">
-                        <span
+                        <!-- <span
                           style="
                             background:
                               radial-gradient(
@@ -3408,7 +3412,7 @@
                             display: inline-block;
                           "
                           >IDEAL FOR</span
-                        >
+                        > -->
                         <h2
                           style="
                             color: #af0000;
@@ -3616,9 +3620,11 @@
                               gap: 1rem;
                             "
                           >
-                            <span class="btn-primary"
-                              ><i class="fas fa-arrow-right"></i> Start
-                              Investing Today</span
+                            <a href="Contact.html"
+                              ><span class="btn-primary"
+                                ><i class="fas fa-arrow-right"></i> Start
+                                Investing Today</span
+                              ></a
                             >
                           </div>
                         </div>
@@ -4120,7 +4126,7 @@
               <!-- LEFT: Image (Indian context) -->
               <div class="why-image-wrapper">
                 <img
-                  src="Photos/wcu-2.png"
+                  src="Photos/about-image.png"
                   alt="Indian investor celebrating financial growth with tablet"
                 />
                 <!-- <img
@@ -4191,730 +4197,1396 @@
       <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Kailash Investment CTA</title>
-
+        <title>Kailash Investment · Premium Horizontal Card</title>
         <link
           href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
-
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        />
         <style>
           * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            /* font-family: "Poppins", sans-serif; */
           }
 
-          body {
-            background: #f5f5f500;
-          }
-
-          /* CTA SECTION */
-
-          .cta {
-            position: relative;
-            width: 100%;
-            min-height: 435px;
+          .body-cta {
+            background: #ffffff;
+            /* min-height: 100vh; */
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow: hidden;
-
-            background:
-              linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)),
-              url("Photos/cta-bg-Photoroom.png");
-
-            background-size: cover;
-            background-position: center bottom;
-            background-repeat: no-repeat;
+            padding: 20px;
+            font-family: "Sora", sans-serif;
           }
 
-          /* soft overlay */
+          /* HORIZONTAL CARD – premium black/red aesthetic */
+          .cta-card {
+            position: relative;
+            width: 100%;
+            max-width: 1250px;
+            min-height: 200px;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            transition: all 0.3s ease;
 
-          /* .cta::before {
-        content: "";
-        position: absolute;
-        inset: 0;
+            /* Black & red dark overlay with bg image */
+            background:
+              linear-gradient(
+                145deg,
+                rgba(0, 0, 0, 0.85) 0%,
+                rgba(30, 0, 0, 0.8) 50%,
+                rgba(0, 0, 0, 0.9) 100%
+              ),
+              url("https://images.unsplash.com/photo-1776161560536-5b43c1d6f972?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVkJTIwZmluYW5jZXxlbnwwfHwwfHx8MA%3D%3D");
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay, normal;
+          }
 
-        background: linear-gradient(
-          90deg,
-          rgba(255, 255, 255, 0.55),
-          rgba(255, 255, 255, 0.25),
-          rgba(255, 255, 255, 0.08)
-        );
+          /* Extra red tint overlay */
+          .cta-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+              radial-gradient(
+                circle at 20% 30%,
+                rgb(58 0 0 / 48%),
+                #0000007a 70%
+              ),
+              radial-gradient(
+                circle at 80% 70%,
+                rgb(180 0 0 / 13%),
+                #000000 60%
+              );
+            pointer-events: none;
+            z-index: 0;
+          }
 
-        backdrop-filter: blur(1px);
-      } */
+          /* Soft glow orbs */
+          .cta-card::after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: #cc0000;
+            border-radius: 50%;
+            right: -120px;
+            top: -120px;
+            filter: blur(100px);
+            opacity: 0.15;
+            z-index: 0;
+          }
 
-          /* floating glow */
+          .glow-bottom {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: #aa0000;
+            border-radius: 50%;
+            left: -80px;
+            bottom: -80px;
+            filter: blur(80px);
+            opacity: 0.12;
+            z-index: 0;
+          }
 
-          /* .cta::after {
-        content: "";
-        position: absolute;
-        width: 600px;
-        height: 600px;
-        border-radius: 50%;
-        background: radial-gradient(
-          circle,
-          rgba(255, 255, 255, 0.35),
-          transparent 70%
-        );
-        top: -200px;
-        left: -150px;
-        animation: floatGlow 10s ease-in-out infinite;
-      }
-
-      @keyframes floatGlow {
-        0%,
-        100% {
-          transform: translateY(0);
-        }
-
-        50% {
-          transform: translateY(35px);
-        }
-      } */
-
+          /* content wrapper */
           .cta-content {
             position: relative;
             z-index: 5;
-            max-width: 700px;
-            padding: 40px;
-            text-align: center;
+            width: 100%;
+            padding: 32px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px 30px;
+            min-height: 200px;
+          }
 
-            animation: fadeUp 1s ease forwards;
+          /* left block: tag + headline + text */
+          .cta-text {
+            flex: 2 1 320px;
+            text-align: left;
           }
 
           .tag {
-            display: inline-block;
-            padding: 8px 22px;
-            border-radius: 50px;
-            background: rgba(255, 255, 255, 0.75);
-            color: #c60000;
-            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 20px;
+            border-radius: 60px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 50, 50, 0.2);
+            color: #ffffff;
+            font-size: 11px;
             font-weight: 600;
-            letter-spacing: 1px;
-            margin-bottom: 22px;
-            backdrop-filter: blur(8px);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 0 20px rgba(200, 0, 0, 0.06);
           }
 
-          .cta h2 {
-            font-size: 35px;
-            font-weight: 800;
-            line-height: 1.15;
-            color: #8b0000;
-
-            margin-bottom: 20px;
+          .tag i {
+            font-size: 11px;
           }
 
-          .cta h2 span {
-            color: #ff0000;
-
-            display: block;
+          .cta-text h2 {
+            font-size: 38px;
+            font-weight: 700;
+            line-height: 1.2;
+            color: #ffffff;
+            margin-bottom: 8px;
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.6);
+            letter-spacing: -0.3px;
+            margin-top: 5px;
           }
 
-          .cta p {
-            font-size: 14px;
-            line-height: 1.8;
-            color: #444;
-            max-width: 620px;
-            margin: auto;
+          .cta-text h2 span {
+            color: #ff4d4d;
+            position: relative;
+            text-shadow: 0 0 30px rgba(255, 50, 50, 0.15);
           }
 
-          .buttons {
-            margin-top: 40px;
+          .cta-text p {
+            font-size: 15.5px;
+            line-height: 1.6;
+            color: #d0d0d0;
+            max-width: 480px;
+            margin: 0;
+            font-weight: 300;
+            text-shadow: 0 1px 12px rgba(0, 0, 0, 0.5);
+          }
+
+          /* right block: buttons – pushed to the right */
+          .cta-actions {
+            flex: 0 1 auto;
             display: flex;
-            justify-content: center;
-            gap: 20px;
+            align-items: center;
+            gap: 14px;
             flex-wrap: wrap;
+            margin-left: auto;
           }
 
           .btn {
-            padding: 12px 38px;
-            border-radius: 50px;
+            padding: 12px 32px;
+            border-radius: 60px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 16px;
-            transition: 0.4s;
-            position: relative;
-            overflow: hidden;
+            font-size: 17px;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            letter-spacing: 0.3px;
+            backdrop-filter: blur(2px);
+            white-space: nowrap;
           }
 
-          /* primary */
+          .btn i {
+            font-size: 14px;
+          }
 
           .btn-primary {
-            background: #fefefe;
-            color: #ce0000;
-            border: 2px solid;
-            box-shadow: 0 15px 40px rgb(0 0 0 / 57%);
+            background: #cc0000;
+            color: #fff;
+            border: 1px solid rgba(255, 80, 80, 0.2);
+            box-shadow: 0 10px 30px rgba(200, 0, 0, 0.35);
           }
 
           .btn-primary:hover {
-            transform: translateY(-6px);
-
-            background: #b10000;
-
-            box-shadow: 0 20px 50px rgba(214, 0, 0, 0.45);
+            transform: translateY(-4px);
+            background: #e60000;
+            box-shadow: 0 18px 45px rgba(204, 0, 0, 0.5);
+            border-color: rgba(255, 100, 100, 0.4);
           }
-
-          /* shine */
-
-          .btn-primary::before {
-            content: "";
-
-            position: absolute;
-
-            top: 0;
-            left: -120%;
-
-            width: 70%;
-            height: 100%;
-
-            background: linear-gradient(
-              90deg,
-              transparent,
-              rgba(255, 255, 255, 0.55),
-              transparent
-            );
-
-            transform: skewX(-25deg);
-
-            transition: 0.8s;
-          }
-
-          .btn-primary:hover::before {
-            left: 140%;
-          }
-
-          /* secondary */
 
           .btn-outline {
-            background: rgba(255, 255, 255, 0.75);
-
-            backdrop-filter: blur(8px);
-
-            border: 1px solid rgba(255, 255, 255, 0.9);
-
-            color: #c60000;
+            color: #fff;
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(6px);
           }
 
           .btn-outline:hover {
-            background: white;
-            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 80, 80, 0.4);
+            transform: translateY(-4px);
+            box-shadow: 0 0 30px rgba(200, 0, 0, 0.1);
           }
 
           /* floating particles */
-
           .particle {
             position: absolute;
-
-            width: 10px;
-            height: 10px;
-
-            background: rgba(255, 255, 255, 0.8);
-
             border-radius: 50%;
-
-            animation: float 8s linear infinite;
+            background: rgba(255, 255, 255, 0.6);
+            animation: floatUp 10s linear infinite;
+            z-index: 1;
+            pointer-events: none;
           }
 
-          @keyframes float {
+          @keyframes floatUp {
             0% {
-              transform: translateY(40px) scale(0.4);
+              transform: translateY(20px) scale(0.2);
               opacity: 0;
             }
-
-            20% {
-              opacity: 1;
+            15% {
+              opacity: 0.8;
             }
-
             100% {
-              transform: translateY(-650px) scale(1.4);
+              transform: translateY(-350px) scale(1.3);
               opacity: 0;
             }
           }
 
-          @keyframes fadeUp {
+          @keyframes fadeSlide {
             from {
               opacity: 0;
-              transform: translateY(40px);
+              transform: translateX(-20px);
             }
-
             to {
               opacity: 1;
-              transform: translateY(0);
+              transform: translateX(0);
+            }
+          }
+
+          .cta-content {
+            animation: fadeSlide 0.8s ease forwards;
+          }
+
+          /* hover effect on card */
+          .cta-card:hover {
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
+          }
+
+          .cta-card:hover::after {
+            opacity: 0.25;
+          }
+
+          /* ===== responsive ===== */
+          @media (max-width: 900px) {
+            .cta-content {
+              padding: 28px 32px;
+              gap: 16px 24px;
+            }
+            .cta-text h2 {
+              font-size: 24px;
+            }
+            .cta-text p {
+              font-size: 13px;
+              max-width: 100%;
+            }
+            .btn {
+              padding: 10px 26px;
+              font-size: 13px;
             }
           }
 
           @media (max-width: 768px) {
-            .cta {
-              min-height: 450px;
+            .cta-card {
+              min-height: 180px;
+              border-radius: 28px;
             }
-
-            .cta h2 {
-              font-size: 38px;
+            .cta-content {
+              flex-direction: column;
+              align-items: flex-start;
+              padding: 24px 26px;
+              gap: 14px;
             }
+            .cta-text {
+              width: 100%;
+              flex: 2 1 190px;
+            }
+            .cta-text h2 {
+              font-size: 22px;
+            }
+            .cta-actions {
+              width: 100%;
+              justify-content: flex-start;
+              margin-left: 0;
+            }
+            .btn {
+              padding: 10px 24px;
+              font-size: 13px;
+            }
+            .glow-bottom {
+              width: 150px;
+              height: 150px;
+              left: -60px;
+              bottom: -60px;
+            }
+            .cta-card::after {
+              width: 220px;
+              height: 220px;
+              right: -80px;
+              top: -80px;
+            }
+          }
 
-            .cta p {
-              font-size: 16px;
+          @media (max-width: 480px) {
+            .cta-card {
+              min-height: 160px;
+              border-radius: 24px;
+            }
+            .cta-content {
+              padding: 20px;
+            }
+            .cta-text h2 {
+              font-size: 19px;
+            }
+            .cta-text p {
+              font-size: 12px;
+              line-height: 1.5;
+            }
+            .tag {
+              font-size: 9px;
+              padding: 4px 14px;
+              letter-spacing: 1.2px;
+            }
+            .btn {
+              padding: 8px 18px;
+              font-size: 12px;
+              white-space: normal;
+            }
+            .btn i {
+              font-size: 12px;
+            }
+            .cta-actions {
+              gap: 10px;
+              flex-wrap: wrap;
+            }
+            .glow-bottom {
+              width: 120px;
+              height: 120px;
+              left: -40px;
+              bottom: -40px;
+              filter: blur(60px);
+            }
+            .cta-card::after {
+              width: 160px;
+              height: 160px;
+              right: -60px;
+              top: -60px;
+              filter: blur(80px);
+            }
+          }
+
+          @media (max-width: 400px) {
+            .cta-actions {
+              flex-direction: column;
+              width: 100%;
+            }
+            .btn {
+              width: 100%;
+              justify-content: center;
             }
           }
         </style>
       </head>
-
       <body>
-        <section class="cta">
-          <div class="cta-content">
-            <div class="tag">YOUR TRUSTED FINANCIAL PARTNER</div>
+        <section class="body-cta">
+          <div class="cta-card">
+            <!-- glow elements -->
+            <div class="glow-bottom"></div>
 
-            <h2>
-              Let's Build Your
-              <span>Financial Future Together</span>
-            </h2>
+            <!-- particles injected via js -->
 
-            <p>
-              Whether you're planning your first investment, growing your
-              wealth, or securing your family's future, Kailash Investment is
-              here to guide you with trusted financial solutions and
-              personalized advice.
-            </p>
+            <div class="cta-content">
+              <!-- left side: text -->
+              <div class="cta-text">
+                <div class="tag">
+                  <i class="fa-regular fa-compass"></i> YOUR TRUSTED FINANCIAL
+                  PARTNER
+                </div>
+                <h2>
+                  Let's Build Your<br />
+                  <span>Financial Future Together</span>
+                </h2>
+                <p>
+                  Whether you're planning your first investment, growing your
+                  wealth, or securing your family's future, Kailash Investment
+                  is here to guide you with trusted financial solutions and
+                  personalized advice.
+                </p>
+              </div>
 
-            <div class="buttons">
-              <a href="contact.html" class="btn btn-primary"> Contact Us </a>
-
-              <!-- <a href="services.html" class="btn btn-outline"> Explore Services </a> -->
+              <!-- right side: buttons (pushed to the right) -->
+              <div class="cta-actions">
+                <a href="Contact.html" class="btn btn-primary">
+                  <i class="fa-regular fa-handshake"></i> Contact Us
+                </a>
+                <a href="Service2.html" class="btn btn-outline">
+                  <i class="fa-regular fa-circle-play"></i> Explore
+                </a>
+              </div>
             </div>
           </div>
         </section>
 
         <script>
-          // Floating particles
+          // (function () {
+          //   const card = document.querySelector(".cta-card");
+          //   if (!card) return;
 
-          const section = document.querySelector(".cta");
+          //   // particles for premium feel
+          //   const particleCount = 20;
 
-          for (let i = 0; i < 25; i++) {
-            const p = document.createElement("span");
+          //   for (let i = 0; i < particleCount; i++) {
+          //     const p = document.createElement("span");
+          //     p.classList.add("particle");
 
-            p.classList.add("particle");
+          //     p.style.left = Math.random() * 90 + 5 + "%";
+          //     p.style.bottom = "-10px";
 
-            p.style.left = Math.random() * 100 + "%";
-            p.style.bottom = "-20px";
+          //     p.style.animationDelay = Math.random() * 12 + "s";
+          //     p.style.animationDuration = 7 + Math.random() * 9 + "s";
 
-            p.style.animationDelay = Math.random() * 8 + "s";
-            p.style.animationDuration = 6 + Math.random() * 6 + "s";
+          //     const size = 3 + Math.random() * 10;
+          //     p.style.width = size + "px";
+          //     p.style.height = size + "px";
 
-            p.style.width = 5 + Math.random() * 8 + "px";
-            p.style.height = p.style.width;
+          //     p.style.background = `rgba(255, 255, 255, ${0.3 + Math.random() * 0.5})`;
 
-            section.appendChild(p);
-          }
+          //     card.appendChild(p);
+          //   }
 
-          // Fade when visible
-
-          const observer = new IntersectionObserver(
-            (entries) => {
-              entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                  entry.target.style.opacity = 1;
-                  entry.target.style.transform = "translateY(0)";
-                }
-              });
-            },
-            { threshold: 0.2 },
-          );
-
-          observer.observe(document.querySelector(".cta-content"));
+            // fade-in animation
+            const content = document.querySelector(".cta-content");
+            if (content) {
+              content.style.opacity = 0;
+              content.style.transform = "translateX(-20px)";
+              setTimeout(() => {
+                content.style.transition = "all 0.8s ease";
+                content.style.opacity = 1;
+                content.style.transform = "translateX(0)";
+              }, 100);
+            }
+          })();
         </script>
       </body>
     </html>
 
     <!-- ------foooter---- -->
     <!doctype html>
-    <html lang="en">
-      <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Kailash Investment · Footer</title>
-        <!-- Font Awesome 6 (free) -->
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-        />
-        <style>
-          * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-          }
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Investment · Premium Footer</title>
+    <!-- Font Awesome 6 (free) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-          /* ----- simple spacer to show only footer (no extra content) ----- */
-          .page-spacer {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-          }
+      .investment-footer {
+        background: #000000;
+        color: rgba(255, 255, 255, 0.85);
+        padding: 2.5rem 2rem 1.2rem;
+        border-top: 3px solid #d70000;
+        margin-top: auto;
+        background: #0a0a0a;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+      }
 
-          .page-spacer .hint {
-            color: #444;
-            font-size: 0.9rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            border: 1px dashed #222;
-            padding: 1rem 2rem;
-            border-radius: 60px;
-            background: #0a0a0a;
-          }
+      .footer-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+        gap: 2rem 2.5rem;
+      }
 
-          /* ===== FOOTER — BLACK BACKGROUND, RED & WHITE ===== */
-          .investment-footer {
-            background: #000000; /* deep black base */
-            background: radial-gradient(
-              circle at 30% 20%,
-              #0a0404,
-              #000000 90%
-            );
-            color: rgba(255, 255, 255, 0.9);
-            padding: 2.5rem 2rem 1.5rem;
-            border-top: 2px solid #a3000b; /* bold red accent */
-            /* box-shadow: 0 -8px 30px rgba(200, 20, 30, 0.15); */
-          }
+      .footer-brand {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        align-items: flex-start;
+      }
 
-          .footer-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 2.5rem 3rem;
-          }
+      .logo-wrap {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.1rem;
+      }
+      .logo-img {
+        height: 54px;
+        width: auto;
+        display: block;
+        border-radius: 6px;
+        filter: drop-shadow(0 2px 8px rgba(215, 0, 0, 0.2));
+        transition: transform 0.2s;
+      }
+      .logo-img:hover {
+        transform: scale(1.03);
+      }
+      .brand-text {
+        color: white;
+        font-weight: 600;
+        font-size: 1.35rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+      }
+      .brand-text i {
+        color: #d70000;
+        margin-right: 4px;
+      }
 
-          /* brand column */
-          .footer-brand {
-            flex: 1 1 240px;
-          }
+      .footer-desc {
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.5);
+        margin: 0.1rem 0 0.1rem;
+      }
 
-          .footer-brand .logo {
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            font-size: 1.9rem;
-            font-weight: 600;
-            letter-spacing: -0.5px;
-            color: #ffffff;
-            margin-bottom: 0.5rem;
-          }
+      .help-block {
+        background: rgba(215, 0, 0, 0.06);
+        border-radius: 12px;
+        padding: 0.7rem 1rem;
+        border-left: 4px solid #d70000;
+        margin: 0.3rem 0 0.2rem;
+        width: 21rem;
+      }
+      .help-block h4 {
+        color: #d70000;
+        font-weight: 600;
+        font-size: 0.9rem;
+        letter-spacing: 0.2px;
+        margin-bottom: 0.1rem;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .help-block h4 i {
+        color: #d70000;
+        font-size: 0.9rem;
+      }
+      .help-block p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.65);
+        margin-bottom: 0;
+      }
 
-          .footer-brand .logo i {
-            color: #e63946; /* vibrant red */
-            font-size: 2rem;
-          }
+      .footer-social {
+        display: flex;
+        gap: 1.2rem;
+        margin-top: 0.4rem;
+      }
+      .footer-social a {
+        color: rgba(255, 255, 255, 0.35);
+        font-size: 26px;
+        transition: 0.2s;
+      }
+      .footer-social a:hover {
+        color: #d70000;
+        transform: scale(1.1);
+      }
 
-          .footer-brand .logo span {
-            font-weight: 300;
-            color: #cccccc;
-          }
+      .footer-col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .footer-col h4 {
+        color: #d70000;
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        margin-bottom: 0.6rem;
+        border-bottom: 2px solid rgba(215, 0, 0, 0.15);
+        padding-bottom: 0.2rem;
+        display: inline-block;
+      }
 
-          .footer-brand p {
-            font-size: 0.9rem;
-            line-height: 1.6;
-            opacity: 0.7;
-            max-width: 260px;
-          }
+      .footer-col ul {
+        list-style: none;
+        text-align: left;
+      }
+      .footer-col ul li {
+        margin-bottom: 0.35rem;
+      }
+      .footer-col ul li a {
+        color: rgba(255, 255, 255, 0.65);
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+      }
+      .footer-col ul li a i {
+        font-size: 0.45rem;
+        color: #d70000;
+        opacity: 0.5;
+        transition: 0.2s;
+      }
+      .footer-col ul li a:hover {
+        color: #ffffff;
+        transform: translateX(3px);
+      }
+      .footer-col ul li a:hover i {
+        opacity: 1;
+      }
 
-          .footer-social {
-            margin-top: 1.2rem;
-            display: flex;
-            gap: 1.2rem;
-          }
+      .contact-details {
+        font-size: 0.82rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.7);
+        text-align: left;
+      }
+      .contact-details i {
+        color: #d70000;
+        width: 1.3rem;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+      .contact-details .addr-block {
+        margin: 0.1rem 0 0.3rem;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 0.8rem;
+        line-height: 1.6;
+      }
+      .contact-details .addr-block strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .contact-details .office-hours {
+        margin-top: 0.2rem;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .contact-details .office-hours strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
 
-          .footer-social a {
-            color: rgba(255, 255, 255, 0.5);
-            font-size: 1.3rem;
-            transition: 0.2s;
-          }
+      .regulatory-wrapper {
+        max-width: 1280px;
+        margin: 2.2rem auto 0.8rem;
+      }
 
-          .footer-social a:hover {
-            color: #e63946; /* red hover */
-            transform: scale(1.1);
-          }
+      .regulatory-heading {
+        text-align: left;
+        margin-bottom: 1.6rem;
+      }
+      .regulatory-heading h2 {
+        color: #ffffff;
+        font-weight: 500;
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        opacity: 0.85;
+      }
+      .regulatory-heading h2 span {
+        color: #d70000;
+        font-weight: 600;
+      }
 
-          /* link columns */
-          .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 2.5rem 4rem;
-          }
+      .reg-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.2rem;
+      }
 
-          .footer-col h4 {
-            color: #e63946; /* red heading */
-            font-weight: 600;
-            font-size: 0.95rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 1rem;
-            border-bottom: 2px solid rgba(230, 57, 70, 0.3);
-            padding-bottom: 0.4rem;
-            display: inline-block;
-          }
+      .reg-card {
+        background: #0b0b0b;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 16px;
+        padding: 18px 20px 16px;
+        transition: all 0.25s ease;
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+      }
+      .reg-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: #d70000;
+      }
+      .reg-card:hover {
+        border-color: #d70000;
+        transform: translateY(-4px);
+        box-shadow: 0 15px 40px rgba(215, 0, 0, 0.07);
+      }
 
-          .footer-col ul {
-            list-style: none;
-          }
+      .reg-card .card-header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 0.7rem;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+        padding-bottom: 0.5rem;
+      }
+      .reg-card .card-header .icon {
+        font-size: 1.2rem;
+        line-height: 1;
+        color: #d70000;
+        width: 1.6rem;
+        text-align: center;
+      }
+      .reg-card .card-header .title-group {
+        display: flex;
+        flex-direction: column;
+      }
+      .reg-card .card-header .title-group .main-title {
+        font-size: 0.7rem;
+        font-weight: 700;
+        color: #ffffff;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+      .reg-card .card-header .title-group .sub-title {
+        font-size: 0.55rem;
+        color: rgba(255, 255, 255, 0.3);
+        letter-spacing: 0.3px;
+        text-transform: uppercase;
+        margin-top: -1px;
+      }
 
-          .footer-col ul li {
-            margin-bottom: 0.6rem;
-          }
+      .reg-card .reg-items {
+        list-style: none;
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .reg-card .reg-items li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.2rem 0;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.04);
+      }
+      .reg-card .reg-items li:last-child {
+        border-bottom: none;
+      }
+      .reg-card .reg-items li .label {
+        color: rgba(255, 255, 255, 0.5);
+        font-weight: 400;
+        letter-spacing: 0.2px;
+      }
+      .reg-card .reg-items li .value {
+        color: #ffffff;
+        font-weight: 500;
+        font-family: "Inter", "Courier New", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.2px;
+      }
 
-          .footer-col ul li a {
-            color: rgba(255, 255, 255, 0.7);
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: 0.2s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-          }
+      /* ===== DISCLOSURE ===== */
+      .regulatory-disclosure {
+        max-width: 1280px;
+        margin: 1.2rem auto 0.2rem;
+        font-size: 11px;
+        color: rgba(255, 255, 255, 0.2);
+        text-align: left;
+        letter-spacing: 0.3px;
+        line-height: 1.6;
+        border-top: 1px solid rgba(255, 255, 255, 0.04);
+        padding-top: 0.8rem;
+      }
+      .regulatory-disclosure strong {
+        color: rgba(255, 255, 255, 0.3);
+        font-weight: 500;
+      }
 
-          .footer-col ul li a i {
-            font-size: 0.65rem;
-            color: #e63946; /* red chevron */
-            opacity: 0.8;
-            transition: 0.2s;
-          }
+      /* ===== GRIEVANCE OFFICER — CENTERED, MORE VISIBLE ===== */
+      .grievance-center {
+            max-width: 1280px;
+    margin: 0.2rem auto 0.4rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    border-radius: 40px;
+    letter-spacing: 0.4px;
+      }
+      .grievance-center i {
+        color: #d70000;
+        margin: 0 4px 0 0;
+      }
+      .grievance-center strong {
+        color: #ffffff;
+        font-weight: 600;
+      }
+      .grievance-center .sep {
+        color: rgba(255, 255, 255, 0.2);
+        margin: 0 6px;
+      }
 
-          .footer-col ul li a:hover {
-            color: #ffffff;
-            transform: translateX(4px);
-          }
+      .footer-bottom {
+            max-width: 1280px;
+    margin: 0.8rem 100px 0;
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem 1.2rem;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.3);
+      }
+      .footer-bottom .credit a {
+        color: rgba(255, 255, 255, 0.4);
+        text-decoration: none;
+        border-bottom: 1px dotted rgba(215, 0, 0, 0.2);
+        transition: 0.2s;
+      }
+      .footer-bottom .credit a:hover {
+        color: #d70000;
+        border-bottom-color: #d70000;
+      }
 
-          .footer-col ul li a:hover i {
-            opacity: 1;
-            color: #ff4d5a;
-          }
+      @media (max-width: 1000px) {
+        .footer-container {
+          grid-template-columns: 1fr 1fr;
+          gap: 2rem 2rem;
+        }
+        .footer-brand {
+          grid-column: 1 / 2;
+        }
+        .footer-col:nth-of-type(1) {
+          grid-column: 2 / 3;
+        }
+        .footer-col:nth-of-type(2) {
+          grid-column: 1 / 2;
+          grid-row: 2 / 3;
+        }
+        .footer-col.contact-col {
+          grid-column: 2 / 3;
+          grid-row: 2 / 3;
+        }
+        .help-block p {
+          font-size: 0.75rem;
+        }
 
-          .footer-contact li i {
-            width: 1.5rem;
-            color: #e63946; /* red icons */
-          }
+        .reg-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 1rem;
+        }
+        .regulatory-heading {
+          text-align: left;
+        }
+      }
 
-          /* bottom bar */
-          .footer-bottom {
-            max-width: 1200px;
-            margin: 2.2rem auto 0;
-            padding-top: 1.2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.06);
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 0.8rem 1.5rem;
-            font-size: 0.8rem;
-            color: rgba(255, 255, 255, 0.4);
-          }
+      @media (max-width: 700px) {
+        .investment-footer {
+          padding: 1.8rem 1rem 1rem;
+        }
+        .footer-container {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+          text-align: left;
+        }
+        .footer-brand {
+          grid-column: 1;
+          align-items: flex-start;
+          text-align: left;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2),
+        .footer-col.contact-col {
+          grid-column: 1;
+          grid-row: auto;
+          align-items: flex-start;
+          display: flex;
+          flex-direction: column;
+        }
+        .footer-col h4 {
+          display: inline-block;
+          text-align: left;
+        }
+        .footer-col ul {
+          text-align: left;
+        }
+        .footer-col ul li a {
+          justify-content: flex-start;
+        }
 
-          .footer-bottom .legal a {
-            color: rgba(255, 255, 255, 0.4);
-            text-decoration: none;
-            margin-left: 1.5rem;
-            transition: 0.2s;
-          }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          display: inline-block;
+          width: 45%;
+          margin: 0;
+          vertical-align: top;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+          text-align: left;
+        }
+        .footer-container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: flex-start;
+          gap: 1.2rem 1.5rem;
+        }
+        .footer-brand {
+          width: 100%;
+          align-items: flex-start;
+          text-align: left;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 42%;
+          min-width: 130px;
+        }
+        .footer-col.contact-col {
+          width: 100%;
+        }
 
-          .footer-bottom .legal a:hover {
-            color: #e63946;
-            text-decoration: underline;
-          }
+        .logo-img {
+          height: 42px;
+        }
+        .brand-text {
+          font-size: 1.1rem;
+        }
+        .footer-desc {
+          font-size: 0.75rem;
+        }
+        .help-block {
+          text-align: left;
+          max-width: 400px;
+          margin: 0.3rem 0;
+        }
+        .help-block p {
+          font-size: 0.73rem;
+        }
+        .footer-social {
+          justify-content: flex-start;
+        }
+        .footer-bottom {
+          flex-direction: column;
+          align-items: flex-start;
+          text-align: left;
+          gap: 0.3rem;
+        }
+        .contact-details {
+          text-align: left;
+        }
+        .contact-details .addr-block {
+          text-align: left;
+        }
 
-          .footer-bottom .legal a:first-child {
-            margin-left: 0;
-          }
+        .reg-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 0.8rem;
+        }
+        .regulatory-heading {
+          text-align: left;
+        }
+        .regulatory-disclosure {
+          text-align: left;
+        }
+        .grievance-center {
+          text-align: center;
+          font-size: 0.7rem;
+          padding: 0.3rem 0.6rem;
+        }
+      }
 
-          /* responsive */
-          @media (max-width: 700px) {
-            .footer-container {
-              flex-direction: column;
-              gap: 2rem;
-            }
-            .footer-links {
-              flex-direction: column;
-              gap: 2rem;
-            }
-            .footer-bottom {
-              flex-direction: column;
-              align-items: flex-start;
-            }
-            .footer-bottom .legal a {
-              margin-left: 0;
-              margin-right: 1.2rem;
-            }
-          }
+      @media (max-width: 480px) {
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: 100%;
+        }
+        .footer-container {
+          gap: 1rem;
+        }
+        .help-block {
+          max-width: 100%;
+        }
+        .brand-text {
+          font-size: 1rem;
+        }
+        .logo-img {
+          height: 36px;
+        }
 
-          /* red badge / tiny accent */
-          .badge-red {
-            background: rgba(230, 57, 70, 0.15);
-            color: #e63946;
-            padding: 0.15rem 0.7rem;
-            border-radius: 30px;
-            font-size: 0.6rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            border: 1px solid rgba(230, 57, 70, 0.2);
-            margin-left: 0.4rem;
-          }
-        </style>
-      </head>
-      <body>
-        <!-- ===== FOOTER — BLACK, RED & WHITE ===== -->
-        <footer class="investment-footer">
-          <div class="footer-container">
-            <!-- Brand -->
-            <div class="footer-brand">
-              <div class="logo">
-                <i class="fas fa-chess-king"></i>
-                Kailash<span> Investment</span>
-                <span class="badge-red">since 1998</span>
-              </div>
-              <p>
-                <i
-                  class="fas fa-quote-left"
-                  style="opacity: 0.25; margin-right: 4px"
-                ></i>
-                Trust · transparency · growth.
-              </p>
-              <div class="footer-social">
-                <a href="#" aria-label="LinkedIn"
-                  ><i class="fab fa-linkedin-in"></i
-                ></a>
-                <a href="#" aria-label="Twitter"
-                  ><i class="fab fa-twitter"></i
-                ></a>
-                <a href="#" aria-label="YouTube"
-                  ><i class="fab fa-youtube"></i
-                ></a>
-                <a href="#" aria-label="Instagram"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-              </div>
-            </div>
-
-            <!-- Footer links: services exactly as requested -->
-            <div class="footer-links">
-              <div class="footer-col">
-                <h4>Services</h4>
-                <ul>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Demat Account</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Share Broking</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Mutual Funds</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Insurance</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"><i class="fas fa-chevron-right"></i> Loan</a>
-                  </li>
-                </ul>
-              </div>
-
-              <div class="footer-col">
-                <h4>Resources</h4>
-                <ul>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Research</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Market insights</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Calculators</a
-                    >
-                  </li>
-                </ul>
-              </div>
-
-              <div class="footer-col">
-                <h4>Company</h4>
-                <ul>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> About us</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"><i class="fas fa-chevron-right"></i> Careers</a>
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-chevron-right"></i> Investor
-                      relations</a
-                    >
-                  </li>
-                </ul>
-              </div>
-
-              <div class="footer-col">
-                <h4>Connect</h4>
-                <ul class="footer-contact">
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-phone-alt"></i> +91 1800-123-4567</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-envelope"></i> care@kailash.in</a
-                    >
-                  </li>
-                  <li>
-                    <a href="#"
-                      ><i class="fas fa-map-pin"></i> BKC, Mumbai, India</a
-                    >
-                  </li>
-                </ul>
-              </div>
-            </div>
+        .reg-grid {
+          grid-template-columns: 1fr;
+          gap: 0.7rem;
+        }
+        .reg-card {
+          padding: 16px 16px 14px;
+        }
+        .footer-bottom {
+                  align-items: center;
+        margin: 0 12px;
+        }
+        .footer-col:nth-of-type(1),
+        .footer-col:nth-of-type(2) {
+          width: auto;
+        }
+        .grievance-center {
+          font-size: 0.65rem;
+          padding: 0.3rem 0.4rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <footer class="investment-footer">
+      <div class="footer-container">
+        <!-- COLUMN 1 -->
+        <div class="footer-brand">
+          <div class="logo-wrap">
+            <img
+              class="logo-img"
+              src="Photos/Logo -1-Photoroom.png"
+              alt="Kailash Investment Co. Logo"
+            />
+            <span class="brand-text"> Kailash Investment Co. </span>
+          </div>
+          <div class="footer-desc">
+            <i
+              class="fas fa-quote-left"
+              style="opacity: 0.15; margin-right: 4px"
+            ></i>
+            Trust · Transparency · Growth.
           </div>
 
-          <!-- bottom bar -->
-          <div class="footer-bottom">
-            <span>
-              <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — all
-              rights reserved.
-            </span>
-            <div class="legal">
-              <a href="#">Privacy</a>
-              <a href="#">Terms</a>
-              <a href="#">Disclaimers</a>
-              <a href="#">Compliance</a>
+          <div class="help-block">
+            <h4><i class="fas fa-handshake"></i> We're Here to Help</h4>
+            <p>
+              We value open communication and are always eager to address your
+              queries, guide you through financial decisions, or discuss how we
+              can support your goals. Our dedicated team is just a call or visit
+              away.
+            </p>
+          </div>
+
+          <div class="footer-social">
+            <a
+              href="https://www.linkedin.com/company/kailash-investment/"
+              aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://www.youtube.com/watch?v=FUzBmqAhD_I"
+              aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/kailashinvestment?igsh=MXB6bWI0MnFpb2NmZQ%3D%3D"
+              aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- COLUMN 2 : Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="Service1.html#tab-demat"
+                ><i class="fas fa-chevron-right"></i> Demat Account</a
+              >
+            </li>
+            <li>
+              <a href="Service1.html#tab-share"
+                ><i class="fas fa-chevron-right"></i> Share Broking</a
+              >
+            </li>
+            <li>
+              <a href="Service1.html#tab-mf"
+                ><i class="fas fa-chevron-right"></i> Mutual Funds</a
+              >
+            </li>
+
+            <li>
+              <a href="Service2.html#tab-pms"
+                ><i class="fas fa-chevron-right"></i> PMS &amp; AIF</a
+              >
+            </li>
+            <li>
+              <a href="Service2.html#tab-insurance"
+                ><i class="fas fa-chevron-right"></i> Life Insurance</a
+              >
+            </li>
+            <li>
+              <a href="Service2.html#tab-loan"
+                ><i class="fas fa-chevron-right"></i> Loan</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3 : Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li>
+              <a href="about.html"
+                ><i class="fas fa-chevron-right"></i> About us</a
+              >
+            </li>
+            <li>
+              <a href="FAQ.html"><i class="fas fa-chevron-right"></i> FAQs</a>
+            </li>
+            <li>
+              <a href="index.html#Whychoseus"
+                ><i class="fas fa-chevron-right"></i> Why choose us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4 : Office Address -->
+        <div class="footer-col contact-col">
+          <h4>Office Address</h4>
+          <div class="contact-details">
+            <div class="addr-block">
+              <strong>Kailash Investment Co.</strong><br />
+              Kailash Chambers, Railway Road,<br />
+              Batala, Punjab - 143505
+            </div>
+            <div><i class="fas fa-phone"></i> 9814054501</div>
+            <div><i class="fas fa-phone"></i> 9814974501</div>
+            <div><i class="fas fa-phone"></i> 9814305800</div>
+            <div><i class="fas fa-envelope"></i> kicbatala@yahoo.co.in</div>
+            <div class="office-hours">
+              <i class="far fa-clock"></i> <strong>Office Hours</strong><br />
+              Monday – Friday: 9:00 AM – 6:00 PM
             </div>
           </div>
-        </footer>
-      </body>
-    </html>
+        </div>
+      </div>
+
+      <!-- ===== REGULATORY REGISTRATIONS (5 cards) ===== -->
+      <div class="regulatory-wrapper">
+        <div class="regulatory-heading">
+          <h2><span>REGULATORY</span> REGISTRATIONS</h2>
+        </div>
+
+        <div class="reg-grid">
+          <!-- Card 1: Authorised Person (AP) -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-user-tie"></i></span>
+              <div class="title-group">
+                <span class="main-title">Authorised Person</span>
+                <span class="sub-title">Registration Numbers</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">NSE-CM</span
+                ><span class="value">AP0153029972</span>
+              </li>
+              <li>
+                <span class="label">NSE-F&O</span
+                ><span class="value">AP0153029972</span>
+              </li>
+              <li>
+                <span class="label">NSE-CDS</span
+                ><span class="value">AP0153029972</span>
+              </li>
+              <li>
+                <span class="label">BSE-CM</span
+                ><span class="value">AP01095201125612</span>
+              </li>
+              <li>
+                <span class="label">BSE-F&O</span
+                ><span class="value">AP01095201125612</span>
+              </li>
+              <li>
+                <span class="label">MCX</span
+                ><span class="value">MCX/AP-160635</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: SEBI -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-shield-alt"></i></span>
+              <div class="title-group">
+                <span class="main-title">SEBI</span>
+                <span class="sub-title">Registration Number</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">CASH</span
+                ><span class="value">INZ000210539</span>
+              </li>
+              <li>
+                <span class="label">Equity Derivatives</span
+                ><span class="value">INZ000210539</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 3: NISM -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-graduation-cap"></i></span>
+              <div class="title-group">
+                <span class="main-title">NISM</span>
+                <span class="sub-title">Registration Numbers</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">RAHUL VIJ</span
+                ><span class="value">NISM-202400068135</span>
+              </li>
+              <li>
+                <span class="label">RAMESH KUMAR</span
+                ><span class="value">NISM-202500077347</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Mutual Fund ARN -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-chart-line"></i></span>
+              <div class="title-group">
+                <span class="main-title">Mutual Fund ARN</span>
+                <span class="sub-title">AMFI Registration</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">KAILASH FINMART PVT.LTD</span
+                ><span class="value">ARN-310400</span>
+              </li>
+              <li>
+                <span class="label">SHALINI VIJ</span
+                ><span class="value">ARN-192458</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 5: License Numbers (NEW) -->
+          <div class="reg-card">
+            <div class="card-header">
+              <span class="icon"><i class="fas fa-id-card"></i></span>
+              <div class="title-group">
+                <span class="main-title">License Numbers</span>
+                <span class="sub-title">TATA AIA / KAILASH SECURITIES</span>
+              </div>
+            </div>
+            <ul class="reg-items">
+              <li>
+                <span class="label">TATA AIA · AMIT VIJ</span
+                ><span class="value">4807482</span>
+              </li>
+              <li>
+                <span class="label">KAILASH SECURITIES · <br> ROHIT VIJ</span
+                ><span class="value">4804371</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== DISCLAIMER (full text) ===== -->
+        <div class="regulatory-disclosure">
+          <strong>Risk Factors</strong> – Investments in Mutual Funds &amp;
+          Securities Markets are subject to Market Risks. Read all scheme
+          related documents carefully before investing. Mutual Fund Schemes do
+          not assure or guarantee any returns. Past performances of any Mutual
+          Fund Scheme may or may not be sustained in future. There is no
+          guarantee that the investment objective of any suggested scheme shall
+          be achieved. All existing and prospective investors are advised to
+          check and evaluate the Exit loads and other cost structure (TER)
+          applicable at the time of making the investment before finalizing on
+          any investment decision for Mutual Funds schemes. We deal in Regular
+          Plans only for Mutual Fund Schemes and earn a Trailing Commission on
+          client investments. Disclosure for Commission earnings is made to
+          clients at the time of investments. Option of Direct Plan for every
+          Mutual Fund Scheme is available to investors offering advantage of
+          lower expense ratio. We are not entitled to earn any commission on
+          Direct plans. Hence we do not deal in Direct Plans. </div> <br>
+        </div>
+
+        <!-- ===== GRIEVANCE OFFICER – CENTERED, VISIBLE ===== -->
+        <div class="grievance-center">
+          <i class="fas fa-envelope"></i>
+          <strong>Grievance Officer:</strong> Rahul Vij
+          <span class="sep">|</span>
+          <i class="fas fa-at"></i> kicbatala@yahoo.co.in
+          <span class="sep">|</span>
+          <i class="fas fa-phone"></i> 9814974501
+        </div>
+      </div>
+
+      <!-- bottom bar -->
+      <div class="footer-bottom">
+        <span>
+          <i class="far fa-copyright"></i> 2026 Kailash Investment Co. — All
+          Rights Reserved.
+        </span>
+        <div class="credit">
+          Designed &amp; developed by
+          <a href="https://skilled-va.com/" target="_blank">Skilled VA</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+    <script>
+      function openServiceTab() {
+        const hash = window.location.hash.substring(1);
+        if (!hash) return;
+
+        // Open the correct tab
+        const tabBtn = document.querySelector(
+          `.premium-tab[data-tab="${hash}"]`,
+        );
+
+        if (tabBtn) {
+          tabBtn.click();
+
+          setTimeout(() => {
+            const tabs = document.getElementById("service-tabs");
+
+            if (tabs) {
+              window.scrollTo({
+                top: tabs.offsetTop - 90,
+                behavior: "smooth",
+              });
+            }
+          }, 100);
+        }
+      }
+
+      // First page load
+      window.addEventListener("load", openServiceTab);
+
+      // When only the #hash changes
+      window.addEventListener("hashchange", openServiceTab);
+    </script>
   </body>
 </html>

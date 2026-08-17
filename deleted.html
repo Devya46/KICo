@@ -1,0 +1,1105 @@
+<!-- --------trust ---- -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trust · guidance section · red</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <style>
+      /* ----- reset / base (non‑invasive) ----- */
+      .trust-section-wrap * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+      .trust-section-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 0;
+        background: transparent;
+      }
+
+      /* ----- MAIN BLOCK: red & white theme ----- */
+      .trust-section {
+        width: 100%;
+        padding: 48px 8%;
+        background:
+          radial-gradient(circle at left, #ff2d2d55 0%, #00000000 40%),
+          radial-gradient(circle at right, #ff6b6b33 0%, transparent 45%),
+          linear-gradient(130deg, #ae0000, #af0000, #7e0000);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        min-height: auto;
+        border-radius: 0;
+      }
+
+      .trust-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 50px;
+      }
+
+      /* ---------- LEFT (image) ---------- */
+      .trust-left {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+      }
+      .trust-left img {
+        width: 100%;
+        max-width: 575px;
+        height: 438px;
+        border-radius: 15px;
+        display: block;
+        filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
+        transition: transform 0.3s ease;
+        box-shadow: black;
+      }
+      .trust-left img:hover {
+        transform: scale(1.02);
+      }
+
+      /* ---------- RIGHT (content) – white / red accents ---------- */
+      .trust-right {
+        flex: 1;
+        color: #fff;
+        position: relative;
+        animation: trustFadeUp 0.9s ease;
+      }
+
+      .trust-subtitle {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #ffc2c2;
+        margin-bottom: 12px;
+        letter-spacing: 0.3px;
+      }
+      .trust-subtitle i {
+        color: #ff7676;
+        font-size: 18px;
+      }
+
+      .trust-right h1 {
+        font-size: 38px;
+        font-weight: 600;
+        line-height: 1.1;
+        margin-bottom: 14px;
+        letter-spacing: -0.5px;
+        color: #ffffff;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .trust-desc {
+        font-size: 15px;
+        line-height: 28px;
+        color: #ffe6e6;
+        margin-bottom: 24px;
+        max-width: 95%;
+      }
+
+      .trust-features {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: 28px;
+      }
+
+      .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        opacity: 0;
+        transform: translateX(40px);
+        transition:
+          opacity 0.6s ease,
+          transform 0.6s ease;
+      }
+
+      /* icon – white background with red accent */
+      .trust-icon {
+        width: 41px;
+        height: 41px;
+        border-radius: 50%;
+        background: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 21px;
+        color: #b30000;
+        box-shadow: 0 8px 24px rgba(255, 60, 60, 0.4);
+        flex-shrink: 0;
+      }
+
+      .trust-item h3 {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.3;
+        color: #ffffff;
+      }
+
+      .trust-bottom {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        flex-wrap: wrap;
+      }
+
+      /* BUTTON – white bg, red text */
+      .trust-btn {
+        padding: 14px 36px;
+        background: #ffffff;
+        border-radius: 60px;
+        text-decoration: none;
+        color: #b30000;
+        font-weight: 600;
+        font-size: 15px;
+        transition: 0.3s;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 8px 20px rgba(200, 0, 0, 0.35);
+        border: none;
+        cursor: pointer;
+      }
+      .trust-btn i {
+        color: #b30000;
+      }
+      .trust-btn:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 14px 35px rgba(255, 60, 60, 0.5);
+        background: #ffebeb;
+        color: #7a0000;
+      }
+      .trust-btn:hover i {
+        color: #7a0000;
+      }
+
+      /* experience number – white with red glow */
+      .trust-exp {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .trust-exp h2 {
+        font-size: 60px;
+        font-weight: 800;
+        line-height: 1;
+        background: linear-gradient(to right, #ffffff, #ffbaba);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin: 0;
+        text-shadow: 0 0 20px rgba(255, 80, 80, 0.3);
+      }
+      .trust-exp span {
+        font-size: 17px;
+        line-height: 1.4;
+        color: #ffd9d9;
+        font-weight: 500;
+      }
+
+      /* decorative "↗" – subtle white */
+      .trust-right::after {
+        content: "↗";
+        position: absolute;
+        right: -10px;
+        bottom: -10px;
+        font-size: 140px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.06);
+        pointer-events: none;
+        line-height: 1;
+      }
+
+      /* ---------- animations ---------- */
+      @keyframes trustFadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* ---------- responsive (elementor‑friendly) ---------- */
+      @media (max-width: 991px) {
+        .trust-section {
+          padding: 48px 6%;
+        }
+        .trust-container {
+          flex-direction: column;
+          text-align: center;
+          gap: 40px;
+        }
+        .trust-left img {
+          max-width: 420px;
+        }
+        .trust-subtitle {
+          justify-content: center;
+        }
+        .trust-features {
+          align-items: center;
+        }
+        .trust-item {
+          justify-content: center;
+          transform: translateX(0);
+        }
+        .trust-bottom {
+          justify-content: center;
+        }
+        .trust-right h1 {
+          font-size: 38px;
+        }
+        .trust-desc {
+          max-width: 100%;
+          font-size: 15px;
+        }
+        .trust-right::after {
+          display: none;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .trust-section {
+          padding: 32px 5%;
+        }
+        .trust-right h1 {
+          font-size: 30px;
+        }
+        .trust-exp h2 {
+          font-size: 44px;
+        }
+        .trust-btn {
+          padding: 12px 28px;
+          font-size: 14px;
+        }
+        .trust-left img {
+          max-width: 300px;
+        }
+        .trust-item h3 {
+          font-size: 17px;
+        }
+        .trust-icon {
+          width: 46px;
+          height: 46px;
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ELEMENTOR SAFE: isolated wrapper -->
+    <div class="trust-section-wrap">
+      <section class="trust-section">
+        <div class="trust-container">
+          <!-- LEFT: image (placeholder – replace with your own) -->
+          <div class="trust-left">
+            <img src="Photos/trust-1.png" alt="Trust & Guidance" />
+          </div>
+
+          <!-- RIGHT: content – red & white theme -->
+          <div class="trust-right">
+            <div class="trust-subtitle">
+              <i class="fa-solid fa-chart-line"></i>
+              Driven By Your Success
+            </div>
+
+            <h1>
+              Trusted Guidance,<br />
+              Proven Results
+            </h1>
+
+            <p class="trust-desc">
+              Gain a Competitive Edge With Our Expert Consulting Services. We
+              Combine Industry Experience, Strategic Insights, And Customized
+              Solutions To Help Your Business Grow, Adapt, And Thrive In A
+              Dynamic Marketplace.
+            </p>
+
+            <div class="trust-features">
+              <div class="trust-item">
+                <div class="trust-icon">
+                  <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <h3>Certified &amp; Experienced <br />Advisors</h3>
+              </div>
+              <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-award"></i></div>
+                <h3>
+                  Professional <br />
+                  Financial Experts
+                </h3>
+              </div>
+            </div>
+
+            <div class="trust-bottom">
+              <a href="about.html" class="trust-btn">
+                READ MORE
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+
+              <div class="trust-exp">
+                <h2>8</h2>
+                <span>
+                  + Years<br />
+                  Experience
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      (function () {
+        // fade‑in items on load
+        function animateTrustItems() {
+          const items = document.querySelectorAll(".trust-item");
+          items.forEach((el, index) => {
+            setTimeout(
+              () => {
+                el.style.opacity = "1";
+                el.style.transform = "translateX(0)";
+              },
+              index * 200 + 200,
+            );
+          });
+        }
+
+        if (document.readyState === "complete") {
+          animateTrustItems();
+        } else {
+          window.addEventListener("load", animateTrustItems);
+        }
+      })();
+    </script>
+  </body>
+</html>
+
+<div class="trust-section-wcu">
+  <!-- Left: Text -->
+  <div class="trust-left-wcu">
+    <h2 class="trust-headline">
+      Kailash Investment is trusted by <span>4+ Thousand</span> Indian investors
+      in 5+ cities
+    </h2>
+    <p>
+      Join the investors who trust Kailash Investment Co. for transparent,
+      secure, and growth-driven investment solutions across equity, mutual funds
+      and fixed income.
+    </p>
+  </div>
+  <!-- Right: Logo Grid (Indian brands + global) -->
+  <div class="trust-right-wcu">
+    <div class="trust-logo-item">
+      <img
+        src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-3.png"
+        alt="SBI Mutual Fund"
+      />
+    </div>
+    <div class="trust-logo-item">
+      <img
+        src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-6.png"
+        alt="HDFC Securities"
+      />
+    </div>
+    <div class="trust-logo-item">
+      <img
+        src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-1.png"
+        alt="ICICI Prudential"
+      />
+    </div>
+    <div class="trust-logo-item">
+      <img
+        src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-5.png"
+        alt="Kotak Mahindra"
+      />
+    </div>
+    <div class="trust-logo-item">
+      <img
+        src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-2.png"
+        alt="Aditya Birla Sun Life"
+      />
+    </div>
+    <div class="trust-logo-item">
+      <img
+        src="https://webkit.moxcreative.com/invoux/wp-content/uploads/sites/12/2023/05/Clients-4.png"
+        alt="Axis Mutual Fund"
+      />
+    </div>
+  </div>
+</div>
+
+<!-- ---founder--- -->
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Advisor Team · Indian Names</title>
+    <!-- Bootstrap + Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- Font Awesome for clean icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- Google Fonts (Inter + Sora) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Sora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ── reset & base ── */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: #f8fafc;
+        font-family:
+          "Inter",
+          "Sora",
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+      .container-founder {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 4rem 1.5rem 2.5rem;
+      }
+
+      /* ── heading ── */
+      .ak-section-heading-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        gap: 1rem 0.5rem;
+      }
+      .ak-section-heading.ak-style-1 .ak-section-subtitle {
+        font-size: 0.75rem;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: #c8102e;
+        font-weight: 600;
+        margin-bottom: 0.4rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        background: rgba(200, 16, 46, 0.07);
+        padding: 0.3rem 1.2rem;
+        border-radius: 40px;
+        border: 1px solid rgba(200, 16, 46, 0.08);
+      }
+      .ak-section-heading.ak-style-1 .ak-section-title {
+        font-size: 2.8rem;
+        font-weight: 700;
+        line-height: 1.15;
+        color: #0b1e2e;
+        margin: 0;
+        letter-spacing: -0.02em;
+      }
+      .ak-section-heading.ak-style-1 .ak-section-title span {
+        color: #c8102e;
+        position: relative;
+      }
+      .ak-section-heading.ak-style-1 .ak-section-title span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 4px;
+        width: 100%;
+        height: 6px;
+        background: rgba(200, 16, 46, 0.15);
+        border-radius: 4px;
+        z-index: -1;
+      }
+      .ak-w-60 {
+        max-width: 62%;
+      }
+      .ak-height-60 {
+        height: 60px;
+      }
+      .ak-height-lg-50 {
+        height: 50px;
+      }
+
+      /* ── navigation arrows ── */
+      .service-swiper-controller {
+        display: flex;
+        gap: 12px;
+        flex-shrink: 0;
+        align-items: center;
+      }
+      .slider-btn {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: #ffffff;
+        border: 1px solid #e9edf2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        cursor: pointer;
+        color: #1f2a3a;
+        font-size: 1rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      }
+      .slider-btn:hover {
+        background: #c8102e;
+        border-color: #c8102e;
+        color: #ffffff;
+        box-shadow: 0 8px 20px rgba(200, 16, 46, 0.2);
+        transform: scale(1.04);
+      }
+      .slider-btn.prev i {
+        transform: rotate(180deg);
+      }
+
+      /* ── team card ── */
+      .team-card {
+        background: #ffffff;
+        border-radius: 24px;
+        overflow: hidden;
+        transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.02);
+        border: 1px solid #f0f3f7;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        backdrop-filter: blur(2px);
+      }
+      .team-card:hover {
+        box-shadow: 0 20px 48px rgba(0, 0, 0, 0.07);
+        border-color: rgba(200, 16, 46, 0.15);
+        transform: translateY(-6px);
+      }
+
+      .team-thamnel {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        background: #eef2f6;
+      }
+      .team-thamnel img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        transition: 0.6s ease;
+        will-change: transform;
+      }
+      .team-card:hover .team-thamnel img {
+        transform: scale(1.04);
+      }
+
+      /* ── overlay: info points ── */
+      .team-card-btn {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-radius: 16px;
+        padding: 14px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        box-shadow: 0 10px 32px rgba(0, 0, 0, 0.1);
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+        transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        text-decoration: none;
+        color: #0b1e2e;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        pointer-events: none;
+        line-height: 1.4;
+      }
+      .team-card:hover .team-card-btn {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        pointer-events: auto;
+      }
+      .team-card-btn .info-point {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #1e2d3d;
+        font-weight: 450;
+        font-size: 0.7rem;
+        letter-spacing: 0.01em;
+        padding: 3px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+      }
+      .team-card-btn .info-point:last-child {
+        border-bottom: none;
+      }
+      .team-card-btn .info-point i {
+        color: #c8102e;
+        width: 18px;
+        font-size: 0.7rem;
+        text-align: center;
+        flex-shrink: 0;
+      }
+      .team-card-btn .info-point strong {
+        font-weight: 600;
+        color: #0b1e2e;
+        margin-right: 2px;
+      }
+      .team-card-btn .badge-tag {
+        display: inline-block;
+        background: rgba(200, 16, 46, 0.08);
+        color: #c8102e;
+        font-size: 0.6rem;
+        font-weight: 600;
+        padding: 0.2rem 0.65rem;
+        border-radius: 30px;
+        margin-left: 4px;
+        letter-spacing: 0.2px;
+        border: 1px solid rgba(200, 16, 46, 0.06);
+      }
+
+      .team-body {
+        padding: 1.5rem 1.25rem 1.25rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .team-info {
+        text-decoration: none;
+        display: block;
+        transition: 0.2s;
+      }
+      .team-info .title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: #0b1e2e;
+        margin-bottom: 2px;
+        letter-spacing: -0.01em;
+      }
+      .team-info .short-title {
+        font-size: 0.85rem;
+        color: #c8102e;
+        font-weight: 500;
+        margin-bottom: 0;
+        opacity: 0.85;
+      }
+      .boder-hr {
+        height: 1px;
+        background: linear-gradient(to right, #eef2f6, #dce2ea);
+        margin: 14px 0 16px;
+      }
+
+      /* social icons */
+      .socile-icon {
+        display: flex;
+        gap: 14px;
+        margin-top: auto;
+        align-items: center;
+      }
+      .socile-icon a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #2c3f53;
+        transition: 0.25s;
+        font-size: 0.95rem;
+        width: 2.2rem;
+        height: 2.2rem;
+        border-radius: 50%;
+        background: #f4f7fc;
+        text-decoration: none;
+        border: 1px solid transparent;
+      }
+      .socile-icon a:hover {
+        background: #c8102e;
+        color: #ffffff;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px rgba(200, 16, 46, 0.15);
+        border-color: #c8102e;
+      }
+      .socile-icon a i {
+        font-size: 0.9rem;
+      }
+
+      /* ── responsive fine-tuning ── */
+      @media (max-width: 992px) {
+        .ak-section-heading.ak-style-1 .ak-section-title {
+          font-size: 2.4rem;
+        }
+        .ak-w-60 {
+          max-width: 78%;
+        }
+        .team-thamnel img {
+          height: 250px;
+        }
+        .team-card-btn .info-point {
+          font-size: 0.68rem;
+        }
+        .slider-btn {
+          width: 44px;
+          height: 44px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .container-founder {
+          padding: 2.5rem 1rem 2rem;
+        }
+        .ak-w-60 {
+          max-width: 100%;
+        }
+        .ak-section-heading.ak-style-1 .ak-section-title {
+          font-size: 2rem;
+        }
+        .ak-section-heading-content {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.25rem;
+        }
+        .service-swiper-controller {
+          align-self: flex-end;
+          margin-top: 0.25rem;
+        }
+        .team-thamnel img {
+          height: 220px;
+        }
+        .team-info .title {
+          font-size: 1.1rem;
+        }
+        .team-card-btn {
+          padding: 12px 16px;
+          border-radius: 14px;
+          bottom: 16px;
+          right: 16px;
+          left: 16px;
+        }
+        .team-card-btn .info-point {
+          font-size: 0.6rem;
+          gap: 6px;
+        }
+        .team-card-btn .info-point i {
+          width: 16px;
+          font-size: 0.6rem;
+        }
+        .socile-icon a {
+          width: 2rem;
+          height: 2rem;
+          font-size: 0.85rem;
+        }
+        .slider-btn {
+          width: 42px;
+          height: 42px;
+          font-size: 0.9rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .container-founder {
+          padding: 1.8rem 0.75rem 1.5rem;
+        }
+        .ak-section-heading.ak-style-1 .ak-section-title {
+          font-size: 1.6rem;
+        }
+        .ak-section-heading.ak-style-1 .ak-section-subtitle {
+          font-size: 0.65rem;
+          padding: 0.2rem 0.9rem;
+        }
+        .team-thamnel img {
+          height: 180px;
+        }
+        .team-body {
+          padding: 0.9rem 0.9rem 0.9rem;
+        }
+        .team-info .title {
+          font-size: 1rem;
+        }
+        .team-info .short-title {
+          font-size: 0.75rem;
+        }
+        .team-card-btn {
+          padding: 10px 12px;
+          border-radius: 12px;
+          bottom: 12px;
+          right: 12px;
+          left: 12px;
+          gap: 3px;
+        }
+        .team-card-btn .info-point {
+          font-size: 0.55rem;
+          gap: 4px;
+          padding: 2px 0;
+        }
+        .team-card-btn .info-point i {
+          width: 14px;
+          font-size: 0.55rem;
+        }
+        .team-card-btn .badge-tag {
+          font-size: 0.5rem;
+          padding: 0.1rem 0.5rem;
+        }
+        .socile-icon {
+          gap: 10px;
+        }
+        .socile-icon a {
+          width: 1.8rem;
+          height: 1.8rem;
+          font-size: 0.75rem;
+        }
+        .slider-btn {
+          width: 36px;
+          height: 36px;
+          font-size: 0.75rem;
+        }
+        .boder-hr {
+          margin: 10px 0 12px;
+        }
+        .ak-height-60 {
+          height: 30px;
+        }
+        .ak-height-lg-50 {
+          height: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <div class="container-founder">
+        <!-- heading + navigation -->
+        <div class="ak-section-heading-content">
+          <div
+            class="ak-section-heading ak-style-1 animation-title-content animation-style3 ak-w-60"
+          >
+            <p class="ak-section-subtitle animation-title">
+              <i class="fas fa-users" style="font-size: 0.7rem"></i> Advisor
+            </p>
+            <h2 class="ak-section-title animation-title">
+              Meet Our <span>Founders</span>
+            </h2>
+          </div>
+          <!-- Navigation (optional, but kept for better UX) -->
+          <div class="service-swiper-controller d-none d-sm-flex">
+            <div class="slider-btn prev service-prev-btn">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="slider-btn next service-next-btn">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="ak-height-60 ak-height-lg-50"></div>
+
+        <!-- Swiper slider -->
+        <div class="ak-slider ak-team-slider swiper">
+          <div class="swiper-wrapper">
+            <!-- 1. Arjun Mehta -->
+            <div class="swiper-slide">
+              <div class="team-card h-100">
+                <a href="#" class="team-thamnel">
+                  <img
+                    src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8aW5kaWFuJTIwbWFufGVufDB8MHwwfHx8MA%3D%3D"
+                    alt="Arjun Mehta"
+                  />
+                  <div class="team-card-btn">
+                    <span class="info-point"
+                      ><i class="fas fa-briefcase"></i>
+                      <strong>20+ yr</strong> wealth management</span
+                    >
+                    <span class="info-point"
+                      ><i class="fas fa-graduation-cap"></i> CFA, IIM
+                      Ahmedabad</span
+                    >
+                    <span class="info-point"
+                      ><i class="fas fa-star"></i>
+                      <span
+                        >Specialist:
+                        <span class="badge-tag">retirement</span>
+                        <span class="badge-tag">tax</span></span
+                      ></span
+                    >
+                  </div>
+                </a>
+                <div class="team-body">
+                  <a href="#" class="team-info">
+                    <h5 class="title">Amit Vij</h5>
+                    <p class="short-title">Senior Financial Advisor</p>
+                  </a>
+                  <div class="boder-hr"></div>
+                  <div class="socile-icon">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fab fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Twitter"
+                      ><i class="fab fa-twitter"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fab fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Priya Sharma -->
+            <div class="swiper-slide">
+              <div class="team-card h-100">
+                <a href="#" class="team-thamnel">
+                  <img
+                    src="https://images.unsplash.com/photo-1590233357551-265f689a51ea?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTB8fGluZGlhbiUyMG1hbnxlbnwwfDB8MHx8fDA%3D"
+                    alt="Priya Sharma"
+                  />
+                  <div class="team-card-btn">
+                    <span class="info-point"
+                      ><i class="fas fa-chart-line"></i>
+                      <strong>12 yr</strong> equity research</span
+                    >
+                    <span class="info-point"
+                      ><i class="fas fa-university"></i> MBA (Finance),
+                      ISB</span
+                    >
+                    <span class="info-point"
+                      ><i class="fas fa-trophy"></i>
+                      <span
+                        >Top 5 analyst <span class="badge-tag">2024</span></span
+                      ></span
+                    >
+                  </div>
+                </a>
+                <div class="team-body">
+                  <a href="#" class="team-info">
+                    <h5 class="title">Rohit Vij</h5>
+                    <p class="short-title">Investment Analyst</p>
+                  </a>
+                  <div class="boder-hr"></div>
+                  <div class="socile-icon">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fab fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Twitter"
+                      ><i class="fab fa-twitter"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fab fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Vikram Singh -->
+            <div class="swiper-slide">
+              <div class="team-card h-100">
+                <a href="#" class="team-thamnel">
+                  <img
+                    src="https://images.unsplash.com/photo-1642304883172-ab497f62e0a6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTEwfHxpbmRpYW4lMjBtYW58ZW58MHwwfDB8fHww"
+                    alt="Vikram Singh"
+                  />
+                  <div class="team-card-btn">
+                    <span class="info-point"
+                      ><i class="fas fa-handshake"></i>
+                      <strong>15+ yr</strong> private banking</span
+                    >
+                    <span class="info-point"
+                      ><i class="fas fa-certificate"></i> CFP, CAIA</span
+                    >
+                    <span class="info-point"
+                      ><i class="fas fa-globe"></i>
+                      <span
+                        >Ex-Morgan Stanley
+                        <span class="badge-tag">global</span></span
+                      ></span
+                    >
+                  </div>
+                </a>
+                <div class="team-body">
+                  <a href="#" class="team-info">
+                    <h5 class="title">Rahul Vij</h5>
+                    <p class="short-title">Planning Specialist</p>
+                  </a>
+                  <div class="boder-hr"></div>
+                  <div class="socile-icon">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fab fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Twitter"
+                      ><i class="fab fa-twitter"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fab fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const swiper = new Swiper(".ak-team-slider", {
+          slidesPerView: 1,
+          spaceBetween: 24,
+          breakpoints: {
+            640: { slidesPerView: 1, spaceBetween: 20 },
+            768: { slidesPerView: 2, spaceBetween: 24 },
+            1024: { slidesPerView: 3, spaceBetween: 30 },
+          },
+          navigation: {
+            nextEl: ".service-next-btn",
+            prevEl: ".service-prev-btn",
+          },
+          loop: true,
+          speed: 600,
+          watchSlidesProgress: true,
+          grabCursor: true,
+        });
+      });
+    </script>
+  </body>
+</html>
